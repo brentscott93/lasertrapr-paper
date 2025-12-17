@@ -1,0 +1,18 @@
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+
+Analysis error in 2025-12-16 ifc-simulation obs-01. Error Message: Error in prior_event_end:(cp_start - 1): NA/NaN argument
+

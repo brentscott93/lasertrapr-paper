@@ -1,0 +1,2 @@
+project,conditions,date,obs,hz,processor,include,mv2nm,nm2pn,analyzer,report,review,channels,lab,original_filename,mv2nm2,nm2pn2,feedback_motor_bead,preferred_channel,status,w_slide,w_width
+project_lasertrapr-paper_ifc_simulations,ifc-simulation,2025-12-16,obs-01,20000,none,TRUE,66,0.025,ifc,success,TRUE,2,unknown,ifc-sim.txt,66,0.025,1,1,analyzed,1/2,1000

@@ -1,0 +1,2 @@
+project,conditions,date,obs,processor,include,mv2nm,nm2pn,analyzer,report,review,hz,status,cp_filter,em_random_start,w_width,use_channels,w_slide,back_cp_method,cp_running_var_window,displacement_type,front_cp_method
+project_myoV-phosphate,myoV-WT_pH-7.0_0mM-Pi,2020-06-25,obs-14,remove_mv,TRUE,30,0.04,hm/cp,success,TRUE,5000,analyzed,5,FALSE,150,Mean/Var,1/2,Mean/Var,5,avg,Variance

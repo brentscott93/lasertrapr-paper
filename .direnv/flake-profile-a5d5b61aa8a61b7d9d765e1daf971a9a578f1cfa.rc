@@ -7,15 +7,15 @@ AR='ar'
 export AR
 AS='as'
 export AS
-BASH='/nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15/bin/bash'
+BASH='/nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9/bin/bash'
 CC='gcc'
 export CC
-CONFIG_SHELL='/nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15/bin/bash'
+CONFIG_SHELL='/nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9/bin/bash'
 export CONFIG_SHELL
 CXX='g++'
 export CXX
 HOSTTYPE='x86_64'
-HOST_PATH='/nix/store/rmnh3ys0ia2k6qljsn4l48lq4aaf0qkp-R-4.3.1/bin:/nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2/bin:/nix/store/cbzwjj38mvy6sz7k9wpl33sa5mgxx5j3-coreutils-9.3/bin:/nix/store/w34ybgxqmq1wr8wq9igf000ysb8rr7g5-findutils-4.9.0/bin:/nix/store/fz6r3rl8n4jr03by993xrrdxqwjgbilz-diffutils-3.10/bin:/nix/store/f9w6388r6q94kd2d8mad6lk7f84a6frq-gnused-4.9/bin:/nix/store/7ch1llcm71yxakj661n576rjw2ms34d9-gnugrep-3.11/bin:/nix/store/5xvr6lnhq6r3xhdpbpcg8gl4wnh1vy8c-gawk-5.2.2/bin:/nix/store/z7ziky1qlp3qajmrri2flizfhm0z42gk-gnutar-1.34/bin:/nix/store/p9izlk263bcpxgxvwqr481ll12h76djp-gzip-1.12/bin:/nix/store/g68938vnlm6xgi0iwgxkfh5c508gfzpf-bzip2-1.0.8-bin/bin:/nix/store/j9j3yyxsi5ifnddmfy2f4d0kml8kk57b-gnumake-4.4.1/bin:/nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15/bin:/nix/store/79igbz7zlp26cy9jfnh79kzkv0nkv7l6-patch-2.7.6/bin:/nix/store/9j8d6ksvsah1iwd7zgj8k6zslzkmx6ka-xz-5.4.3-bin/bin:/nix/store/r47c10hpsxk1kfbkjyg76cjni71365vg-file-5.44/bin'
+HOST_PATH='/nix/store/dx6jhqw0jh2x9abn97y5llkkh2dnrlf7-R-4.6.0/bin:/nix/store/nridlsj7xipxipcnmwgp0gflxdi9bcgl-texlive-combined-2025/bin:/nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1/bin:/nix/store/cp7wjv1pl4wapfk48svvizxd089v9h0a-coreutils-9.11/bin:/nix/store/f4bixss3h2i80asiz45aj4qmplvmam4k-findutils-4.10.0/bin:/nix/store/x90w8bcl58l9va6xhvfjgwmwl45vjf0n-diffutils-3.12/bin:/nix/store/68d86idclxs6bfaqprmdx052xqy9qlv9-gnused-4.10/bin:/nix/store/p48bl1kiw42fakak404srawmlr730b7j-gnugrep-3.12/bin:/nix/store/cb4h2p8j9m45riqawxlfndpz4arlv4rs-gawk-5.4.0/bin:/nix/store/fq62mc3s8ddxgk1nvlbzly2zmr7v2cax-gnutar-1.35/bin:/nix/store/ljxnca2bb04vlrhivnl7j7p1ph9xz4sg-gzip-1.14/bin:/nix/store/bnjhp47nmncm9jlrv6q77hpqwbzxmafr-bzip2-1.0.8-bin/bin:/nix/store/5hndr36f8c9d9z305r27z6dxkhysng95-gnumake-4.4.1/bin:/nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9/bin:/nix/store/bx13mhzpi1va0gccy86ycpbdj9agaw46-patch-2.8/bin:/nix/store/68hf1657rfhnzi3s0l3gmqjjh1pr54dy-xz-5.8.3-bin/bin:/nix/store/cqzmdgzwvi3xv3pfl4zymj7yaprkp7c8-file-5.48/bin'
 export HOST_PATH
 IFS=' 	
 '
@@ -23,25 +23,25 @@ IN_NIX_SHELL='impure'
 export IN_NIX_SHELL
 LD='ld'
 export LD
-LINENO='76'
+LINENO='80'
 MACHTYPE='x86_64-pc-linux-gnu'
-NIX_BINTOOLS='/nix/store/kcp78dk7h5gcs7d4qss7rbz3skxhzdnn-binutils-wrapper-2.40'
+NIX_BINTOOLS='/nix/store/nhjmc8clp6igx6n6zrjxlh7zri78p7ng-binutils-wrapper-2.46'
 export NIX_BINTOOLS
 NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
 export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
-NIX_BUILD_CORES='12'
+NIX_BUILD_CORES='22'
 export NIX_BUILD_CORES
-NIX_CC='/nix/store/bxic6j2whyg3z4h2x3xjyqgp7fl83bnp-gcc-wrapper-12.3.0'
+NIX_CC='/nix/store/vdaz6sk455r8sbpi7wzaf9vlz5i9yyvx-gcc-wrapper-15.2.0'
 export NIX_CC
 NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
 export NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
-NIX_CFLAGS_COMPILE=' -frandom-seed=mqa40szprg -isystem /nix/store/kk733xskd9mhd4xlfjr0xf0hpna89lan-bash-interactive-5.2-p15-dev/include -isystem /nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2/include -isystem /nix/store/kk733xskd9mhd4xlfjr0xf0hpna89lan-bash-interactive-5.2-p15-dev/include -isystem /nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2/include'
+NIX_CFLAGS_COMPILE=' -frandom-seed=qf0gci9ir0 -isystem /nix/store/8mp5f2yh8p5xicpiv9s449zl94yhqw7v-bash-interactive-5.3p9-dev/include -isystem /nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1/include -isystem /nix/store/8mp5f2yh8p5xicpiv9s449zl94yhqw7v-bash-interactive-5.3p9-dev/include -isystem /nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1/include'
 export NIX_CFLAGS_COMPILE
 NIX_ENFORCE_NO_NATIVE='1'
 export NIX_ENFORCE_NO_NATIVE
-NIX_HARDENING_ENABLE='fortify fortify3 stackprotector pic strictoverflow format relro bindnow'
+NIX_HARDENING_ENABLE='bindnow format fortify fortify3 libcxxhardeningfast pic relro stackclashprotection stackprotector strictflexarrays1 strictoverflow zerocallusedregs'
 export NIX_HARDENING_ENABLE
-NIX_LDFLAGS='-rpath /home/brent/git/lasertrapr-paper/outputs/out/lib  -L/nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2/lib -L/nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2/lib'
+NIX_LDFLAGS='-rpath /home/myolab/lab/lasertrapr-paper/outputs/out/lib  -L/nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1/lib -L/nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1/lib'
 export NIX_LDFLAGS
 NIX_NO_SELF_RPATH='1'
 NIX_STORE='/nix/store'
@@ -56,16 +56,16 @@ OLDPWD=''
 export OLDPWD
 OPTERR='1'
 OSTYPE='linux-gnu'
-PATH='/nix/store/zi11gd05qg6ryi81d3difs416anyz7lp-bash-interactive-5.2-p15/bin:/nix/store/f03dll3arwa0pzp4r5c93wxrrqjqx217-patchelf-0.15.0/bin:/nix/store/bxic6j2whyg3z4h2x3xjyqgp7fl83bnp-gcc-wrapper-12.3.0/bin:/nix/store/1x1q5sqa0ilbi8fz7aayk02pjy5g7jhh-gcc-12.3.0/bin:/nix/store/pd1mnk8180ykx8137zwr55731rm3x7fg-glibc-2.37-8-bin/bin:/nix/store/cbzwjj38mvy6sz7k9wpl33sa5mgxx5j3-coreutils-9.3/bin:/nix/store/kcp78dk7h5gcs7d4qss7rbz3skxhzdnn-binutils-wrapper-2.40/bin:/nix/store/j2gmfdd29cp3rcvghmn1a5kgcnmf8myp-binutils-2.40/bin:/nix/store/rmnh3ys0ia2k6qljsn4l48lq4aaf0qkp-R-4.3.1/bin:/nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2/bin:/nix/store/cbzwjj38mvy6sz7k9wpl33sa5mgxx5j3-coreutils-9.3/bin:/nix/store/w34ybgxqmq1wr8wq9igf000ysb8rr7g5-findutils-4.9.0/bin:/nix/store/fz6r3rl8n4jr03by993xrrdxqwjgbilz-diffutils-3.10/bin:/nix/store/f9w6388r6q94kd2d8mad6lk7f84a6frq-gnused-4.9/bin:/nix/store/7ch1llcm71yxakj661n576rjw2ms34d9-gnugrep-3.11/bin:/nix/store/5xvr6lnhq6r3xhdpbpcg8gl4wnh1vy8c-gawk-5.2.2/bin:/nix/store/z7ziky1qlp3qajmrri2flizfhm0z42gk-gnutar-1.34/bin:/nix/store/p9izlk263bcpxgxvwqr481ll12h76djp-gzip-1.12/bin:/nix/store/g68938vnlm6xgi0iwgxkfh5c508gfzpf-bzip2-1.0.8-bin/bin:/nix/store/j9j3yyxsi5ifnddmfy2f4d0kml8kk57b-gnumake-4.4.1/bin:/nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15/bin:/nix/store/79igbz7zlp26cy9jfnh79kzkv0nkv7l6-patch-2.7.6/bin:/nix/store/9j8d6ksvsah1iwd7zgj8k6zslzkmx6ka-xz-5.4.3-bin/bin:/nix/store/r47c10hpsxk1kfbkjyg76cjni71365vg-file-5.44/bin'
+PATH='/nix/store/bbzjxfam8vv1nyikn5dsrazsw4ya5vzx-bash-interactive-5.3p9/bin:/nix/store/if2h609psbpg1ysf1m27dpshjk2wzpk4-patchelf-0.15.2/bin:/nix/store/vdaz6sk455r8sbpi7wzaf9vlz5i9yyvx-gcc-wrapper-15.2.0/bin:/nix/store/0axpqqmj1rcanmm2i8vzpd8xxwkmq2jf-gcc-15.2.0/bin:/nix/store/1k05xwhd5wjciwrr6zd54mfw8za5lqnz-glibc-2.42-67-bin/bin:/nix/store/cp7wjv1pl4wapfk48svvizxd089v9h0a-coreutils-9.11/bin:/nix/store/nhjmc8clp6igx6n6zrjxlh7zri78p7ng-binutils-wrapper-2.46/bin:/nix/store/ddk8rvjihg4vhh1k6x9rc65y1zb1kx34-binutils-2.46/bin:/nix/store/dx6jhqw0jh2x9abn97y5llkkh2dnrlf7-R-4.6.0/bin:/nix/store/nridlsj7xipxipcnmwgp0gflxdi9bcgl-texlive-combined-2025/bin:/nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1/bin:/nix/store/cp7wjv1pl4wapfk48svvizxd089v9h0a-coreutils-9.11/bin:/nix/store/f4bixss3h2i80asiz45aj4qmplvmam4k-findutils-4.10.0/bin:/nix/store/x90w8bcl58l9va6xhvfjgwmwl45vjf0n-diffutils-3.12/bin:/nix/store/68d86idclxs6bfaqprmdx052xqy9qlv9-gnused-4.10/bin:/nix/store/p48bl1kiw42fakak404srawmlr730b7j-gnugrep-3.12/bin:/nix/store/cb4h2p8j9m45riqawxlfndpz4arlv4rs-gawk-5.4.0/bin:/nix/store/fq62mc3s8ddxgk1nvlbzly2zmr7v2cax-gnutar-1.35/bin:/nix/store/ljxnca2bb04vlrhivnl7j7p1ph9xz4sg-gzip-1.14/bin:/nix/store/bnjhp47nmncm9jlrv6q77hpqwbzxmafr-bzip2-1.0.8-bin/bin:/nix/store/5hndr36f8c9d9z305r27z6dxkhysng95-gnumake-4.4.1/bin:/nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9/bin:/nix/store/bx13mhzpi1va0gccy86ycpbdj9agaw46-patch-2.8/bin:/nix/store/68hf1657rfhnzi3s0l3gmqjjh1pr54dy-xz-5.8.3-bin/bin:/nix/store/cqzmdgzwvi3xv3pfl4zymj7yaprkp7c8-file-5.48/bin'
 export PATH
 PS4='+ '
 RANLIB='ranlib'
 export RANLIB
 READELF='readelf'
 export READELF
-R_LIBS_SITE='/nix/store/7jc1bc9pawsnms78m9ksslambz8h28gm-r-ggplot2-3.4.2/library:/nix/store/i2sc0dz0r5mpzs5dn9fspvn1xz1x9cw8-r-cli-3.6.1/library:/nix/store/ik104w80s61l9yavh2v3xpwiwm9z7ia8-r-glue-1.6.2/library:/nix/store/93wc5j1h1ym25ypnh4ghy8czmhrim7if-r-gtable-0.3.3/library:/nix/store/ghwrm7z63glq659kbd9mnf0d5g9blwmd-r-lifecycle-1.0.3/library:/nix/store/f3xzwx7z7f49jwyajn3dvf6il32s52by-r-rlang-1.1.1/library:/nix/store/gpq0c9l6qpx6rb8vv84jrznzf900cvv6-r-isoband-0.2.7/library:/nix/store/6ga0hp8l0w6rbk93hpx5d3lg6hmzj03p-r-MASS-7.3-60/library:/nix/store/paqvj467jr9zsikbpch9chgr6zi1i38h-r-mgcv-1.8-42/library:/nix/store/6z9srakx44286rwfavysrww55sckj22f-r-Matrix-1.5-4.1/library:/nix/store/w6ixwckfkjs2qp8z0xiay8yd5c4k8505-r-lattice-0.21-8/library:/nix/store/sr7imd7jj240dq05mizvbc8fjaavslkp-r-nlme-3.1-162/library:/nix/store/ib16ay7m3jcyrjj9cxi0fyd6yh0h0mvn-r-scales-1.2.1/library:/nix/store/xnprfync2373da0p0hqmxi76ykd3yj0v-r-farver-2.1.1/library:/nix/store/dv7021dwkmwg2kpkjh9m86v6q8kab4mi-r-labeling-0.4.2/library:/nix/store/6prhxyl4qhl1hvx81qdy5i7h5inq4mzi-r-munsell-0.5.0/library:/nix/store/mjq9fp4r6aa3yy3qfnhrsh81gcvg562c-r-colorspace-2.1-0/library:/nix/store/grrlif8qspn9l5hv2jwfvfmi2v52l22c-r-R6-2.5.1/library:/nix/store/1746sgpgkwx7pdncl1zxqg7bsd9h4p86-r-RColorBrewer-1.1-3/library:/nix/store/1p6lgvyz662x79yrpjaj6zxrmgcarw84-r-viridisLite-0.4.2/library:/nix/store/6l4s20i9851kn8qc6r985ghbv4gm4zqy-r-tibble-3.2.1/library:/nix/store/3kkrwfbsk1hmc5lp90nkphkwspqhw43w-r-fansi-1.0.4/library:/nix/store/2h98qsr4q3415yn7za2f8nsq665h6wk1-r-magrittr-2.0.3/library:/nix/store/b7c4mwl10rcpmgb1rjxssb1jkknx6qdq-r-pillar-1.9.0/library:/nix/store/lf2yrxqzfd2043i3fp8phgbcg1mjz1k6-r-utf8-1.2.3/library:/nix/store/4rvcnz5rw2ydcqdjibwdh5vgi9pwkv4f-r-vctrs-0.6.3/library:/nix/store/h7zadi5whkghrfymfxirkzkgv9i6q0hj-r-pkgconfig-2.0.3/library:/nix/store/k0hapihxps66hgvbl99ixzlfd0h4cvc2-r-withr-2.5.0/library:/nix/store/haga5ix7r0zmgn5z12w6y56xma2syc7r-r-purrr-1.0.1/library:/nix/store/yjna1ajsv98rcvr9b0vyvm1w0fw1b2r5-r-readr-2.1.4/library:/nix/store/9pyw3rnhrw8sj90ngm7f8rz483by7scd-r-clipr-0.8.0/library:/nix/store/5ps3zdf17k28vi090l9ww5xd8v9rpiq8-r-cpp11-0.4.3/library:/nix/store/kshclsy9w15zgch4l8j28ggfazan0hyi-r-crayon-1.5.2/library:/nix/store/k90jvh66cw2fmxhr8jz5f30h4b84nb6v-r-hms-1.1.3/library:/nix/store/ywwm6qnkjmn1bfaibgi77l20grhrh32y-r-tzdb-0.4.0/library:/nix/store/28sh9cbrg1d8649s79rwzsfgjxcrk7wz-r-vroom-1.6.3/library:/nix/store/2aiiki8np3032i6c88k32qb6k2lcszv4-r-bit64-4.0.5/library:/nix/store/1n719hpihj8b8z47yrhzcm00d4mlyaml-r-bit-4.0.5/library:/nix/store/gak1xdm38j9v20jvg6dxc0lf0linjx97-r-progress-1.2.2/library:/nix/store/f6znznx8r6c89xvd056kpxb9vm2lviql-r-prettyunits-1.1.1/library:/nix/store/1x77v288c9g25dj2y6m8c3mz6qbxz9rm-r-tidyselect-1.2.0/library:/nix/store/yh3j6dgqfbcd37s7sh9f6h0p65g234yb-r-tidyr-1.3.0/library:/nix/store/npi8xri2k1099lhp0rn4pvqsjjx3ly0k-r-dplyr-1.1.2/library:/nix/store/y8arn1zixn4raypm9bq0nxjdwrx6w9f6-r-generics-0.1.3/library:/nix/store/jp27qpzp9dwwf7jihpjgqi6mg61cb3da-r-stringr-1.5.0/library:/nix/store/l5dr95dn5xgns9f3hm2c3wqqi48mv302-r-stringi-1.7.12/library:/nix/store/wgv3171bpihp6na6bfi7dw619j91y53r-r-ggtext-0.1.2/library:/nix/store/99cbdfhf5a24hwkn0qwkdrm1djz5kv36-r-gridtext-0.1.5/library:/nix/store/1475nq4wsj29k1cwjlvfdlvg87r5vy8q-r-curl-5.0.1/library:/nix/store/jmb33fvq6kgjfxabc7h74w17a87f7jvv-r-jpeg-0.1-10/library:/nix/store/25ljvlq9rvbbjxflbsh00mqk8h7f44x2-r-markdown-1.7/library:/nix/store/llmc01b6vm21fis25fdg2kkqwr1r0qq9-r-commonmark-1.9.0/library:/nix/store/xvlxjrsfm35hskvccw0r4nwpspkp5jhz-r-xfun-0.39/library:/nix/store/dca474cw00z5pnrwzf050qbw7140cwhp-r-png-0.1-8/library:/nix/store/jpdkd8fchz0vl5dcldhbks7awpwfh3fi-r-Rcpp-1.0.10/library:/nix/store/kchpmlsbns9mzb3gdhlg9zjr8gdlmvsx-r-xml2-1.3.4/library:/nix/store/i2by9dhyw774ffqbmh6bp1ljkmh8vxmb-r-here-1.0.1/library:/nix/store/56vzpd6fg2cxyi6ajc6nd2gxlyh7mn6l-r-rprojroot-2.0.3/library:/nix/store/f5bjznfhriapsyl41yxnc03866vb18h6-r-readxl-1.4.2/library:/nix/store/n78wma3ak2v5qfnm5x5g9rpk28jslrnv-r-cellranger-1.1.0/library:/nix/store/12fpwhalypbc57kkbyr5dy0mb6bp1na8-r-rematch-1.0.1/library:/nix/store/iq2vpxhip614h4cr8ffj67znyyqxy4gh-r-data.table-1.14.8/library:/nix/store/a342kajzgbr02p6n1rsdsavf08wxw969-r-cowplot-1.1.1/library:/nix/store/mpcm3av4y95v8h7gzcib7p3rza7jj3hs-r-magick-2.7.4/library:/nix/store/z41amcf5v444avg70rbwf49npczlqz42-r-rsvg-2.4.0/library:/nix/store/3z8gv836b2yy3yf9l3yj420j1d9bccb3-r-pdftools-3.3.3/library:/nix/store/7lqiy5hpfvfsjh66sb24kbgq9s9rr5yb-r-qpdf-1.3.2/library:/nix/store/3vcyw0h79ll35n2zaink80h0al18n8w0-r-askpass-1.1/library:/nix/store/4v20isjm9aacpzlrx2vlbq9wfascm34z-r-sys-3.4.2/library:/nix/store/c7a4vr1a10gv5yq2h53krfxj6pf627p3-r-RcppRoll-0.3.0/library:/nix/store/8g64syvkxb8382m2y7yy9iinmbjb9xb7-r-depmixS4-1.5-0/library:/nix/store/qwb37dbkr4dy9frpv6lc3z6xb1f3r8q0-r-nnet-7.3-19/library:/nix/store/ipvz07mg590xz2b3sqdi790kwqji5cfh-r-Rsolnp-1.16/library:/nix/store/xgn444jfiba76k5wl8wi4wx8isd1w9qx-r-truncnorm-1.0-9/library:/nix/store/k56ijwkgbzbw94w0k204ibx14g0zpy2b-r-changepoint-2.2.4/library:/nix/store/k9hh93l8cfrzh7hjp9bijlx2f4fw2qdb-r-zoo-1.8-12/library'
+R_LIBS_SITE='/nix/store/5ngmmxm9y1zmc25vy8mdiw9vmc2f47v0-r-lasertrapr/library:/nix/store/f1d3lzjgky19pnnr53bgikym7k1mh54i-r-config-0.3.2/library:/nix/store/ligff6f6c295izks7lcns36ifnzrrp68-r-yaml-2.3.12/library:/nix/store/9wjp4xyby36k89n7ch87zyb7cd25akjp-r-golem-0.5.1/library:/nix/store/gvw3a4gp5vh54y8qyshca78wi7vyq7vr-r-attempt-0.3.1/library:/nix/store/9k8z2p8y5k0wn5ajbzxw8d5nqbffiqjw-r-rlang-1.2.0/library:/nix/store/251hc3m9pqnwp3d2n9818q5zxqpqf8xb-r-here-1.0.2/library:/nix/store/vylvj88zrkspl7skiz2ak4zjz842f25x-r-rprojroot-2.1.1/library:/nix/store/ndrmgama6nj8f39jndxnzyarj7rkmxwq-r-htmltools-0.5.9/library:/nix/store/7rrynw00z33jccfsfbbnq7jsckgicr61-r-base64enc-0.1-6/library:/nix/store/f3kv34vx2rzgk8v1q26jw7rwjbkfmix3-r-digest-0.6.39/library:/nix/store/0dnpzkn8ngab1wg613q7kbgvlmmnkjd3-r-fastmap-1.2.0/library:/nix/store/4fhsqxd0qqzkqxcxyj350gzv4girpnv1-r-shiny-1.13.0/library:/nix/store/zdszvlvjya59kjm8z4bjjd2d8vcagsxn-r-R6-2.6.1/library:/nix/store/l51b6yp3xb5bkl7isyibw43ks375q5vv-r-bslib-0.11.0/library:/nix/store/kvc3lk92dr1182gb7bazq7605s87wdih-r-cachem-1.1.0/library:/nix/store/52gnci1pgzln2aq579zinh802qlgwaif-r-jquerylib-0.1.4/library:/nix/store/629gkg6cav1ninz75yq9j4a2xga4mfwb-r-jsonlite-2.0.0/library:/nix/store/xg2j4zj9ykkkwc1lxmphrv87kn3q3zij-r-lifecycle-1.0.5/library:/nix/store/c0rsll7dm2xp0mi8csf1n95cdjg91pys-r-cli-3.6.6/library:/nix/store/qns25163j7nhrwqx43ywi5ih6lhq4p8v-r-memoise-2.0.1/library:/nix/store/pv1rfwvjsq9k8x5ks4rbixb5l9l91krq-r-mime-0.13/library:/nix/store/gjsc45bv22nng9f2yqa07v2v0p23lfij-r-sass-0.4.10/library:/nix/store/bq0g276a4mp3fkls5plr6g8lxw3jlyww-r-fs-2.1.0/library:/nix/store/46xj2bww8nya3xzs7mhv20l6wxpv5mi7-r-rappdirs-0.3.4/library:/nix/store/4bkjpq0dify39whabcjqapl7nyap5f7l-r-commonmark-2.0.0/library:/nix/store/mx32a28r6hdh4vlvvlnc4pz2bd9bw0cv-r-fontawesome-0.5.3/library:/nix/store/qqiwdfs27k3l6nkqyn9126via04h8ay1-r-glue-1.8.1/library:/nix/store/c3kckhi3iqm31xihadxpiq2rpnjgdpb8-r-httpuv-1.6.17/library:/nix/store/mc7xmba2pb15ghb47a2jnrnp494n7zjw-r-Rcpp-1.1.1-1.1/library:/nix/store/8zbrjah8d7isacd6w4khdwji8xkg5bpr-r-later-1.4.8/library:/nix/store/zadi0hyf551h49a0bk42crb3fiwi4jnx-r-promises-1.5.0/library:/nix/store/nc4a7rxaz6sjyq3dh3rgd7qnr929na49-r-magrittr-2.0.5/library:/nix/store/bmb3nvpj6813glks7l8klkxjdm4aap8z-r-otel-0.2.0/library:/nix/store/jjsqn3hz05mg02wjybakb6cxqy2na206-r-sourcetools-0.1.7-2/library:/nix/store/5z2l0ajw4y3l4aszxlpawh88xhv67pgz-r-withr-3.0.2/library:/nix/store/ak2n09bs99rygw74f3nmlx76wl755wdn-r-xtable-1.8-8/library:/nix/store/3d1kfqa1zk5yksqw33zgyi3zc664rv3n-r-processx-3.9.0/library:/nix/store/y6bq6v1h4dqj0i373q2adn6w0qna0fk3-r-ps-1.9.3/library:/nix/store/5nakrfp78n1bgj3xh8mnfi761lnn6dh9-r-DT-0.34.0/library:/nix/store/vb94b6n76y8p6mwl5ng5in3y9mcwx99m-r-crosstalk-1.2.2/library:/nix/store/r8ndbhcwnwr0rrgliixisnh6p2y05520-r-lazyeval-0.2.3/library:/nix/store/bn696m0kill89cjdhlrassdpf3sq2k2c-r-htmlwidgets-1.6.4/library:/nix/store/dz9vbhgqibp38avx8vh3yqh18skw1isd-r-knitr-1.51/library:/nix/store/7hjan8j0gx1r9x82cfd7qwpprrkrli9b-r-evaluate-1.0.5/library:/nix/store/b9h86sw9mq3c2g604psxxvqndwlwnd9r-r-highr-0.12/library:/nix/store/r6zf4vnd4vzzar35912fylkhpjzn44xl-r-xfun-0.57/library:/nix/store/fckvaik87cy2v927k4zgh8gaqd6s8z1s-r-rmarkdown-2.31/library:/nix/store/4vixqvf6l9iafvyg4jz76bx3qihhwydn-r-tinytex-0.59/library:/nix/store/v23qb96ypfnh6kmz5ymm6b06yg60qlw3-r-shinydashboard-0.7.3/library:/nix/store/gd5l5byyz8qlyr0s1b3rjp88zc5g959y-r-shinyWidgets-0.9.1/library:/nix/store/z67z0z80gfmraiihzi6wi89k7anmd359-r-dygraphs-1.1.1.6/library:/nix/store/ald5cn6vn6zyanmb28hhflri7pixxfr9-r-xts-0.14.2/library:/nix/store/jas16f5pg6d43b0z8i3j9jqr4xdbwcs1-r-zoo-1.8-15/library:/nix/store/8crcmlhlbpy64jylhfw2v2d8n6gcqv43-r-lattice-0.22-9/library:/nix/store/sn68gqd1fc5pyh7482f034z30830csh0-r-RcppRoll-0.3.2/library:/nix/store/jw6mbkwrjx1pzfljf3kki6xv0w11zhz2-r-shinyjs-2.1.1/library:/nix/store/fmz2fzpg18g4bpzlviqrw20az6f72842-r-pracma-2.4.6/library:/nix/store/kgbdr0sp0yhz5yd85iyg6z8kics4963v-r-fresh-0.2.2/library:/nix/store/kbvd90fbabi41d2f7nnc401417j49pxj-r-rstudioapi-0.18.0/library:/nix/store/5axki0356aixkzzv9n98rwlimwdxgf0r-r-changepoint-2.3/library:/nix/store/2cyzg3rj5gi4zdvgm0vfhkfpsgaqk29i-r-gridExtra-2.3/library:/nix/store/pgjkzinzrciyxjjmiabdb1by4n8840h0-r-gtable-0.3.6/library:/nix/store/qw58kn8v342ic2f34zdxkgmzq6mlmkdz-r-shinycssloaders-1.1.0/library:/nix/store/kp29ay7xvn1f7m2lkbfvghgkdb3mfxsf-r-hexbin-1.28.5/library:/nix/store/362b55c9rda52zpb68i5xzx6381fr90h-r-depmixS4-1.5-1/library:/nix/store/jfmwmmn46ppsygcvx146x976bbyvbm6c-r-MASS-7.3-65/library:/nix/store/di6qj3qa38iv44xqiyby244fhjs9gb6h-r-Rsolnp-2.0.1/library:/nix/store/vp78h43hmpy847326cqhnwjpgi27ni58-r-RcppArmadillo-15.2.6-1/library:/nix/store/msigf5i1sknjsmbjmrymzqfwb4q65mqr-r-future.apply-1.20.2/library:/nix/store/jqzycz843gg041nxvl2kfa82n288khf2-r-future-1.70.0/library:/nix/store/551n6acs7cabb252p9z4fzv81041iq91-r-globals-0.19.1/library:/nix/store/c63mvs7lf983vznjw6xj21gdngqpfsml-r-codetools-0.2-20/library:/nix/store/xqc1p2kksp5c9m25brdfgkv1w4jamz4d-r-listenv-0.10.1/library:/nix/store/awj2gy0in1q6z9bh7njg57fk0q3i4fii-r-parallelly-1.47.0/library:/nix/store/m1vyvipln2cilk5q0fss3pplk2pycx8q-r-numDeriv-2016.8-1.1/library:/nix/store/n7pm60750cxnayiva7yrcfwjgkvglz27-r-truncnorm-1.0-9/library:/nix/store/a8b5yblj9v50bcp69l3p0zzm21qxihms-r-nlme-3.1-169/library:/nix/store/6pb236j50ln0fl091c4v9n6clzq6fq33-r-nnet-7.3-20/library:/nix/store/xlbck66b7xxbq8jm8hmg276cxdjh7wij-r-RColorBrewer-1.1-3/library:/nix/store/prwd7bh7xz7b4qq2s6v2n2i11yr8cxiq-r-data.table-1.18.4/library:/nix/store/q9m4rrwpcn4mn83w2sv9brvrhip2rrgy-r-cowplot-1.2.0/library:/nix/store/rvc93ky0f950j84kszdn7pf0nm4ymfdg-r-ggplot2-4.0.3/library:/nix/store/qjgx6jgsgha9chx1ssi5yq6kb62lcx9i-r-S7-0.2.2/library:/nix/store/jvgd4iw2s01hl7dgrlq1fqjlzy6w9rhm-r-isoband-0.3.0/library:/nix/store/2qfa1rf4bdl7jd1wy3klgnkxi0x9cinp-r-cpp11-0.5.5/library:/nix/store/10cdx7bsiwrcx79fvqzn2jcmqlcgspal-r-scales-1.4.0/library:/nix/store/klsxg7z0rm079jqf1k18ap1gh6vn25s1-r-farver-2.1.2/library:/nix/store/0195r8fvz93rbmpdpkkr4ima9ww83nl6-r-labeling-0.4.3/library:/nix/store/59ydjrjgf190cw9ay5r5di6rdbk27r42-r-viridisLite-0.4.3/library:/nix/store/0pkxx3f9d63ixvhxnc8ipc4jk35afxk7-r-vctrs-0.7.3/library:/nix/store/jsw6bbq32d4x75hmx3jcnp0180k1dj5l-r-broom-1.0.13/library:/nix/store/ndazvyjqlkpcqk1842f6qily854dgaap-r-backports-1.5.1/library:/nix/store/3p72is31anxihdv5b3pyhgsfpmvz88b0-r-dplyr-1.2.1/library:/nix/store/c2k643kshmngvcfvamvzwlqxgrrkj9ir-r-generics-0.1.4/library:/nix/store/4s7d1gpcxgpywqqvvcdfr9lf1sszydsa-r-pillar-1.11.1/library:/nix/store/r19lsln1b5hky4k139q9qya9zkw4graa-r-utf8-1.2.6/library:/nix/store/iyym5smvqq93hx3yv8s3y2hqdk0f02z8-r-tibble-3.3.1/library:/nix/store/jh4wk1l3nbwlj2w8hik3qxn1i1ayicis-r-pkgconfig-2.0.3/library:/nix/store/7lxd39jn4vyl81yi2l3mr5bv5dkx19kh-r-tidyselect-1.2.1/library:/nix/store/cwhc5dgk8h73rbq3ppmxhbgfccpzxkqn-r-purrr-1.2.2/library:/nix/store/8nmpxbfbmdb7mr2nj6qbhb7lxd2vilg0-r-stringr-1.6.0/library:/nix/store/pgwi02zh03mm44d8jg5b94zyhm3ysl5b-r-stringi-1.8.7/library:/nix/store/0cp179xqimrn8iyjf20ffh3vpnhlvgr4-r-tidyr-1.3.2/library:/nix/store/b0cp9yz8hkqpxki6i1xak92bwnrwlwq7-r-drc-3.0-1/library:/nix/store/6qf0q6jdsv1hzrjqndnj2sf48nd6an0r-r-car-3.1-5/library:/nix/store/pg7z5b2blrdlgfkgz6apccbvf3d7xxix-r-Formula-1.2-5/library:/nix/store/qpw7lx29j6w928i9gha2qwlc2aynwpm6-r-abind-1.4-8/library:/nix/store/mk0gwsriabvrg1290k4n290lb9v28xhf-r-carData-3.0-6/library:/nix/store/yk062h2ryf336isssj70sgn4rkjb9m8m-r-lme4-2.0-1/library:/nix/store/9kxyylkk3jjrf9iv2sj4yxsx1z5db00f-r-Matrix-1.7-5/library:/nix/store/37s4pbvv40d390bc5q7vpjk5i81di5rs-r-RcppEigen-0.3.4.0.2/library:/nix/store/0r7ksg2hdijrm6wlrhrkn4ififz7yldk-r-Rdpack-2.6.6/library:/nix/store/jgg2jr7f0213nxk7ifijdbhxch4g5fxb-r-rbibutils-2.4.1/library:/nix/store/jbppm7qglra0r954isw25wcm7mjx0lzd-r-boot-1.3-32/library:/nix/store/49q9ckz5kz2qb98lfc7wzd64rrmnnsv4-r-minqa-1.2.8/library:/nix/store/wwv4g9ra64wk245jj4g25ajr28dnisfc-r-nloptr-2.2.1/library:/nix/store/ql6sqkqyl56nryspqp26z3bpmff6vdfc-r-reformulas-0.4.4/library:/nix/store/2qp3rv6vyyhncgpdy0b50a6y0snzl3rq-r-mgcv-1.9-4/library:/nix/store/14qp5sz6imclc8pl5kylb8c3mhqc0pcd-r-pbkrtest-0.5.5/library:/nix/store/wvxlqv2kal7lmdzkmqi65nzn5whkkbha-r-doBy-4.7.1/library:/nix/store/8bymyvmlz1q4mfag0sjp392kdny0xrj9-r-Deriv-4.2.0/library:/nix/store/dmsljyzhlsgw3n5s44ki8cssinjida2d-r-forecast-9.0.2/library:/nix/store/8in6fxfwyhn2ch5p5xf2cz6xpsa24q2h-r-colorspace-2.1-2/library:/nix/store/bw3x3px3jc4n6iym7cpjjfnww0czbk33-r-fracdiff-1.5-4/library:/nix/store/s8a0182s4j8fhcry6kl268yksg9cz0hc-r-lmtest-0.9-40/library:/nix/store/41vvxl2kdkybcnsals6s7218ivjh38li-r-timeDate-4052.112/library:/nix/store/y6l4p3a133rnvr6w8q1ydxz9sh1i575k-r-urca-1.3-4/library:/nix/store/mxjacsxqw03x8xsfzc92i924cayd57gy-r-microbenchmark-1.5.0/library:/nix/store/ja6855fa5xjdhahws1k4chjdj5zi29ci-r-modelr-0.1.11/library:/nix/store/l6srlc3hlvhh9qr2siyr0qsk7dx5rch4-r-quantreg-6.1/library:/nix/store/fwvyrpa04l4v4vnhkg60hiv03ir02mm9-r-MatrixModels-0.5-4/library:/nix/store/alj68a041abc3xz4pwml4ixhm1i1qla9-r-SparseM-1.84-2/library:/nix/store/3612v7zjpfqfia8nw3xcvpi4z45fyr60-r-survival-3.8-6/library:/nix/store/p4w7r6907mh6g472xpc9sfk9ik6jz591-r-gtools-3.9.5/library:/nix/store/8s6xbh7ma7nnssjfzlrf94wxh6ybmg7w-r-multcomp-1.4-30/library:/nix/store/ln6dag2i58spk34qjrkl5byiwcp8zlhy-r-TH.data-1.1-5/library:/nix/store/2x14vl2b5k96nm3wwi7s6xq489nbszfr-r-mvtnorm-1.3-7/library:/nix/store/s2iiik19ab26bxha294xwjvm1bvy3w8y-r-sandwich-3.1-1/library:/nix/store/r0nwxrir60jbwrxvhrlk8p0y7kr0xrkj-r-plotrix-3.8-14/library:/nix/store/j427y6w5czqkqqax2cvz1rv2ywsyrivi-r-truncdist-1.0-2/library:/nix/store/w7fs4kngwa2j61qz6j8vqw0m1r2bxh5a-r-evd-2.3-7.1/library:/nix/store/cmy3k4vj8dsfh1lhbrvxjzr249h5vf21-r-colourpicker-1.3.0/library:/nix/store/56fw0bzp8n00in08zdhjvyfsczkhlyhq-r-miniUI-0.1.2/library:/nix/store/80j46ibr5hfvzlxmv8vm4dqah96sp75m-r-minpack.lm-1.2-4/library:/nix/store/wjv3sqv3hnkws9h21kl28dc7kb3p6iq6-r-shinyFiles-0.9.3/library:/nix/store/a73yn3ixj4bc6xq2p4vqjknc4apaaxyb-r-flexdashboard-0.6.3/library:/nix/store/q8fmf77yp4cz163qpia6kf44cakp2xik-r-ggtext-0.1.2/library:/nix/store/rsspnqca7mmh1g9izg95jl6bfgj1zd8m-r-gridtext-0.1.6/library:/nix/store/k9vjj2pqqz6h139y4srvfv0wwlxjrr4b-r-curl-7.1.0/library:/nix/store/p5nc4r2vhy767c632nlmsl51cya2dnj5-r-jpeg-0.1-11/library:/nix/store/p815fqb3swfnqzzadqd7y4sgyf770q3y-r-markdown-2.0/library:/nix/store/21sdz9xsys0j476yf1rm84l1891rgqmf-r-litedown-0.9/library:/nix/store/8zjzsi2gkn27izh1zjcd6ryxcfx9y42a-r-png-0.1-9/library:/nix/store/6yxh03ik3x4hzbgwyzk1hc350d3jwgg2-r-xml2-1.5.2/library:/nix/store/vsada8m7639dy4azbkv5bxczwjj24gqp-r-readr-2.2.0/library:/nix/store/sxc1m4sn42rg8m2qblm8n1w5rh7rl4md-r-clipr-0.8.0/library:/nix/store/ag9246gaprnbn7zk29lkgnhck7sl2388-r-crayon-1.5.3/library:/nix/store/wmbjkis7w0x5ka0yyd61wa4mqgm1x432-r-hms-1.1.4/library:/nix/store/cx17l85pzahzkwvlapapgx7mixqrkiky-r-tzdb-0.5.0/library:/nix/store/9jm3pg32y24jn8wygvjwib4mwf1sdr3j-r-vroom-1.7.1/library:/nix/store/vmddzi2v208h2zbdhbgdrvy51g29cgay-r-bit64-4.8.2/library:/nix/store/qvd5fx69w0rk2j3rc15njgcxszkisdyl-r-bit-4.6.0/library:/nix/store/mi0qd68n4j3kqnbqp0y1m3rf25m14wk2-r-progress-1.2.3/library:/nix/store/r74ywh6awb4s5gv70qayn51nqmrnjggc-r-prettyunits-1.2.0/library:/nix/store/j9jg9ksd5g2yfwf68v24qc2xlijcv58l-r-readxl-1.5.0/library:/nix/store/y3gh064fd8k39036rr9splc3h6dfhll4-r-cellranger-1.1.0/library:/nix/store/g924v73z6bxi16zca01ny3id10y2jmjp-r-rematch-2.0.0/library:/nix/store/xhgil63xbqla3h5l9vsgmvjpx89c6vhv-r-magick-2.9.1/library:/nix/store/1gmn0d9lhsqa339c34k5xip58v1pqsqb-r-rsvg-2.7.0/library:/nix/store/mf9yclfkkwbdvb7lvkrwvai0ad2cl74i-r-pdftools-3.9.0/library:/nix/store/ffvy5cnf6vi5s08756b90ddd838hhxrk-r-qpdf-1.4.1/library:/nix/store/iy806dvf88555b3930yjjswysdvs0jrm-r-askpass-1.2.1/library:/nix/store/pn7idxfqmjci4x2gxvdc7lsjl3d0cyiy-r-sys-3.4.3/library'
 export R_LIBS_SITE
-SHELL='/nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15/bin/bash'
+SHELL='/nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9/bin/bash'
 export SHELL
 SIZE='size'
 export SIZE
@@ -75,11 +75,12 @@ STRINGS='strings'
 export STRINGS
 STRIP='strip'
 export STRIP
-XDG_DATA_DIRS='/nix/store/zi11gd05qg6ryi81d3difs416anyz7lp-bash-interactive-5.2-p15/share:/nix/store/f03dll3arwa0pzp4r5c93wxrrqjqx217-patchelf-0.15.0/share'
+XDG_DATA_DIRS='/nix/store/bbzjxfam8vv1nyikn5dsrazsw4ya5vzx-bash-interactive-5.3p9/share:/nix/store/if2h609psbpg1ysf1m27dpshjk2wzpk4-patchelf-0.15.2/share'
 export XDG_DATA_DIRS
 __structuredAttrs=''
 export __structuredAttrs
-buildInputs='/nix/store/rmnh3ys0ia2k6qljsn4l48lq4aaf0qkp-R-4.3.1 /nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2 /nix/store/7jc1bc9pawsnms78m9ksslambz8h28gm-r-ggplot2-3.4.2 /nix/store/ib16ay7m3jcyrjj9cxi0fyd6yh0h0mvn-r-scales-1.2.1 /nix/store/haga5ix7r0zmgn5z12w6y56xma2syc7r-r-purrr-1.0.1 /nix/store/yjna1ajsv98rcvr9b0vyvm1w0fw1b2r5-r-readr-2.1.4 /nix/store/yh3j6dgqfbcd37s7sh9f6h0p65g234yb-r-tidyr-1.3.0 /nix/store/npi8xri2k1099lhp0rn4pvqsjjx3ly0k-r-dplyr-1.1.2 /nix/store/wgv3171bpihp6na6bfi7dw619j91y53r-r-ggtext-0.1.2 /nix/store/i2by9dhyw774ffqbmh6bp1ljkmh8vxmb-r-here-1.0.1 /nix/store/f5bjznfhriapsyl41yxnc03866vb18h6-r-readxl-1.4.2 /nix/store/iq2vpxhip614h4cr8ffj67znyyqxy4gh-r-data.table-1.14.8 /nix/store/a342kajzgbr02p6n1rsdsavf08wxw969-r-cowplot-1.1.1 /nix/store/mpcm3av4y95v8h7gzcib7p3rza7jj3hs-r-magick-2.7.4 /nix/store/z41amcf5v444avg70rbwf49npczlqz42-r-rsvg-2.4.0 /nix/store/3z8gv836b2yy3yf9l3yj420j1d9bccb3-r-pdftools-3.3.3 /nix/store/c7a4vr1a10gv5yq2h53krfxj6pf627p3-r-RcppRoll-0.3.0 /nix/store/8g64syvkxb8382m2y7yy9iinmbjb9xb7-r-depmixS4-1.5-0 /nix/store/k56ijwkgbzbw94w0k204ibx14g0zpy2b-r-changepoint-2.2.4'
+_substituteStream_has_warned_replace_deprecation='false'
+buildInputs='/nix/store/dx6jhqw0jh2x9abn97y5llkkh2dnrlf7-R-4.6.0 /nix/store/nridlsj7xipxipcnmwgp0gflxdi9bcgl-texlive-combined-2025 /nix/store/5ngmmxm9y1zmc25vy8mdiw9vmc2f47v0-r-lasertrapr /nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1 /nix/store/rvc93ky0f950j84kszdn7pf0nm4ymfdg-r-ggplot2-4.0.3 /nix/store/10cdx7bsiwrcx79fvqzn2jcmqlcgspal-r-scales-1.4.0 /nix/store/cwhc5dgk8h73rbq3ppmxhbgfccpzxkqn-r-purrr-1.2.2 /nix/store/vsada8m7639dy4azbkv5bxczwjj24gqp-r-readr-2.2.0 /nix/store/0cp179xqimrn8iyjf20ffh3vpnhlvgr4-r-tidyr-1.3.2 /nix/store/3p72is31anxihdv5b3pyhgsfpmvz88b0-r-dplyr-1.2.1 /nix/store/q8fmf77yp4cz163qpia6kf44cakp2xik-r-ggtext-0.1.2 /nix/store/251hc3m9pqnwp3d2n9818q5zxqpqf8xb-r-here-1.0.2 /nix/store/j9jg9ksd5g2yfwf68v24qc2xlijcv58l-r-readxl-1.5.0 /nix/store/prwd7bh7xz7b4qq2s6v2n2i11yr8cxiq-r-data.table-1.18.4 /nix/store/q9m4rrwpcn4mn83w2sv9brvrhip2rrgy-r-cowplot-1.2.0 /nix/store/xhgil63xbqla3h5l9vsgmvjpx89c6vhv-r-magick-2.9.1 /nix/store/1gmn0d9lhsqa339c34k5xip58v1pqsqb-r-rsvg-2.7.0 /nix/store/mf9yclfkkwbdvb7lvkrwvai0ad2cl74i-r-pdftools-3.9.0 /nix/store/sn68gqd1fc5pyh7482f034z30830csh0-r-RcppRoll-0.3.2 /nix/store/362b55c9rda52zpb68i5xzx6381fr90h-r-depmixS4-1.5-1 /nix/store/5axki0356aixkzzv9n98rwlimwdxgf0r-r-changepoint-2.3'
 export buildInputs
 buildPhase='{ echo "------------------------------------------------------------";
   echo " WARNING: the existence of this path is not guaranteed.";
@@ -91,14 +92,14 @@ buildPhase='{ echo "------------------------------------------------------------
 } >> "$out"
 '
 export buildPhase
-builder='/nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15/bin/bash'
+builder='/nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9/bin/bash'
 export builder
 cmakeFlags=''
 export cmakeFlags
 configureFlags=''
 export configureFlags
 defaultBuildInputs=''
-defaultNativeBuildInputs='/nix/store/f03dll3arwa0pzp4r5c93wxrrqjqx217-patchelf-0.15.0 /nix/store/ihh5h6znyiyy7lmkkf9bj7k7gqwiq77b-update-autotools-gnu-config-scripts-hook /nix/store/h9lc1dpi14z7is86ffhl3ld569138595-audit-tmpdir.sh /nix/store/m54bmrhj6fqz8nds5zcj97w9s9bckc9v-compress-man-pages.sh /nix/store/wgrbkkaldkrlrni33ccvm3b6vbxzb656-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/bxsly8a56yb8kyrq03s82a3vyc8fqrb3-multiple-outputs.sh /nix/store/nf1lkdrhapsx5lr6diyxyjr7pb7r20gr-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/ngg1cv31c8c7bcm2n8ww4g06nq7s4zhm-set-source-date-epoch-to-latest.sh /nix/store/a9ndjg0b1ivi0av9m93vfkrndp7fqbw1-strip.sh /nix/store/bxic6j2whyg3z4h2x3xjyqgp7fl83bnp-gcc-wrapper-12.3.0'
+defaultNativeBuildInputs='/nix/store/if2h609psbpg1ysf1m27dpshjk2wzpk4-patchelf-0.15.2 /nix/store/0vj9lp345wbhfdagi0vr0wmczyjdsk3f-update-autotools-gnu-config-scripts-hook /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh /nix/store/pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh /nix/store/vdaz6sk455r8sbpi7wzaf9vlz5i9yyvx-gcc-wrapper-15.2.0'
 depsBuildBuild=''
 export depsBuildBuild
 depsBuildBuildPropagated=''
@@ -128,14 +129,14 @@ declare -a envHostHostHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
 declare -a envHostTargetHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
 declare -a envTargetTargetHooks=('addRLibPath' )
 declare -a fixupOutputHooks=('if [ -z "${dontPatchELF-}" ]; then patchELF "$prefix"; fi' 'if [[ -z "${noAuditTmpdir-}" && -e "$prefix" ]]; then auditTmpdir "$prefix"; fi' 'if [ -z "${dontGzipMan-}" ]; then compressManPages "$prefix"; fi' '_moveLib64' '_moveSbin' '_moveSystemdUserUnits' 'patchShebangsAuto' '_pruneLibtoolFiles' '_doStrip' )
-initialPath='/nix/store/cbzwjj38mvy6sz7k9wpl33sa5mgxx5j3-coreutils-9.3 /nix/store/w34ybgxqmq1wr8wq9igf000ysb8rr7g5-findutils-4.9.0 /nix/store/fz6r3rl8n4jr03by993xrrdxqwjgbilz-diffutils-3.10 /nix/store/f9w6388r6q94kd2d8mad6lk7f84a6frq-gnused-4.9 /nix/store/7ch1llcm71yxakj661n576rjw2ms34d9-gnugrep-3.11 /nix/store/5xvr6lnhq6r3xhdpbpcg8gl4wnh1vy8c-gawk-5.2.2 /nix/store/z7ziky1qlp3qajmrri2flizfhm0z42gk-gnutar-1.34 /nix/store/p9izlk263bcpxgxvwqr481ll12h76djp-gzip-1.12 /nix/store/g68938vnlm6xgi0iwgxkfh5c508gfzpf-bzip2-1.0.8-bin /nix/store/j9j3yyxsi5ifnddmfy2f4d0kml8kk57b-gnumake-4.4.1 /nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15 /nix/store/79igbz7zlp26cy9jfnh79kzkv0nkv7l6-patch-2.7.6 /nix/store/9j8d6ksvsah1iwd7zgj8k6zslzkmx6ka-xz-5.4.3-bin /nix/store/r47c10hpsxk1kfbkjyg76cjni71365vg-file-5.44'
+initialPath='/nix/store/cp7wjv1pl4wapfk48svvizxd089v9h0a-coreutils-9.11 /nix/store/f4bixss3h2i80asiz45aj4qmplvmam4k-findutils-4.10.0 /nix/store/x90w8bcl58l9va6xhvfjgwmwl45vjf0n-diffutils-3.12 /nix/store/68d86idclxs6bfaqprmdx052xqy9qlv9-gnused-4.10 /nix/store/p48bl1kiw42fakak404srawmlr730b7j-gnugrep-3.12 /nix/store/cb4h2p8j9m45riqawxlfndpz4arlv4rs-gawk-5.4.0 /nix/store/fq62mc3s8ddxgk1nvlbzly2zmr7v2cax-gnutar-1.35 /nix/store/ljxnca2bb04vlrhivnl7j7p1ph9xz4sg-gzip-1.14 /nix/store/bnjhp47nmncm9jlrv6q77hpqwbzxmafr-bzip2-1.0.8-bin /nix/store/5hndr36f8c9d9z305r27z6dxkhysng95-gnumake-4.4.1 /nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9 /nix/store/bx13mhzpi1va0gccy86ycpbdj9agaw46-patch-2.8 /nix/store/68hf1657rfhnzi3s0l3gmqjjh1pr54dy-xz-5.8.3-bin /nix/store/cqzmdgzwvi3xv3pfl4zymj7yaprkp7c8-file-5.48'
 mesonFlags=''
 export mesonFlags
 name='nix-shell-env'
 export name
-nativeBuildInputs='/nix/store/kk733xskd9mhd4xlfjr0xf0hpna89lan-bash-interactive-5.2-p15-dev'
+nativeBuildInputs='/nix/store/8mp5f2yh8p5xicpiv9s449zl94yhqw7v-bash-interactive-5.3p9-dev'
 export nativeBuildInputs
-out='/home/brent/git/lasertrapr-paper/outputs/out'
+out='/home/myolab/lab/lasertrapr-paper/outputs/out'
 export out
 outputBin='out'
 outputDev='out'
@@ -152,21 +153,21 @@ patches=''
 export patches
 phases='buildPhase'
 export phases
-pkg='/nix/store/bxic6j2whyg3z4h2x3xjyqgp7fl83bnp-gcc-wrapper-12.3.0'
+pkg='/nix/store/vdaz6sk455r8sbpi7wzaf9vlz5i9yyvx-gcc-wrapper-15.2.0'
 declare -a pkgsBuildBuild=()
-declare -a pkgsBuildHost=('/nix/store/kk733xskd9mhd4xlfjr0xf0hpna89lan-bash-interactive-5.2-p15-dev' '/nix/store/zi11gd05qg6ryi81d3difs416anyz7lp-bash-interactive-5.2-p15' '/nix/store/f03dll3arwa0pzp4r5c93wxrrqjqx217-patchelf-0.15.0' '/nix/store/ihh5h6znyiyy7lmkkf9bj7k7gqwiq77b-update-autotools-gnu-config-scripts-hook' '/nix/store/h9lc1dpi14z7is86ffhl3ld569138595-audit-tmpdir.sh' '/nix/store/m54bmrhj6fqz8nds5zcj97w9s9bckc9v-compress-man-pages.sh' '/nix/store/wgrbkkaldkrlrni33ccvm3b6vbxzb656-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/bxsly8a56yb8kyrq03s82a3vyc8fqrb3-multiple-outputs.sh' '/nix/store/nf1lkdrhapsx5lr6diyxyjr7pb7r20gr-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/ngg1cv31c8c7bcm2n8ww4g06nq7s4zhm-set-source-date-epoch-to-latest.sh' '/nix/store/a9ndjg0b1ivi0av9m93vfkrndp7fqbw1-strip.sh' '/nix/store/bxic6j2whyg3z4h2x3xjyqgp7fl83bnp-gcc-wrapper-12.3.0' '/nix/store/kcp78dk7h5gcs7d4qss7rbz3skxhzdnn-binutils-wrapper-2.40' )
+declare -a pkgsBuildHost=('/nix/store/8mp5f2yh8p5xicpiv9s449zl94yhqw7v-bash-interactive-5.3p9-dev' '/nix/store/bbzjxfam8vv1nyikn5dsrazsw4ya5vzx-bash-interactive-5.3p9' '/nix/store/if2h609psbpg1ysf1m27dpshjk2wzpk4-patchelf-0.15.2' '/nix/store/0vj9lp345wbhfdagi0vr0wmczyjdsk3f-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh' '/nix/store/vdaz6sk455r8sbpi7wzaf9vlz5i9yyvx-gcc-wrapper-15.2.0' '/nix/store/nhjmc8clp6igx6n6zrjxlh7zri78p7ng-binutils-wrapper-2.46' )
 declare -a pkgsBuildTarget=()
 declare -a pkgsHostHost=()
-declare -a pkgsHostTarget=('/nix/store/rmnh3ys0ia2k6qljsn4l48lq4aaf0qkp-R-4.3.1' '/nix/store/yqkw8kn1awij3v3kvm976vlbz1sc1403-ghostscript-with-X-10.01.2' '/nix/store/7jc1bc9pawsnms78m9ksslambz8h28gm-r-ggplot2-3.4.2' '/nix/store/i2sc0dz0r5mpzs5dn9fspvn1xz1x9cw8-r-cli-3.6.1' '/nix/store/ik104w80s61l9yavh2v3xpwiwm9z7ia8-r-glue-1.6.2' '/nix/store/93wc5j1h1ym25ypnh4ghy8czmhrim7if-r-gtable-0.3.3' '/nix/store/ghwrm7z63glq659kbd9mnf0d5g9blwmd-r-lifecycle-1.0.3' '/nix/store/f3xzwx7z7f49jwyajn3dvf6il32s52by-r-rlang-1.1.1' '/nix/store/f3xzwx7z7f49jwyajn3dvf6il32s52by-r-rlang-1.1.1' '/nix/store/gpq0c9l6qpx6rb8vv84jrznzf900cvv6-r-isoband-0.2.7' '/nix/store/6ga0hp8l0w6rbk93hpx5d3lg6hmzj03p-r-MASS-7.3-60' '/nix/store/paqvj467jr9zsikbpch9chgr6zi1i38h-r-mgcv-1.8-42' '/nix/store/6z9srakx44286rwfavysrww55sckj22f-r-Matrix-1.5-4.1' '/nix/store/w6ixwckfkjs2qp8z0xiay8yd5c4k8505-r-lattice-0.21-8' '/nix/store/sr7imd7jj240dq05mizvbc8fjaavslkp-r-nlme-3.1-162' '/nix/store/ib16ay7m3jcyrjj9cxi0fyd6yh0h0mvn-r-scales-1.2.1' '/nix/store/xnprfync2373da0p0hqmxi76ykd3yj0v-r-farver-2.1.1' '/nix/store/dv7021dwkmwg2kpkjh9m86v6q8kab4mi-r-labeling-0.4.2' '/nix/store/6prhxyl4qhl1hvx81qdy5i7h5inq4mzi-r-munsell-0.5.0' '/nix/store/mjq9fp4r6aa3yy3qfnhrsh81gcvg562c-r-colorspace-2.1-0' '/nix/store/grrlif8qspn9l5hv2jwfvfmi2v52l22c-r-R6-2.5.1' '/nix/store/1746sgpgkwx7pdncl1zxqg7bsd9h4p86-r-RColorBrewer-1.1-3' '/nix/store/1p6lgvyz662x79yrpjaj6zxrmgcarw84-r-viridisLite-0.4.2' '/nix/store/6l4s20i9851kn8qc6r985ghbv4gm4zqy-r-tibble-3.2.1' '/nix/store/3kkrwfbsk1hmc5lp90nkphkwspqhw43w-r-fansi-1.0.4' '/nix/store/2h98qsr4q3415yn7za2f8nsq665h6wk1-r-magrittr-2.0.3' '/nix/store/b7c4mwl10rcpmgb1rjxssb1jkknx6qdq-r-pillar-1.9.0' '/nix/store/lf2yrxqzfd2043i3fp8phgbcg1mjz1k6-r-utf8-1.2.3' '/nix/store/4rvcnz5rw2ydcqdjibwdh5vgi9pwkv4f-r-vctrs-0.6.3' '/nix/store/h7zadi5whkghrfymfxirkzkgv9i6q0hj-r-pkgconfig-2.0.3' '/nix/store/k0hapihxps66hgvbl99ixzlfd0h4cvc2-r-withr-2.5.0' '/nix/store/haga5ix7r0zmgn5z12w6y56xma2syc7r-r-purrr-1.0.1' '/nix/store/yjna1ajsv98rcvr9b0vyvm1w0fw1b2r5-r-readr-2.1.4' '/nix/store/9pyw3rnhrw8sj90ngm7f8rz483by7scd-r-clipr-0.8.0' '/nix/store/5ps3zdf17k28vi090l9ww5xd8v9rpiq8-r-cpp11-0.4.3' '/nix/store/kshclsy9w15zgch4l8j28ggfazan0hyi-r-crayon-1.5.2' '/nix/store/k90jvh66cw2fmxhr8jz5f30h4b84nb6v-r-hms-1.1.3' '/nix/store/ywwm6qnkjmn1bfaibgi77l20grhrh32y-r-tzdb-0.4.0' '/nix/store/28sh9cbrg1d8649s79rwzsfgjxcrk7wz-r-vroom-1.6.3' '/nix/store/2aiiki8np3032i6c88k32qb6k2lcszv4-r-bit64-4.0.5' '/nix/store/1n719hpihj8b8z47yrhzcm00d4mlyaml-r-bit-4.0.5' '/nix/store/gak1xdm38j9v20jvg6dxc0lf0linjx97-r-progress-1.2.2' '/nix/store/f6znznx8r6c89xvd056kpxb9vm2lviql-r-prettyunits-1.1.1' '/nix/store/1x77v288c9g25dj2y6m8c3mz6qbxz9rm-r-tidyselect-1.2.0' '/nix/store/yh3j6dgqfbcd37s7sh9f6h0p65g234yb-r-tidyr-1.3.0' '/nix/store/npi8xri2k1099lhp0rn4pvqsjjx3ly0k-r-dplyr-1.1.2' '/nix/store/y8arn1zixn4raypm9bq0nxjdwrx6w9f6-r-generics-0.1.3' '/nix/store/jp27qpzp9dwwf7jihpjgqi6mg61cb3da-r-stringr-1.5.0' '/nix/store/l5dr95dn5xgns9f3hm2c3wqqi48mv302-r-stringi-1.7.12' '/nix/store/wgv3171bpihp6na6bfi7dw619j91y53r-r-ggtext-0.1.2' '/nix/store/99cbdfhf5a24hwkn0qwkdrm1djz5kv36-r-gridtext-0.1.5' '/nix/store/1475nq4wsj29k1cwjlvfdlvg87r5vy8q-r-curl-5.0.1' '/nix/store/jmb33fvq6kgjfxabc7h74w17a87f7jvv-r-jpeg-0.1-10' '/nix/store/25ljvlq9rvbbjxflbsh00mqk8h7f44x2-r-markdown-1.7' '/nix/store/llmc01b6vm21fis25fdg2kkqwr1r0qq9-r-commonmark-1.9.0' '/nix/store/xvlxjrsfm35hskvccw0r4nwpspkp5jhz-r-xfun-0.39' '/nix/store/dca474cw00z5pnrwzf050qbw7140cwhp-r-png-0.1-8' '/nix/store/jpdkd8fchz0vl5dcldhbks7awpwfh3fi-r-Rcpp-1.0.10' '/nix/store/kchpmlsbns9mzb3gdhlg9zjr8gdlmvsx-r-xml2-1.3.4' '/nix/store/i2by9dhyw774ffqbmh6bp1ljkmh8vxmb-r-here-1.0.1' '/nix/store/56vzpd6fg2cxyi6ajc6nd2gxlyh7mn6l-r-rprojroot-2.0.3' '/nix/store/f5bjznfhriapsyl41yxnc03866vb18h6-r-readxl-1.4.2' '/nix/store/n78wma3ak2v5qfnm5x5g9rpk28jslrnv-r-cellranger-1.1.0' '/nix/store/12fpwhalypbc57kkbyr5dy0mb6bp1na8-r-rematch-1.0.1' '/nix/store/iq2vpxhip614h4cr8ffj67znyyqxy4gh-r-data.table-1.14.8' '/nix/store/a342kajzgbr02p6n1rsdsavf08wxw969-r-cowplot-1.1.1' '/nix/store/mpcm3av4y95v8h7gzcib7p3rza7jj3hs-r-magick-2.7.4' '/nix/store/z41amcf5v444avg70rbwf49npczlqz42-r-rsvg-2.4.0' '/nix/store/3z8gv836b2yy3yf9l3yj420j1d9bccb3-r-pdftools-3.3.3' '/nix/store/7lqiy5hpfvfsjh66sb24kbgq9s9rr5yb-r-qpdf-1.3.2' '/nix/store/3vcyw0h79ll35n2zaink80h0al18n8w0-r-askpass-1.1' '/nix/store/4v20isjm9aacpzlrx2vlbq9wfascm34z-r-sys-3.4.2' '/nix/store/c7a4vr1a10gv5yq2h53krfxj6pf627p3-r-RcppRoll-0.3.0' '/nix/store/8g64syvkxb8382m2y7yy9iinmbjb9xb7-r-depmixS4-1.5-0' '/nix/store/qwb37dbkr4dy9frpv6lc3z6xb1f3r8q0-r-nnet-7.3-19' '/nix/store/ipvz07mg590xz2b3sqdi790kwqji5cfh-r-Rsolnp-1.16' '/nix/store/xgn444jfiba76k5wl8wi4wx8isd1w9qx-r-truncnorm-1.0-9' '/nix/store/k56ijwkgbzbw94w0k204ibx14g0zpy2b-r-changepoint-2.2.4' '/nix/store/k9hh93l8cfrzh7hjp9bijlx2f4fw2qdb-r-zoo-1.8-12' )
+declare -a pkgsHostTarget=('/nix/store/dx6jhqw0jh2x9abn97y5llkkh2dnrlf7-R-4.6.0' '/nix/store/nridlsj7xipxipcnmwgp0gflxdi9bcgl-texlive-combined-2025' '/nix/store/5ngmmxm9y1zmc25vy8mdiw9vmc2f47v0-r-lasertrapr' '/nix/store/f1d3lzjgky19pnnr53bgikym7k1mh54i-r-config-0.3.2' '/nix/store/ligff6f6c295izks7lcns36ifnzrrp68-r-yaml-2.3.12' '/nix/store/9wjp4xyby36k89n7ch87zyb7cd25akjp-r-golem-0.5.1' '/nix/store/gvw3a4gp5vh54y8qyshca78wi7vyq7vr-r-attempt-0.3.1' '/nix/store/9k8z2p8y5k0wn5ajbzxw8d5nqbffiqjw-r-rlang-1.2.0' '/nix/store/251hc3m9pqnwp3d2n9818q5zxqpqf8xb-r-here-1.0.2' '/nix/store/vylvj88zrkspl7skiz2ak4zjz842f25x-r-rprojroot-2.1.1' '/nix/store/ndrmgama6nj8f39jndxnzyarj7rkmxwq-r-htmltools-0.5.9' '/nix/store/7rrynw00z33jccfsfbbnq7jsckgicr61-r-base64enc-0.1-6' '/nix/store/f3kv34vx2rzgk8v1q26jw7rwjbkfmix3-r-digest-0.6.39' '/nix/store/0dnpzkn8ngab1wg613q7kbgvlmmnkjd3-r-fastmap-1.2.0' '/nix/store/4fhsqxd0qqzkqxcxyj350gzv4girpnv1-r-shiny-1.13.0' '/nix/store/zdszvlvjya59kjm8z4bjjd2d8vcagsxn-r-R6-2.6.1' '/nix/store/l51b6yp3xb5bkl7isyibw43ks375q5vv-r-bslib-0.11.0' '/nix/store/kvc3lk92dr1182gb7bazq7605s87wdih-r-cachem-1.1.0' '/nix/store/52gnci1pgzln2aq579zinh802qlgwaif-r-jquerylib-0.1.4' '/nix/store/629gkg6cav1ninz75yq9j4a2xga4mfwb-r-jsonlite-2.0.0' '/nix/store/xg2j4zj9ykkkwc1lxmphrv87kn3q3zij-r-lifecycle-1.0.5' '/nix/store/c0rsll7dm2xp0mi8csf1n95cdjg91pys-r-cli-3.6.6' '/nix/store/qns25163j7nhrwqx43ywi5ih6lhq4p8v-r-memoise-2.0.1' '/nix/store/pv1rfwvjsq9k8x5ks4rbixb5l9l91krq-r-mime-0.13' '/nix/store/gjsc45bv22nng9f2yqa07v2v0p23lfij-r-sass-0.4.10' '/nix/store/bq0g276a4mp3fkls5plr6g8lxw3jlyww-r-fs-2.1.0' '/nix/store/46xj2bww8nya3xzs7mhv20l6wxpv5mi7-r-rappdirs-0.3.4' '/nix/store/4bkjpq0dify39whabcjqapl7nyap5f7l-r-commonmark-2.0.0' '/nix/store/mx32a28r6hdh4vlvvlnc4pz2bd9bw0cv-r-fontawesome-0.5.3' '/nix/store/qqiwdfs27k3l6nkqyn9126via04h8ay1-r-glue-1.8.1' '/nix/store/c3kckhi3iqm31xihadxpiq2rpnjgdpb8-r-httpuv-1.6.17' '/nix/store/mc7xmba2pb15ghb47a2jnrnp494n7zjw-r-Rcpp-1.1.1-1.1' '/nix/store/8zbrjah8d7isacd6w4khdwji8xkg5bpr-r-later-1.4.8' '/nix/store/zadi0hyf551h49a0bk42crb3fiwi4jnx-r-promises-1.5.0' '/nix/store/nc4a7rxaz6sjyq3dh3rgd7qnr929na49-r-magrittr-2.0.5' '/nix/store/bmb3nvpj6813glks7l8klkxjdm4aap8z-r-otel-0.2.0' '/nix/store/jjsqn3hz05mg02wjybakb6cxqy2na206-r-sourcetools-0.1.7-2' '/nix/store/5z2l0ajw4y3l4aszxlpawh88xhv67pgz-r-withr-3.0.2' '/nix/store/ak2n09bs99rygw74f3nmlx76wl755wdn-r-xtable-1.8-8' '/nix/store/3d1kfqa1zk5yksqw33zgyi3zc664rv3n-r-processx-3.9.0' '/nix/store/y6bq6v1h4dqj0i373q2adn6w0qna0fk3-r-ps-1.9.3' '/nix/store/5nakrfp78n1bgj3xh8mnfi761lnn6dh9-r-DT-0.34.0' '/nix/store/vb94b6n76y8p6mwl5ng5in3y9mcwx99m-r-crosstalk-1.2.2' '/nix/store/r8ndbhcwnwr0rrgliixisnh6p2y05520-r-lazyeval-0.2.3' '/nix/store/bn696m0kill89cjdhlrassdpf3sq2k2c-r-htmlwidgets-1.6.4' '/nix/store/dz9vbhgqibp38avx8vh3yqh18skw1isd-r-knitr-1.51' '/nix/store/7hjan8j0gx1r9x82cfd7qwpprrkrli9b-r-evaluate-1.0.5' '/nix/store/b9h86sw9mq3c2g604psxxvqndwlwnd9r-r-highr-0.12' '/nix/store/r6zf4vnd4vzzar35912fylkhpjzn44xl-r-xfun-0.57' '/nix/store/fckvaik87cy2v927k4zgh8gaqd6s8z1s-r-rmarkdown-2.31' '/nix/store/4vixqvf6l9iafvyg4jz76bx3qihhwydn-r-tinytex-0.59' '/nix/store/v23qb96ypfnh6kmz5ymm6b06yg60qlw3-r-shinydashboard-0.7.3' '/nix/store/gd5l5byyz8qlyr0s1b3rjp88zc5g959y-r-shinyWidgets-0.9.1' '/nix/store/z67z0z80gfmraiihzi6wi89k7anmd359-r-dygraphs-1.1.1.6' '/nix/store/ald5cn6vn6zyanmb28hhflri7pixxfr9-r-xts-0.14.2' '/nix/store/jas16f5pg6d43b0z8i3j9jqr4xdbwcs1-r-zoo-1.8-15' '/nix/store/8crcmlhlbpy64jylhfw2v2d8n6gcqv43-r-lattice-0.22-9' '/nix/store/sn68gqd1fc5pyh7482f034z30830csh0-r-RcppRoll-0.3.2' '/nix/store/jw6mbkwrjx1pzfljf3kki6xv0w11zhz2-r-shinyjs-2.1.1' '/nix/store/fmz2fzpg18g4bpzlviqrw20az6f72842-r-pracma-2.4.6' '/nix/store/kgbdr0sp0yhz5yd85iyg6z8kics4963v-r-fresh-0.2.2' '/nix/store/kbvd90fbabi41d2f7nnc401417j49pxj-r-rstudioapi-0.18.0' '/nix/store/5axki0356aixkzzv9n98rwlimwdxgf0r-r-changepoint-2.3' '/nix/store/2cyzg3rj5gi4zdvgm0vfhkfpsgaqk29i-r-gridExtra-2.3' '/nix/store/pgjkzinzrciyxjjmiabdb1by4n8840h0-r-gtable-0.3.6' '/nix/store/qw58kn8v342ic2f34zdxkgmzq6mlmkdz-r-shinycssloaders-1.1.0' '/nix/store/kp29ay7xvn1f7m2lkbfvghgkdb3mfxsf-r-hexbin-1.28.5' '/nix/store/362b55c9rda52zpb68i5xzx6381fr90h-r-depmixS4-1.5-1' '/nix/store/jfmwmmn46ppsygcvx146x976bbyvbm6c-r-MASS-7.3-65' '/nix/store/di6qj3qa38iv44xqiyby244fhjs9gb6h-r-Rsolnp-2.0.1' '/nix/store/vp78h43hmpy847326cqhnwjpgi27ni58-r-RcppArmadillo-15.2.6-1' '/nix/store/msigf5i1sknjsmbjmrymzqfwb4q65mqr-r-future.apply-1.20.2' '/nix/store/jqzycz843gg041nxvl2kfa82n288khf2-r-future-1.70.0' '/nix/store/551n6acs7cabb252p9z4fzv81041iq91-r-globals-0.19.1' '/nix/store/c63mvs7lf983vznjw6xj21gdngqpfsml-r-codetools-0.2-20' '/nix/store/xqc1p2kksp5c9m25brdfgkv1w4jamz4d-r-listenv-0.10.1' '/nix/store/awj2gy0in1q6z9bh7njg57fk0q3i4fii-r-parallelly-1.47.0' '/nix/store/m1vyvipln2cilk5q0fss3pplk2pycx8q-r-numDeriv-2016.8-1.1' '/nix/store/n7pm60750cxnayiva7yrcfwjgkvglz27-r-truncnorm-1.0-9' '/nix/store/a8b5yblj9v50bcp69l3p0zzm21qxihms-r-nlme-3.1-169' '/nix/store/6pb236j50ln0fl091c4v9n6clzq6fq33-r-nnet-7.3-20' '/nix/store/xlbck66b7xxbq8jm8hmg276cxdjh7wij-r-RColorBrewer-1.1-3' '/nix/store/prwd7bh7xz7b4qq2s6v2n2i11yr8cxiq-r-data.table-1.18.4' '/nix/store/q9m4rrwpcn4mn83w2sv9brvrhip2rrgy-r-cowplot-1.2.0' '/nix/store/rvc93ky0f950j84kszdn7pf0nm4ymfdg-r-ggplot2-4.0.3' '/nix/store/qjgx6jgsgha9chx1ssi5yq6kb62lcx9i-r-S7-0.2.2' '/nix/store/jvgd4iw2s01hl7dgrlq1fqjlzy6w9rhm-r-isoband-0.3.0' '/nix/store/2qfa1rf4bdl7jd1wy3klgnkxi0x9cinp-r-cpp11-0.5.5' '/nix/store/10cdx7bsiwrcx79fvqzn2jcmqlcgspal-r-scales-1.4.0' '/nix/store/klsxg7z0rm079jqf1k18ap1gh6vn25s1-r-farver-2.1.2' '/nix/store/0195r8fvz93rbmpdpkkr4ima9ww83nl6-r-labeling-0.4.3' '/nix/store/59ydjrjgf190cw9ay5r5di6rdbk27r42-r-viridisLite-0.4.3' '/nix/store/0pkxx3f9d63ixvhxnc8ipc4jk35afxk7-r-vctrs-0.7.3' '/nix/store/jsw6bbq32d4x75hmx3jcnp0180k1dj5l-r-broom-1.0.13' '/nix/store/ndazvyjqlkpcqk1842f6qily854dgaap-r-backports-1.5.1' '/nix/store/3p72is31anxihdv5b3pyhgsfpmvz88b0-r-dplyr-1.2.1' '/nix/store/c2k643kshmngvcfvamvzwlqxgrrkj9ir-r-generics-0.1.4' '/nix/store/4s7d1gpcxgpywqqvvcdfr9lf1sszydsa-r-pillar-1.11.1' '/nix/store/r19lsln1b5hky4k139q9qya9zkw4graa-r-utf8-1.2.6' '/nix/store/iyym5smvqq93hx3yv8s3y2hqdk0f02z8-r-tibble-3.3.1' '/nix/store/jh4wk1l3nbwlj2w8hik3qxn1i1ayicis-r-pkgconfig-2.0.3' '/nix/store/7lxd39jn4vyl81yi2l3mr5bv5dkx19kh-r-tidyselect-1.2.1' '/nix/store/cwhc5dgk8h73rbq3ppmxhbgfccpzxkqn-r-purrr-1.2.2' '/nix/store/8nmpxbfbmdb7mr2nj6qbhb7lxd2vilg0-r-stringr-1.6.0' '/nix/store/pgwi02zh03mm44d8jg5b94zyhm3ysl5b-r-stringi-1.8.7' '/nix/store/0cp179xqimrn8iyjf20ffh3vpnhlvgr4-r-tidyr-1.3.2' '/nix/store/b0cp9yz8hkqpxki6i1xak92bwnrwlwq7-r-drc-3.0-1' '/nix/store/6qf0q6jdsv1hzrjqndnj2sf48nd6an0r-r-car-3.1-5' '/nix/store/pg7z5b2blrdlgfkgz6apccbvf3d7xxix-r-Formula-1.2-5' '/nix/store/qpw7lx29j6w928i9gha2qwlc2aynwpm6-r-abind-1.4-8' '/nix/store/mk0gwsriabvrg1290k4n290lb9v28xhf-r-carData-3.0-6' '/nix/store/yk062h2ryf336isssj70sgn4rkjb9m8m-r-lme4-2.0-1' '/nix/store/9kxyylkk3jjrf9iv2sj4yxsx1z5db00f-r-Matrix-1.7-5' '/nix/store/37s4pbvv40d390bc5q7vpjk5i81di5rs-r-RcppEigen-0.3.4.0.2' '/nix/store/0r7ksg2hdijrm6wlrhrkn4ififz7yldk-r-Rdpack-2.6.6' '/nix/store/jgg2jr7f0213nxk7ifijdbhxch4g5fxb-r-rbibutils-2.4.1' '/nix/store/jbppm7qglra0r954isw25wcm7mjx0lzd-r-boot-1.3-32' '/nix/store/49q9ckz5kz2qb98lfc7wzd64rrmnnsv4-r-minqa-1.2.8' '/nix/store/wwv4g9ra64wk245jj4g25ajr28dnisfc-r-nloptr-2.2.1' '/nix/store/ql6sqkqyl56nryspqp26z3bpmff6vdfc-r-reformulas-0.4.4' '/nix/store/2qp3rv6vyyhncgpdy0b50a6y0snzl3rq-r-mgcv-1.9-4' '/nix/store/14qp5sz6imclc8pl5kylb8c3mhqc0pcd-r-pbkrtest-0.5.5' '/nix/store/wvxlqv2kal7lmdzkmqi65nzn5whkkbha-r-doBy-4.7.1' '/nix/store/8bymyvmlz1q4mfag0sjp392kdny0xrj9-r-Deriv-4.2.0' '/nix/store/dmsljyzhlsgw3n5s44ki8cssinjida2d-r-forecast-9.0.2' '/nix/store/8in6fxfwyhn2ch5p5xf2cz6xpsa24q2h-r-colorspace-2.1-2' '/nix/store/bw3x3px3jc4n6iym7cpjjfnww0czbk33-r-fracdiff-1.5-4' '/nix/store/s8a0182s4j8fhcry6kl268yksg9cz0hc-r-lmtest-0.9-40' '/nix/store/41vvxl2kdkybcnsals6s7218ivjh38li-r-timeDate-4052.112' '/nix/store/y6l4p3a133rnvr6w8q1ydxz9sh1i575k-r-urca-1.3-4' '/nix/store/mxjacsxqw03x8xsfzc92i924cayd57gy-r-microbenchmark-1.5.0' '/nix/store/ja6855fa5xjdhahws1k4chjdj5zi29ci-r-modelr-0.1.11' '/nix/store/l6srlc3hlvhh9qr2siyr0qsk7dx5rch4-r-quantreg-6.1' '/nix/store/fwvyrpa04l4v4vnhkg60hiv03ir02mm9-r-MatrixModels-0.5-4' '/nix/store/alj68a041abc3xz4pwml4ixhm1i1qla9-r-SparseM-1.84-2' '/nix/store/3612v7zjpfqfia8nw3xcvpi4z45fyr60-r-survival-3.8-6' '/nix/store/p4w7r6907mh6g472xpc9sfk9ik6jz591-r-gtools-3.9.5' '/nix/store/8s6xbh7ma7nnssjfzlrf94wxh6ybmg7w-r-multcomp-1.4-30' '/nix/store/ln6dag2i58spk34qjrkl5byiwcp8zlhy-r-TH.data-1.1-5' '/nix/store/2x14vl2b5k96nm3wwi7s6xq489nbszfr-r-mvtnorm-1.3-7' '/nix/store/s2iiik19ab26bxha294xwjvm1bvy3w8y-r-sandwich-3.1-1' '/nix/store/r0nwxrir60jbwrxvhrlk8p0y7kr0xrkj-r-plotrix-3.8-14' '/nix/store/j427y6w5czqkqqax2cvz1rv2ywsyrivi-r-truncdist-1.0-2' '/nix/store/w7fs4kngwa2j61qz6j8vqw0m1r2bxh5a-r-evd-2.3-7.1' '/nix/store/cmy3k4vj8dsfh1lhbrvxjzr249h5vf21-r-colourpicker-1.3.0' '/nix/store/56fw0bzp8n00in08zdhjvyfsczkhlyhq-r-miniUI-0.1.2' '/nix/store/80j46ibr5hfvzlxmv8vm4dqah96sp75m-r-minpack.lm-1.2-4' '/nix/store/wjv3sqv3hnkws9h21kl28dc7kb3p6iq6-r-shinyFiles-0.9.3' '/nix/store/a73yn3ixj4bc6xq2p4vqjknc4apaaxyb-r-flexdashboard-0.6.3' '/nix/store/q8fmf77yp4cz163qpia6kf44cakp2xik-r-ggtext-0.1.2' '/nix/store/rsspnqca7mmh1g9izg95jl6bfgj1zd8m-r-gridtext-0.1.6' '/nix/store/k9vjj2pqqz6h139y4srvfv0wwlxjrr4b-r-curl-7.1.0' '/nix/store/p5nc4r2vhy767c632nlmsl51cya2dnj5-r-jpeg-0.1-11' '/nix/store/p815fqb3swfnqzzadqd7y4sgyf770q3y-r-markdown-2.0' '/nix/store/21sdz9xsys0j476yf1rm84l1891rgqmf-r-litedown-0.9' '/nix/store/8zjzsi2gkn27izh1zjcd6ryxcfx9y42a-r-png-0.1-9' '/nix/store/6yxh03ik3x4hzbgwyzk1hc350d3jwgg2-r-xml2-1.5.2' '/nix/store/0ahrygiswkzmac7c3h7vlmhrzh72065z-ghostscript-with-X-10.07.1' '/nix/store/vsada8m7639dy4azbkv5bxczwjj24gqp-r-readr-2.2.0' '/nix/store/sxc1m4sn42rg8m2qblm8n1w5rh7rl4md-r-clipr-0.8.0' '/nix/store/ag9246gaprnbn7zk29lkgnhck7sl2388-r-crayon-1.5.3' '/nix/store/wmbjkis7w0x5ka0yyd61wa4mqgm1x432-r-hms-1.1.4' '/nix/store/cx17l85pzahzkwvlapapgx7mixqrkiky-r-tzdb-0.5.0' '/nix/store/9jm3pg32y24jn8wygvjwib4mwf1sdr3j-r-vroom-1.7.1' '/nix/store/vmddzi2v208h2zbdhbgdrvy51g29cgay-r-bit64-4.8.2' '/nix/store/qvd5fx69w0rk2j3rc15njgcxszkisdyl-r-bit-4.6.0' '/nix/store/mi0qd68n4j3kqnbqp0y1m3rf25m14wk2-r-progress-1.2.3' '/nix/store/r74ywh6awb4s5gv70qayn51nqmrnjggc-r-prettyunits-1.2.0' '/nix/store/j9jg9ksd5g2yfwf68v24qc2xlijcv58l-r-readxl-1.5.0' '/nix/store/y3gh064fd8k39036rr9splc3h6dfhll4-r-cellranger-1.1.0' '/nix/store/g924v73z6bxi16zca01ny3id10y2jmjp-r-rematch-2.0.0' '/nix/store/xhgil63xbqla3h5l9vsgmvjpx89c6vhv-r-magick-2.9.1' '/nix/store/1gmn0d9lhsqa339c34k5xip58v1pqsqb-r-rsvg-2.7.0' '/nix/store/mf9yclfkkwbdvb7lvkrwvai0ad2cl74i-r-pdftools-3.9.0' '/nix/store/ffvy5cnf6vi5s08756b90ddd838hhxrk-r-qpdf-1.4.1' '/nix/store/iy806dvf88555b3930yjjswysdvs0jrm-r-askpass-1.2.1' '/nix/store/pn7idxfqmjci4x2gxvdc7lsjl3d0cyiy-r-sys-3.4.3' )
 declare -a pkgsTargetTarget=()
-declare -a postFixupHooks=('_makeSymlinksRelativeInAllOutputs' '_multioutPropagateDev' )
+declare -a postFixupHooks=('noBrokenSymlinksInAllOutputs' '_makeSymlinksRelative' '_multioutPropagateDev' )
 declare -a postUnpackHooks=('_updateSourceDateEpochFromSourceRoot' )
 declare -a preConfigureHooks=('_multioutConfig' )
 preConfigurePhases=' updateAutotoolsGnuConfigScriptsPhase'
 declare -a preFixupHooks=('_moveToShare' '_multioutDocs' '_multioutDevs' )
 preferLocalBuild='1'
 export preferLocalBuild
-prefix='/home/brent/git/lasertrapr-paper/outputs/out'
+prefix='/home/myolab/lab/lasertrapr-paper/outputs/out'
 declare -a propagatedBuildDepFiles=('propagated-build-build-deps' 'propagated-native-build-inputs' 'propagated-build-target-deps' )
 propagatedBuildInputs=''
 export propagatedBuildInputs
@@ -174,42 +175,17 @@ declare -a propagatedHostDepFiles=('propagated-host-host-deps' 'propagated-build
 propagatedNativeBuildInputs=''
 export propagatedNativeBuildInputs
 declare -a propagatedTargetDepFiles=('propagated-target-target-deps' )
-shell='/nix/store/p6dlr3skfhxpyphipg2bqnj52999banh-bash-5.2-p15/bin/bash'
+shell='/nix/store/v8llyqw71lygr2llhmcc8ya5bdlzq45v-bash-5.3p9/bin/bash'
 export shell
 shellHook=''
 export shellHook
-stdenv='/nix/store/7aprjn0yf6p06krg4087sxvilfp4c8yy-stdenv-linux'
+stdenv='/nix/store/sg7xjcivmh51ckjdr7bjik3lghd8kjax-stdenv-linux'
 export stdenv
 strictDeps=''
 export strictDeps
 system='x86_64-linux'
 export system
 declare -a unpackCmdHooks=('_defaultUnpack' )
-_accumFlagsArray ()
-{
- 
-    local name;
-    if [ -n "$__structuredAttrs" ]; then
-        for name in "$@";
-        do
-            local -n nameref="$name";
-            flagsArray+=(${nameref+"${nameref[@]}"});
-        done;
-    else
-        for name in "$@";
-        do
-            local -n nameref="$name";
-            case "$name" in 
-                *Array)
-                    flagsArray+=(${nameref+"${nameref[@]}"})
-                ;;
-                *)
-                    flagsArray+=(${nameref-})
-                ;;
-            esac;
-        done;
-    fi
-}
 _activatePkgs ()
 {
  
@@ -275,13 +251,10 @@ _allFlags ()
 {
  
     export system pname name version;
-    for varName in $(awk 'BEGIN { for (v in ENVIRON) if (v ~ /^[a-z][a-zA-Z0-9_]*$/) print v }');
-    do
-        if (( "${NIX_DEBUG:-0}" >= 1 )); then
-            printf "@%s@ -> %q\n" "${varName}" "${!varName}";
-        fi;
+    while IFS='' read -r varName; do
+        nixTalkativeLog "@${varName}@ -> ${!varName}";
         args+=("--subst-var" "$varName");
-    done
+    done < <(awk 'BEGIN { for (v in ENVIRON) if (v ~ /^[a-z][a-zA-Z0-9_]*$/) print v }')
 }
 _assignFirst ()
 {
@@ -317,12 +290,15 @@ _callImplicitHook ()
     local def="$1";
     local hookName="$2";
     if declare -F "$hookName" > /dev/null; then
+        nixTalkativeLog "calling implicit '$hookName' function hook";
         "$hookName";
     else
         if type -p "$hookName" > /dev/null; then
+            nixTalkativeLog "sourcing implicit '$hookName' script hook";
             source "$hookName";
         else
             if [ -n "${!hookName:-}" ]; then
+                nixTalkativeLog "evaling implicit '$hookName' string hook";
                 eval "${!hookName}";
             else
                 return "$def";
@@ -342,14 +318,15 @@ _defaultUnpack ()
             echo "Did you specify two \"srcs\" with the same \"name\"?";
             return 1;
         fi;
-        cp -pr --reflink=auto -- "$fn" "$destination";
+        cp -r --preserve=timestamps --reflink=auto -- "$fn" "$destination";
     else
         case "$fn" in 
             *.tar.xz | *.tar.lzma | *.txz)
-                xz -d < "$fn" | tar xf - --warning=no-timestamp
+                ( XZ_OPT="--threads=$NIX_BUILD_CORES" xz -d < "$fn";
+                true ) | tar xf - --mode=+w --warning=no-timestamp
             ;;
             *.tar | *.tar.* | *.tgz | *.tbz2 | *.tbz)
-                tar xf "$fn" --warning=no-timestamp
+                tar xf "$fn" --mode=+w --warning=no-timestamp
             ;;
             *)
                 return 1
@@ -365,7 +342,7 @@ _doStrip ()
     local -ra allDirs=(stripAllList stripAllListTarget);
     local -ra stripCmds=(STRIP STRIP_FOR_TARGET);
     local -ra ranlibCmds=(RANLIB RANLIB_FOR_TARGET);
-    stripDebugList=${stripDebugList[*]:-lib lib32 lib64 libexec bin sbin};
+    stripDebugList=${stripDebugList[*]:-lib lib32 lib64 libexec bin sbin Applications Library/Frameworks};
     stripDebugListTarget=${stripDebugListTarget[*]:-};
     stripAllList=${stripAllList[*]:-};
     stripAllListTarget=${stripAllListTarget[*]:-};
@@ -393,33 +370,66 @@ _eval ()
         eval "$1";
     fi
 }
+_logHook ()
+{
+ 
+    if [[ -z ${NIX_LOG_FD-} ]]; then
+        return;
+    fi;
+    local hookKind="$1";
+    local hookExpr="$2";
+    shift 2;
+    if declare -F "$hookExpr" > /dev/null 2>&1; then
+        nixTalkativeLog "calling '$hookKind' function hook '$hookExpr'" "$@";
+    else
+        if type -p "$hookExpr" > /dev/null; then
+            nixTalkativeLog "sourcing '$hookKind' script hook '$hookExpr'";
+        else
+            if [[ "$hookExpr" != "_callImplicitHook"* ]]; then
+                local exprToOutput;
+                if [[ ${NIX_DEBUG:-0} -ge 5 ]]; then
+                    exprToOutput="$hookExpr";
+                else
+                    local hookExprLine;
+                    while IFS= read -r hookExprLine; do
+                        hookExprLine="${hookExprLine#"${hookExprLine%%[![:space:]]*}"}";
+                        if [[ -n "$hookExprLine" ]]; then
+                            exprToOutput+="$hookExprLine\\n ";
+                        fi;
+                    done <<< "$hookExpr";
+                    exprToOutput="${exprToOutput%%\\n }";
+                fi;
+                nixTalkativeLog "evaling '$hookKind' string hook '$exprToOutput'";
+            fi;
+        fi;
+    fi
+}
 _makeSymlinksRelative ()
 {
  
-    local symlinkTarget;
-    if [ "${dontRewriteSymlinks-}" ] || [ ! -e "$prefix" ]; then
-        return;
-    fi;
-    while IFS= read -r -d '' f; do
-        symlinkTarget=$(readlink "$f");
-        if [[ "$symlinkTarget"/ != "$prefix"/* ]]; then
-            continue;
-        fi;
-        if [ ! -e "$symlinkTarget" ]; then
-            echo "the symlink $f is broken, it points to $symlinkTarget (which is missing)";
-        fi;
-        echo "rewriting symlink $f to be relative to $prefix";
-        ln -snrf "$symlinkTarget" "$f";
-    done < <(find $prefix -type l -print0)
-}
-_makeSymlinksRelativeInAllOutputs ()
-{
- 
-    local output;
+    local prefixes;
+    prefixes=();
     for output in $(getAllOutputNames);
     do
-        prefix="${!output}" _makeSymlinksRelative;
-    done
+        [ ! -e "${!output}" ] && continue;
+        prefixes+=("${!output}");
+    done;
+    find "${prefixes[@]}" -type l -printf '%H\0%p\0' | xargs -0 -n2 -r -P "$NIX_BUILD_CORES" sh -c '
+      output="$1"
+      link="$2"
+
+      linkTarget=$(readlink "$link")
+
+      # only touch links that point inside the same output tree
+      [[ $linkTarget == "$output"/* ]] || exit 0
+
+      if [ ! -e "$linkTarget" ]; then
+        echo "the symlink $link is broken, it points to $linkTarget (which is missing)"
+      fi
+
+      echo "making symlink relative: $link"
+      ln -snrf "$linkTarget" "$link"
+    ' _
 }
 _moveLib64 ()
 {
@@ -514,8 +524,8 @@ _multioutConfig ()
     if [ "$(getAllOutputNames)" = "out" ] || [ -z "${setOutputFlags-1}" ]; then
         return;
     fi;
-    if [ -z "$shareDocName" ]; then
-        local confScript="$configureScript";
+    if [ -z "${shareDocName:-}" ]; then
+        local confScript="${configureScript:-}";
         if [ -z "$confScript" ] && [ -x ./configure ]; then
             confScript=./configure;
         fi;
@@ -526,7 +536,7 @@ _multioutConfig ()
             shareDocName="$(echo "$name" | sed 's/-[^a-zA-Z].*//')";
         fi;
     fi;
-    prependToVar configureFlags --bindir="${!outputBin}"/bin --sbindir="${!outputBin}"/sbin --includedir="${!outputInclude}"/include --oldincludedir="${!outputInclude}"/include --mandir="${!outputMan}"/share/man --infodir="${!outputInfo}"/share/info --docdir="${!outputDoc}"/share/doc/"${shareDocName}" --libdir="${!outputLib}"/lib --libexecdir="${!outputLib}"/libexec --localedir="${!outputLib}"/share/locale;
+    prependToVar configureFlags --bindir="${!outputBin}"/bin --sbindir="${!outputBin}"/sbin --includedir="${!outputInclude}"/include --mandir="${!outputMan}"/share/man --infodir="${!outputInfo}"/share/info --docdir="${!outputDoc}"/share/doc/"${shareDocName}" --libdir="${!outputLib}"/lib --libexecdir="${!outputLib}"/libexec --localedir="${!outputLib}"/share/locale;
     prependToVar installFlags pkgconfigdir="${!outputDev}"/lib/pkgconfig m4datadir="${!outputDev}"/share/aclocal aclocaldir="${!outputDev}"/share/aclocal
 }
 _multioutDevs ()
@@ -587,6 +597,47 @@ _multioutPropagateDev ()
         echo -n " ${!output}" >> "${!propagaterOutput}"/nix-support/propagated-build-inputs;
     done
 }
+_nixLogWithLevel ()
+{
+ 
+    [[ -z ${NIX_LOG_FD-} || ${NIX_DEBUG:-0} -lt ${1:?} ]] && return 0;
+    local logLevel;
+    case "${1:?}" in 
+        0)
+            logLevel=ERROR
+        ;;
+        1)
+            logLevel=WARN
+        ;;
+        2)
+            logLevel=NOTICE
+        ;;
+        3)
+            logLevel=INFO
+        ;;
+        4)
+            logLevel=TALKATIVE
+        ;;
+        5)
+            logLevel=CHATTY
+        ;;
+        6)
+            logLevel=DEBUG
+        ;;
+        7)
+            logLevel=VOMIT
+        ;;
+        *)
+            echo "_nixLogWithLevel: called with invalid log level: ${1:?}" >&"$NIX_LOG_FD";
+            return 1
+        ;;
+    esac;
+    local callerName="${FUNCNAME[2]}";
+    if [[ $callerName == "_callImplicitHook" ]]; then
+        callerName="${hookName:?}";
+    fi;
+    printf "%s: %s: %s\n" "$logLevel" "$callerName" "${2:?}" >&"$NIX_LOG_FD"
+}
 _overrideFirst ()
 {
  
@@ -617,6 +668,7 @@ activatePackage ()
     local -r targetOffset="$3";
     (( hostOffset <= targetOffset )) || exit 1;
     if [ -f "$pkg" ]; then
+        nixTalkativeLog "sourcing setup hook '$pkg'";
         source "$pkg";
     fi;
     if [[ -z "${strictDeps-}" || "$hostOffset" -le -1 ]]; then
@@ -629,6 +681,7 @@ activatePackage ()
         addToSearchPath _HOST_PATH "$pkg/bin";
     fi;
     if [[ -f "$pkg/nix-support/setup-hook" ]]; then
+        nixTalkativeLog "sourcing setup hook '$pkg/nix-support/setup-hook'";
         source "$pkg/nix-support/setup-hook";
     fi
 }
@@ -676,18 +729,19 @@ appendToVar ()
     else
         useArray=false;
     fi;
-    if declare -p "$1" 2> /dev/null | grep -q '^'; then
-        type="$(declare -p "$1")";
-        if [[ "$type" =~ "declare -A" ]]; then
-            echo "appendToVar(): ERROR: trying to use appendToVar on an associative array, use variable+=([\"X\"]=\"Y\") instead." 1>&2;
-            return 1;
-        else
-            if [[ "$type" =~ "declare -a" ]]; then
-                useArray=true;
-            else
-                useArray=false;
-            fi;
-        fi;
+    if type=$(declare -p "$1" 2> /dev/null); then
+        case "${type#* }" in 
+            -A*)
+                echo "appendToVar(): ERROR: trying to use appendToVar on an associative array, use variable+=([\"X\"]=\"Y\") instead." 1>&2;
+                return 1
+            ;;
+            -a*)
+                useArray=true
+            ;;
+            *)
+                useArray=false
+            ;;
+        esac;
     fi;
     shift;
     if $useArray; then
@@ -702,29 +756,46 @@ auditTmpdir ()
     local dir="$1";
     [ -e "$dir" ] || return 0;
     echo "checking for references to $TMPDIR/ in $dir...";
-    local i;
-    find "$dir" -type f -print0 | while IFS= read -r -d '' i; do
-        if [[ "$i" =~ .build-id ]]; then
-            continue;
-        fi;
-        if isELF "$i"; then
-            if { 
-                printf :;
-                patchelf --print-rpath "$i"
-            } | grep -q -F ":$TMPDIR/"; then
-                echo "RPATH of binary $i contains a forbidden reference to $TMPDIR/";
-                exit 1;
-            fi;
-        fi;
-        if isScript "$i"; then
-            if [ -e "$(dirname "$i")/.$(basename "$i")-wrapped" ]; then
-                if grep -q -F "$TMPDIR/" "$i"; then
-                    echo "wrapper script $i contains a forbidden reference to $TMPDIR/";
-                    exit 1;
+    local tmpdir elf_fifo script_fifo;
+    tmpdir="$(mktemp -d)";
+    elf_fifo="$tmpdir/elf";
+    script_fifo="$tmpdir/script";
+    mkfifo "$elf_fifo" "$script_fifo";
+    ( find "$dir" -type f -not -path '*/.build-id/*' -print0 | while IFS= read -r -d '' file; do
+        if isELF "$file"; then
+            printf '%s\0' "$file" 1>&3;
+        else
+            if isScript "$file"; then
+                filename=${file##*/};
+                dir=${file%/*};
+                if [ -e "$dir/.$filename-wrapped" ]; then
+                    printf '%s\0' "$file" 1>&4;
                 fi;
             fi;
         fi;
-    done
+    done;
+    exec 3>&- 4>&- ) 3> "$elf_fifo" 4> "$script_fifo" & ( xargs -0 -r -P "$NIX_BUILD_CORES" -n 1 sh -c '
+            if { printf :; patchelf --print-rpath "$1"; } | grep -q -F ":$TMPDIR/"; then
+                echo "RPATH of binary $1 contains a forbidden reference to $TMPDIR/"
+                exit 1
+            fi
+        ' _ < "$elf_fifo" ) & local pid_elf=$!;
+    local pid_script;
+    ( xargs -0 -r -P "$NIX_BUILD_CORES" -n 1 sh -c '
+            if grep -q -F "$TMPDIR/" "$1"; then
+                echo "wrapper script $1 contains a forbidden reference to $TMPDIR/"
+                exit 1
+            fi
+        ' _ < "$script_fifo" ) & local pid_script=$!;
+    wait "$pid_elf" || { 
+        echo "Some binaries contain forbidden references to $TMPDIR/. Check the error above!";
+        exit 1
+    };
+    wait "$pid_script" || { 
+        echo "Some scripts contain forbidden references to $TMPDIR/. Check the error above!";
+        exit 1
+    };
+    rm -r "$tmpdir"
 }
 bintoolsWrapper_addLDVars ()
 {
@@ -749,8 +820,8 @@ buildPhase ()
         echo "no Makefile or custom buildPhase, doing nothing";
     else
         foundMakefile=1;
-        local flagsArray=(${enableParallelBuilding:+-j${NIX_BUILD_CORES}} SHELL=$SHELL);
-        _accumFlagsArray makeFlags makeFlagsArray buildFlags buildFlagsArray;
+        local flagsArray=(${enableParallelBuilding:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
+        concatTo flagsArray makeFlags makeFlagsArray buildFlags buildFlagsArray;
         echoCmd 'build flags' "${flagsArray[@]}";
         make ${makefile:+-f $makefile} "${flagsArray[@]}";
         unset flagsArray;
@@ -762,11 +833,18 @@ ccWrapper_addCVars ()
  
     local role_post;
     getHostRoleEnvHook;
+    local found=;
     if [ -d "$1/include" ]; then
         export NIX_CFLAGS_COMPILE${role_post}+=" -isystem $1/include";
+        found=1;
     fi;
     if [ -d "$1/Library/Frameworks" ]; then
         export NIX_CFLAGS_COMPILE${role_post}+=" -iframework $1/Library/Frameworks";
+        found=1;
+    fi;
+    if [[ -n "" && -n ${NIX_STORE:-} && -n $found ]]; then
+        local scrubbed="$NIX_STORE/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-${1#"$NIX_STORE"/*-}";
+        export NIX_CFLAGS_COMPILE${role_post}+=" -fmacro-prefix-map=$1=$scrubbed";
     fi
 }
 checkPhase ()
@@ -780,25 +858,18 @@ checkPhase ()
     fi;
     if [[ -z "${checkTarget:-}" ]]; then
         if make -n ${makefile:+-f $makefile} check > /dev/null 2>&1; then
-            checkTarget=check;
+            checkTarget="check";
         else
             if make -n ${makefile:+-f $makefile} test > /dev/null 2>&1; then
-                checkTarget=test;
+                checkTarget="test";
             fi;
         fi;
     fi;
     if [[ -z "${checkTarget:-}" ]]; then
         echo "no check/test target in ${makefile:-Makefile}, doing nothing";
     else
-        local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL=$SHELL);
-        _accumFlagsArray makeFlags makeFlagsArray;
-        if [ -n "$__structuredAttrs" ]; then
-            flagsArray+=("${checkFlags[@]:-VERBOSE=y}");
-        else
-            flagsArray+=(${checkFlags:-VERBOSE=y});
-        fi;
-        _accumFlagsArray checkFlagsArray;
-        flagsArray+=(${checkTarget});
+        local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
+        concatTo flagsArray makeFlags makeFlagsArray checkFlags=VERBOSE=y checkFlagsArray checkTarget;
         echoCmd 'check flags' "${flagsArray[@]}";
         make ${makefile:+-f $makefile} "${flagsArray[@]}";
         unset flagsArray;
@@ -813,18 +884,73 @@ compressManPages ()
         return;
     fi;
     echo "gzipping man pages under $dir/share/man/";
-    find "$dir"/share/man/ -type f -a '!' -regex '.*\.\(bz2\|gz\|xz\)$' -print0 | while IFS= read -r -d '' f; do
-        if gzip -c -n "$f" > "$f".gz; then
-            rm "$f";
-        else
-            rm "$f".gz;
-        fi;
-    done;
+    find "$dir"/share/man/ -type f -a '!' -regex '.*\.\(bz2\|gz\|xz\)$' -print0 | xargs -0 -n1 -P "$NIX_BUILD_CORES" gzip -n -f;
     find "$dir"/share/man/ -type l -a '!' -regex '.*\.\(bz2\|gz\|xz\)$' -print0 | sort -z | while IFS= read -r -d '' f; do
         local target;
         target="$(readlink -f "$f")";
         if [ -f "$target".gz ]; then
             ln -sf "$target".gz "$f".gz && rm "$f";
+        fi;
+    done
+}
+concatStringsSep ()
+{
+ 
+    local sep="$1";
+    local name="$2";
+    local type oldifs;
+    if type=$(declare -p "$name" 2> /dev/null); then
+        local -n nameref="$name";
+        case "${type#* }" in 
+            -A*)
+                echo "concatStringsSep(): ERROR: trying to use concatStringsSep on an associative array." 1>&2;
+                return 1
+            ;;
+            -a*)
+                local IFS="$(printf '\036')"
+            ;;
+            *)
+                local IFS=" "
+            ;;
+        esac;
+        local ifs_separated="${nameref[*]}";
+        echo -n "${ifs_separated//"$IFS"/"$sep"}";
+    fi
+}
+concatTo ()
+{
+ 
+    local -;
+    set -o noglob;
+    local -n targetref="$1";
+    shift;
+    local arg default name type;
+    for arg in "$@";
+    do
+        IFS="=" read -r name default <<< "$arg";
+        local -n nameref="$name";
+        if [[ -z "${nameref[*]}" && -n "$default" ]]; then
+            targetref+=("$default");
+        else
+            if type=$(declare -p "$name" 2> /dev/null); then
+                case "${type#* }" in 
+                    -A*)
+                        echo "concatTo(): ERROR: trying to use concatTo on an associative array." 1>&2;
+                        return 1
+                    ;;
+                    -a*)
+                        targetref+=("${nameref[@]}")
+                    ;;
+                    *)
+                        if [[ "$name" = *"Array" ]]; then
+                            nixErrorLog "concatTo(): $name is not declared as array, treating as a singleton. This will become an error in future";
+                            targetref+=(${nameref+"${nameref[@]}"});
+                        else
+                            targetref+=(${nameref-});
+                        fi
+                    ;;
+                esac;
+            fi;
         fi;
     done
 }
@@ -848,7 +974,13 @@ configurePhase ()
         rm -f "$CONFIGURE_MTIME_REFERENCE";
     fi;
     if [[ -z "${dontAddPrefix:-}" && -n "$prefix" ]]; then
-        prependToVar configureFlags "${prefixKey:---prefix=}$prefix";
+        local -r prefixKeyOrDefault="${prefixKey:---prefix=}";
+        if [ "${prefixKeyOrDefault: -1}" = " " ]; then
+            prependToVar configureFlags "$prefix";
+            prependToVar configureFlags "${prefixKeyOrDefault::-1}";
+        else
+            prependToVar configureFlags "$prefixKeyOrDefault$prefix";
+        fi;
     fi;
     if [[ -f "$configureScript" ]]; then
         if [ -z "${dontAddDisableDepTrack:-}" ]; then
@@ -861,10 +993,13 @@ configurePhase ()
                 prependToVar configureFlags --disable-static;
             fi;
         fi;
+        if [ -z "${dontPatchShebangsInConfigure:-}" ]; then
+            patchShebangs --build "$configureScript";
+        fi;
     fi;
     if [ -n "$configureScript" ]; then
         local -a flagsArray;
-        _accumFlagsArray configureFlags configureFlagsArray;
+        concatTo flagsArray configureFlags configureFlagsArray;
         echoCmd 'configure flags' "${flagsArray[@]}";
         $configureScript "${flagsArray[@]}";
         unset flagsArray;
@@ -881,13 +1016,19 @@ consumeEntire ()
         return 1;
     fi
 }
+definePhases ()
+{
+ 
+    if [ -z "${phases[*]:-}" ]; then
+        phases="${prePhases[*]:-} unpackPhase patchPhase ${preConfigurePhases[*]:-}             configurePhase ${preBuildPhases[*]:-} buildPhase checkPhase             ${preInstallPhases[*]:-} installPhase ${preFixupPhases[*]:-} fixupPhase installCheckPhase             ${preDistPhases[*]:-} distPhase ${postPhases[*]:-}";
+    fi
+}
 distPhase ()
 {
  
     runHook preDist;
     local flagsArray=();
-    _accumFlagsArray distFlags distFlagsArray;
-    flagsArray+=(${distTarget:-dist});
+    concatTo flagsArray distFlags distFlagsArray distTarget=dist;
     echo 'dist flags: %q' "${flagsArray[@]}";
     make ${makefile:+-f $makefile} "${flagsArray[@]}";
     if [ "${dontCopyDist:-0}" != 1 ]; then
@@ -899,8 +1040,12 @@ distPhase ()
 dumpVars ()
 {
  
-    if [ "${noDumpEnvVars:-0}" != 1 ]; then
-        export 2> /dev/null >| "$NIX_BUILD_TOP/env-vars" || true;
+    if [[ "${noDumpEnvVars:-0}" != 1 && -d "$NIX_BUILD_TOP" ]]; then
+        local old_umask;
+        old_umask=$(umask);
+        umask 0077;
+        export 2> /dev/null > "$NIX_BUILD_TOP/env-vars";
+        umask "$old_umask";
     fi
 }
 echoCmd ()
@@ -949,7 +1094,7 @@ findInputs ()
     local var="${!varRef}";
     unset -v varVar varRef;
     local varSlice="$var[*]";
-    case "${!varSlice-}" in 
+    case " ${!varSlice-} " in 
         *" $pkg "*)
             return 0
         ;;
@@ -1009,7 +1154,7 @@ fixLibtool ()
             ;;
         esac;
     done;
-    sed -i "$1" -e "s^eval \(sys_lib_search_path=\).*^\1'$search_path'^" -e 's^eval sys_lib_.+search_path=.*^^'
+    sed -i "$1" -e "s^eval \(sys_lib_search_path=\).*^\1'${search_path:-}'^" -e 's^eval sys_lib_.+search_path=.*^^'
 }
 fixupPhase ()
 {
@@ -1018,7 +1163,7 @@ fixupPhase ()
     for output in $(getAllOutputNames);
     do
         if [ -e "${!output}" ]; then
-            chmod -R u+w "${!output}";
+            chmod -R u+w,u-s,g-s "${!output}";
         fi;
     done;
     runHook preFixup;
@@ -1044,9 +1189,9 @@ fixupPhase ()
         done;
         unset -v hook;
     fi;
-    if [ -n "${propagatedUserEnvPkgs:-}" ]; then
+    if [ -n "${propagatedUserEnvPkgs[*]:-}" ]; then
         mkdir -p "${!outputBin}/nix-support";
-        printWords $propagatedUserEnvPkgs > "${!outputBin}/nix-support/propagated-user-env-packages";
+        printWords "${propagatedUserEnvPkgs[@]}" > "${!outputBin}/nix-support/propagated-user-env-packages";
     fi;
     runHook postFixup
 }
@@ -1062,51 +1207,10 @@ genericBuild ()
         eval "$buildCommand";
         return;
     fi;
-    if [ -z "${phases[*]:-}" ]; then
-        phases="${prePhases[*]:-} unpackPhase patchPhase ${preConfigurePhases[*]:-}             configurePhase ${preBuildPhases[*]:-} buildPhase checkPhase             ${preInstallPhases[*]:-} installPhase ${preFixupPhases[*]:-} fixupPhase installCheckPhase             ${preDistPhases[*]:-} distPhase ${postPhases[*]:-}";
-    fi;
+    definePhases;
     for curPhase in ${phases[*]};
     do
-        if [[ "$curPhase" = unpackPhase && -n "${dontUnpack:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = patchPhase && -n "${dontPatch:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = configurePhase && -n "${dontConfigure:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = buildPhase && -n "${dontBuild:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = checkPhase && -z "${doCheck:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = installPhase && -n "${dontInstall:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = fixupPhase && -n "${dontFixup:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = installCheckPhase && -z "${doInstallCheck:-}" ]]; then
-            continue;
-        fi;
-        if [[ "$curPhase" = distPhase && -z "${doDist:-}" ]]; then
-            continue;
-        fi;
-        if [[ -n $NIX_LOG_FD ]]; then
-            echo "@nix { \"action\": \"setPhase\", \"phase\": \"$curPhase\" }" >&"$NIX_LOG_FD";
-        fi;
-        showPhaseHeader "$curPhase";
-        dumpVars;
-        local startTime=$(date +"%s");
-        eval "${!curPhase:-$curPhase}";
-        local endTime=$(date +"%s");
-        showPhaseFooter "$curPhase" "$startTime" "$endTime";
-        if [ "$curPhase" = unpackPhase ]; then
-            [ -z "${sourceRoot}" ] || chmod +x "${sourceRoot}";
-            cd "${sourceRoot:-.}";
-        fi;
+        runPhase "$curPhase";
     done
 }
 getAllOutputNames ()
@@ -1142,7 +1246,7 @@ getRole ()
             role_post='_FOR_TARGET'
         ;;
         *)
-            echo "binutils-wrapper-2.40: used as improper sort of dependency" 1>&2;
+            echo "binutils-wrapper-2.46: used as improper sort of dependency" 1>&2;
             return 1
         ;;
     esac
@@ -1171,7 +1275,7 @@ getTargetRoleWrapper ()
             export NIX_BINTOOLS_WRAPPER_TARGET_TARGET_x86_64_unknown_linux_gnu=1
         ;;
         *)
-            echo "binutils-wrapper-2.40: used as improper sort of dependency" 1>&2;
+            echo "binutils-wrapper-2.46: used as improper sort of dependency" 1>&2;
             return 1
         ;;
     esac
@@ -1186,9 +1290,8 @@ installCheckPhase ()
         if [[ -z "${installCheckTarget:-}" ]] && ! make -n ${makefile:+-f $makefile} "${installCheckTarget:-installcheck}" > /dev/null 2>&1; then
             echo "no installcheck target in ${makefile:-Makefile}, doing nothing";
         else
-            local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL=$SHELL);
-            _accumFlagsArray makeFlags makeFlagsArray installCheckFlags installCheckFlagsArray;
-            flagsArray+=(${installCheckTarget:-installcheck});
+            local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
+            concatTo flagsArray makeFlags makeFlagsArray installCheckFlags installCheckFlagsArray installCheckTarget=installcheck;
             echoCmd 'installcheck flags' "${flagsArray[@]}";
             make ${makefile:+-f $makefile} "${flagsArray[@]}";
             unset flagsArray;
@@ -1210,13 +1313,8 @@ installPhase ()
     if [ -n "$prefix" ]; then
         mkdir -p "$prefix";
     fi;
-    local flagsArray=(${enableParallelInstalling:+-j${NIX_BUILD_CORES}} SHELL=$SHELL);
-    _accumFlagsArray makeFlags makeFlagsArray installFlags installFlagsArray;
-    if [ -n "$__structuredAttrs" ]; then
-        flagsArray+=("${installTargets[@]:-install}");
-    else
-        flagsArray+=(${installTargets:-install});
-    fi;
+    local flagsArray=(${enableParallelInstalling:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
+    concatTo flagsArray makeFlags makeFlagsArray installFlags installFlagsArray installTargets=install;
     echoCmd 'install flags' "${flagsArray[@]}";
     make ${makefile:+-f $makefile} "${flagsArray[@]}";
     unset flagsArray;
@@ -1229,7 +1327,7 @@ isELF ()
     local fd;
     local magic;
     exec {fd}< "$fn";
-    read -r -n 4 -u "$fd" magic;
+    LANG=C read -r -n 4 -u "$fd" magic;
     exec {fd}>&-;
     if [ "$magic" = 'ELF' ]; then
         return 0;
@@ -1244,7 +1342,7 @@ isMachO ()
     local fd;
     local magic;
     exec {fd}< "$fn";
-    read -r -n 4 -u "$fd" magic;
+    LANG=C read -r -n 4 -u "$fd" magic;
     exec {fd}>&-;
     if [[ "$magic" = $(echo -ne "\xfe\xed\xfa\xcf") || "$magic" = $(echo -ne "\xcf\xfa\xed\xfe") ]]; then
         return 0;
@@ -1267,7 +1365,7 @@ isScript ()
     local fd;
     local magic;
     exec {fd}< "$fn";
-    read -r -n 2 -u "$fd" magic;
+    LANG=C read -r -n 2 -u "$fd" magic;
     exec {fd}>&-;
     if [[ "$magic" =~ \#! ]]; then
         return 0;
@@ -1328,6 +1426,121 @@ moveToOutput ()
         done;
     done
 }
+nixChattyLog ()
+{
+ 
+    _nixLogWithLevel 5 "$*"
+}
+nixDebugLog ()
+{
+ 
+    _nixLogWithLevel 6 "$*"
+}
+nixErrorLog ()
+{
+ 
+    _nixLogWithLevel 0 "$*"
+}
+nixInfoLog ()
+{
+ 
+    _nixLogWithLevel 3 "$*"
+}
+nixLog ()
+{
+ 
+    [[ -z ${NIX_LOG_FD-} ]] && return 0;
+    local callerName="${FUNCNAME[1]}";
+    if [[ $callerName == "_callImplicitHook" ]]; then
+        callerName="${hookName:?}";
+    fi;
+    printf "%s: %s\n" "$callerName" "$*" >&"$NIX_LOG_FD"
+}
+nixNoticeLog ()
+{
+ 
+    _nixLogWithLevel 2 "$*"
+}
+nixTalkativeLog ()
+{
+ 
+    _nixLogWithLevel 4 "$*"
+}
+nixVomitLog ()
+{
+ 
+    _nixLogWithLevel 7 "$*"
+}
+nixWarnLog ()
+{
+ 
+    _nixLogWithLevel 1 "$*"
+}
+noBrokenSymlinks ()
+{
+ 
+    local -r output="${1:?}";
+    local path;
+    local pathParent;
+    local symlinkTarget;
+    local -i numDanglingSymlinks=0;
+    local -i numReflexiveSymlinks=0;
+    local -i numUnreadableSymlinks=0;
+    if [[ ! -e $output ]]; then
+        nixWarnLog "skipping non-existent output $output";
+        return 0;
+    fi;
+    nixInfoLog "running on $output";
+    while IFS= read -r -d '' path; do
+        pathParent="$(dirname "$path")";
+        if ! symlinkTarget="$(readlink "$path")"; then
+            nixErrorLog "the symlink $path is unreadable";
+            numUnreadableSymlinks+=1;
+            continue;
+        fi;
+        if [[ $symlinkTarget == /* ]]; then
+            nixInfoLog "symlink $path points to absolute target $symlinkTarget";
+        else
+            nixInfoLog "symlink $path points to relative target $symlinkTarget";
+            symlinkTarget="$(realpath --no-symlinks --canonicalize-missing "$pathParent/$symlinkTarget")";
+        fi;
+        if [[ $symlinkTarget = "$TMPDIR"/* ]]; then
+            nixErrorLog "the symlink $path points to $TMPDIR directory: $symlinkTarget";
+            numDanglingSymlinks+=1;
+            continue;
+        fi;
+        if [[ $symlinkTarget != "$NIX_STORE"/* ]]; then
+            nixInfoLog "symlink $path points outside the Nix store; ignoring";
+            continue;
+        fi;
+        if [[ $path == "$symlinkTarget" ]]; then
+            nixErrorLog "the symlink $path is reflexive";
+            numReflexiveSymlinks+=1;
+        else
+            if [[ ! -e $symlinkTarget ]]; then
+                nixErrorLog "the symlink $path points to a missing target: $symlinkTarget";
+                numDanglingSymlinks+=1;
+            else
+                nixDebugLog "the symlink $path is irreflexive and points to a target which exists";
+            fi;
+        fi;
+    done < <(find "$output" -type l -print0);
+    if ((numDanglingSymlinks > 0 || numReflexiveSymlinks > 0 || numUnreadableSymlinks > 0)); then
+        nixErrorLog "found $numDanglingSymlinks dangling symlinks, $numReflexiveSymlinks reflexive symlinks and $numUnreadableSymlinks unreadable symlinks";
+        exit 1;
+    fi;
+    return 0
+}
+noBrokenSymlinksInAllOutputs ()
+{
+ 
+    if [[ -z ${dontCheckForBrokenSymlinks-} ]]; then
+        for output in $(getAllOutputNames);
+        do
+            noBrokenSymlinks "${!output}";
+        done;
+    fi
+}
 patchELF ()
 {
  
@@ -1351,11 +1564,9 @@ patchPhase ()
  
     runHook prePatch;
     local -a patchesArray;
-    if [ -n "$__structuredAttrs" ]; then
-        patchesArray=(${patches:+"${patches[@]}"});
-    else
-        patchesArray=(${patches:-});
-    fi;
+    concatTo patchesArray patches;
+    local -a flagsArray;
+    concatTo flagsArray patchFlags=-p1;
     for i in "${patchesArray[@]}";
     do
         echo "applying patch $i";
@@ -1374,12 +1585,6 @@ patchPhase ()
                 uncompress="lzma -d"
             ;;
         esac;
-        local -a flagsArray;
-        if [ -n "$__structuredAttrs" ]; then
-            flagsArray=("${patchFlags[@]:--p1}");
-        else
-            flagsArray=(${patchFlags:--p1});
-        fi;
         $uncompress < "$i" 2>&1 | patch "${flagsArray[@]}";
     done;
     runHook postPatch
@@ -1388,15 +1593,34 @@ patchShebangs ()
 {
  
     local pathName;
-    if [[ "$1" == "--host" ]]; then
-        pathName=HOST_PATH;
-        shift;
-    else
-        if [[ "$1" == "--build" ]]; then
-            pathName=PATH;
-            shift;
-        fi;
-    fi;
+    local update=false;
+    while [[ $# -gt 0 ]]; do
+        case "$1" in 
+            --host)
+                pathName=HOST_PATH;
+                shift
+            ;;
+            --build)
+                pathName=PATH;
+                shift
+            ;;
+            --update)
+                update=true;
+                shift
+            ;;
+            --)
+                shift;
+                break
+            ;;
+            -* | --*)
+                echo "Unknown option $1 supplied to patchShebangs" 1>&2;
+                return 1
+            ;;
+            *)
+                break
+            ;;
+        esac;
+    done;
     echo "patching script interpreter paths in $@";
     local f;
     local oldPath;
@@ -1412,9 +1636,9 @@ patchShebangs ()
     local f;
     while IFS= read -r -d '' f; do
         isScript "$f" || continue;
-        read -r oldInterpreterLine < "$f";
+        read -r oldInterpreterLine < "$f" || [ "$oldInterpreterLine" ];
         read -r oldPath arg0 args <<< "${oldInterpreterLine:2}";
-        if [[ -z "$pathName" ]]; then
+        if [[ -z "${pathName:-}" ]]; then
             if [[ -n $strictDeps && $f == "$NIX_STORE"* ]]; then
                 pathName=HOST_PATH;
             else
@@ -1424,32 +1648,43 @@ patchShebangs ()
         if [[ "$oldPath" == *"/bin/env" ]]; then
             if [[ $arg0 == "-S" ]]; then
                 arg0=${args%% *};
-                args=${args#* };
-                newPath="$(PATH="${!pathName}" command -v "env" || true)";
-                args="-S $(PATH="${!pathName}" command -v "$arg0" || true) $args";
+                [[ "$args" == *" "* ]] && args=${args#* } || args=;
+                newPath="$(PATH="${!pathName}" type -P "env" || true)";
+                args="-S $(PATH="${!pathName}" type -P "$arg0" || true) $args";
             else
                 if [[ $arg0 == "-"* || $arg0 == *"="* ]]; then
                     echo "$f: unsupported interpreter directive \"$oldInterpreterLine\" (set dontPatchShebangs=1 and handle shebang patching yourself)" 1>&2;
                     exit 1;
                 else
-                    newPath="$(PATH="${!pathName}" command -v "$arg0" || true)";
+                    newPath="$(PATH="${!pathName}" type -P "$arg0" || true)";
                 fi;
             fi;
         else
             if [[ -z $oldPath ]]; then
                 oldPath="/bin/sh";
             fi;
-            newPath="$(PATH="${!pathName}" command -v "$(basename "$oldPath")" || true)";
+            newPath="$(PATH="${!pathName}" type -P "$(basename "$oldPath")" || true)";
             args="$arg0 $args";
         fi;
         newInterpreterLine="$newPath $args";
         newInterpreterLine=${newInterpreterLine%${newInterpreterLine##*[![:space:]]}};
-        if [[ -n "$oldPath" && "${oldPath:0:${#NIX_STORE}}" != "$NIX_STORE" ]]; then
+        if [[ -n "$oldPath" && ( "$update" == true || "${oldPath:0:${#NIX_STORE}}" != "$NIX_STORE" ) ]]; then
             if [[ -n "$newPath" && "$newPath" != "$oldPath" ]]; then
                 echo "$f: interpreter directive changed from \"$oldInterpreterLine\" to \"$newInterpreterLine\"";
                 escapedInterpreterLine=${newInterpreterLine//\\/\\\\};
                 timestamp=$(stat --printf "%y" "$f");
-                sed -i -e "1 s|.*|#\!$escapedInterpreterLine|" "$f";
+                tmpFile=$(mktemp -t patchShebangs.XXXXXXXXXX);
+                sed -e "1 s|.*|#\!$escapedInterpreterLine|" "$f" > "$tmpFile";
+                local restoreReadOnly;
+                if [[ ! -w "$f" ]]; then
+                    chmod +w "$f";
+                    restoreReadOnly=true;
+                fi;
+                cat "$tmpFile" > "$f";
+                rm "$tmpFile";
+                if [[ -n "${restoreReadOnly:-}" ]]; then
+                    chmod -w "$f";
+                fi;
                 touch --date "$timestamp" "$f";
             fi;
         fi;
@@ -1476,18 +1711,19 @@ prependToVar ()
     else
         useArray=false;
     fi;
-    if declare -p "$1" 2> /dev/null | grep -q '^'; then
-        type="$(declare -p "$1")";
-        if [[ "$type" =~ "declare -A" ]]; then
-            echo "prependToVar(): ERROR: trying to use prependToVar on an associative array." 1>&2;
-            return 1;
-        else
-            if [[ "$type" =~ "declare -a" ]]; then
-                useArray=true;
-            else
-                useArray=false;
-            fi;
-        fi;
+    if type=$(declare -p "$1" 2> /dev/null); then
+        case "${type#* }" in 
+            -A*)
+                echo "prependToVar(): ERROR: trying to use prependToVar on an associative array." 1>&2;
+                return 1
+            ;;
+            -a*)
+                useArray=true
+            ;;
+            *)
+                useArray=false
+            ;;
+        esac;
     fi;
     shift;
     if $useArray; then
@@ -1501,6 +1737,16 @@ printLines ()
  
     (( "$#" > 0 )) || return 0;
     printf '%s\n' "$@"
+}
+printPhases ()
+{
+ 
+    definePhases;
+    local phase;
+    for phase in ${phases[*]};
+    do
+        printf '%s\n' "$phase";
+    done
 }
 printWords ()
 {
@@ -1532,6 +1778,7 @@ runHook ()
     local hook;
     for hook in "_callImplicitHook 0 $hookName" ${!hooksSlice+"${!hooksSlice}"};
     do
+        _logHook "$hookName" "$hook" "$@";
         _eval "$hook" "$@";
     done;
     return 0
@@ -1545,12 +1792,56 @@ runOneHook ()
     local hook ret=1;
     for hook in "_callImplicitHook 1 $hookName" ${!hooksSlice+"${!hooksSlice}"};
     do
+        _logHook "$hookName" "$hook" "$@";
         if _eval "$hook" "$@"; then
             ret=0;
             break;
         fi;
     done;
     return "$ret"
+}
+runPhase ()
+{
+ 
+    local curPhase="$*";
+    if [[ "$curPhase" = unpackPhase && -n "${dontUnpack:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = patchPhase && -n "${dontPatch:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = configurePhase && -n "${dontConfigure:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = buildPhase && -n "${dontBuild:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = checkPhase && -z "${doCheck:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = installPhase && -n "${dontInstall:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = fixupPhase && -n "${dontFixup:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = installCheckPhase && -z "${doInstallCheck:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = distPhase && -z "${doDist:-}" ]]; then
+        return;
+    fi;
+    showPhaseHeader "$curPhase";
+    dumpVars;
+    local startTime endTime;
+    startTime=$(date +"%s");
+    eval "${!curPhase:-$curPhase}";
+    endTime=$(date +"%s");
+    showPhaseFooter "$curPhase" "$startTime" "$endTime";
+    if [ "$curPhase" = unpackPhase ]; then
+        [ -n "${sourceRoot:-}" ] && chmod +x -- "${sourceRoot}";
+        cd -- "${sourceRoot:-.}";
+    fi
 }
 showPhaseFooter ()
 {
@@ -1572,35 +1863,11 @@ showPhaseHeader ()
 {
  
     local phase="$1";
-    case "$phase" in 
-        unpackPhase)
-            echo "unpacking sources"
-        ;;
-        patchPhase)
-            echo "patching sources"
-        ;;
-        configurePhase)
-            echo "configuring"
-        ;;
-        buildPhase)
-            echo "building"
-        ;;
-        checkPhase)
-            echo "running tests"
-        ;;
-        installPhase)
-            echo "installing"
-        ;;
-        fixupPhase)
-            echo "post-installation fixup"
-        ;;
-        installCheckPhase)
-            echo "running install tests"
-        ;;
-        *)
-            echo "$phase"
-        ;;
-    esac
+    echo "Running phase: $phase";
+    if [[ -z ${NIX_LOG_FD-} ]]; then
+        return;
+    fi;
+    printf "@nix { \"action\": \"setPhase\", \"phase\": \"%s\" }\n" "$phase" >&"$NIX_LOG_FD"
 }
 stripDirs ()
 {
@@ -1609,7 +1876,17 @@ stripDirs ()
     local ranlibCmd="$2";
     local paths="$3";
     local stripFlags="$4";
+    local excludeFlags=();
     local pathsNew=;
+    [ -z "$cmd" ] && echo "stripDirs: Strip command is empty" 1>&2 && exit 1;
+    [ -z "$ranlibCmd" ] && echo "stripDirs: Ranlib command is empty" 1>&2 && exit 1;
+    local pattern;
+    if [ -n "${stripExclude:-}" ]; then
+        for pattern in "${stripExclude[@]}";
+        do
+            excludeFlags+=(-a '!' '(' -name "$pattern" -o -wholename "$prefix/$pattern" ')');
+        done;
+    fi;
     local p;
     for p in ${paths};
     do
@@ -1620,7 +1897,11 @@ stripDirs ()
     paths=${pathsNew};
     if [ -n "${paths}" ]; then
         echo "stripping (with command $cmd and flags $stripFlags) in $paths";
-        find $paths -type f -a '!' -wholename "$prefix/lib/debug/*" -exec $cmd $stripFlags '{}' \; 2> /dev/null;
+        local striperr;
+        striperr="$(mktemp --tmpdir="$TMPDIR" 'striperr.XXXXXX')";
+        find $paths -type f "${excludeFlags[@]}" -a '!' -path "$prefix/lib/debug/*" -printf '%D-%i,%p\0' | sort -t, -k1,1 -u -z | cut -d, -f2- -z | xargs -r -0 -n1 -P "$NIX_BUILD_CORES" -- $cmd $stripFlags 2> "$striperr" || exit_code=$?;
+        [[ "$exit_code" = 123 || -z "$exit_code" ]] || ( cat "$striperr" 1>&2 && exit 1 );
+        rm "$striperr";
         find $paths -name '*.a' -type f -exec $ranlibCmd '{}' \; 2> /dev/null;
     fi
 }
@@ -1692,6 +1973,10 @@ substituteInPlace ()
         fileNames+=("$arg");
         shift;
     done;
+    if ! [[ "${#fileNames[@]}" -gt 0 ]]; then
+        echo "substituteInPlace called without any files to operate on (files must come before options!)" 1>&2;
+        return 1;
+    fi;
     for file in "${fileNames[@]}";
     do
         substitute "$file" "$file" "$@";
@@ -1704,29 +1989,40 @@ substituteStream ()
     local description=$2;
     shift 2;
     while (( "$#" )); do
+        local replace_mode="$1";
         case "$1" in 
             --replace)
+                if ! "$_substituteStream_has_warned_replace_deprecation"; then
+                    echo "substituteStream() in derivation $name: WARNING: '--replace' is deprecated, use --replace-{fail,warn,quiet}. ($description)" 1>&2;
+                    _substituteStream_has_warned_replace_deprecation=true;
+                fi;
+                replace_mode='--replace-warn'
+            ;&
+            --replace-quiet | --replace-warn | --replace-fail)
                 pattern="$2";
                 replacement="$3";
                 shift 3;
-                local savedvar;
-                savedvar="${!var}";
-                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}';
-                if [ "$pattern" != "$replacement" ]; then
-                    if [ "${!var}" == "$savedvar" ]; then
-                        echo "substituteStream(): WARNING: pattern '$pattern' doesn't match anything in $description" 1>&2;
+                if ! [[ "${!var}" == *"$pattern"* ]]; then
+                    if [ "$replace_mode" == --replace-warn ]; then
+                        printf "substituteStream() in derivation $name: WARNING: pattern %q doesn't match anything in %s\n" "$pattern" "$description" 1>&2;
+                    else
+                        if [ "$replace_mode" == --replace-fail ]; then
+                            printf "substituteStream() in derivation $name: ERROR: pattern %q doesn't match anything in %s\n" "$pattern" "$description" 1>&2;
+                            return 1;
+                        fi;
                     fi;
-                fi
+                fi;
+                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}'
             ;;
             --subst-var)
                 local varName="$2";
                 shift 2;
                 if ! [[ "$varName" =~ ^[a-zA-Z_][a-zA-Z0-9_]*$ ]]; then
-                    echo "substituteStream(): ERROR: substitution variables must be valid Bash names, \"$varName\" isn't." 1>&2;
+                    echo "substituteStream() in derivation $name: ERROR: substitution variables must be valid Bash names, \"$varName\" isn't." 1>&2;
                     return 1;
                 fi;
                 if [ -z ${!varName+x} ]; then
-                    echo "substituteStream(): ERROR: variable \$$varName is unset" 1>&2;
+                    echo "substituteStream() in derivation $name: ERROR: variable \$$varName is unset" 1>&2;
                     return 1;
                 fi;
                 pattern="@$varName@";
@@ -1740,7 +2036,7 @@ substituteStream ()
                 shift 3
             ;;
             *)
-                echo "substituteStream(): ERROR: Invalid command line argument: $1" 1>&2;
+                echo "substituteStream() in derivation $name: ERROR: Invalid command line argument: $1" 1>&2;
                 return 1
             ;;
         esac;
@@ -1769,11 +2065,7 @@ unpackPhase ()
         srcs="$src";
     fi;
     local -a srcsArray;
-    if [ -n "$__structuredAttrs" ]; then
-        srcsArray=("${srcs[@]}");
-    else
-        srcsArray=($srcs);
-    fi;
+    concatTo srcsArray srcs;
     local dirsBefore="";
     for i in *;
     do
@@ -1830,7 +2122,7 @@ updateAutotoolsGnuConfigScriptsPhase ()
         for f in $(find . -type f -name "$script");
         do
             echo "Updating Autotools / GNU config script to a newer upstream version: $f";
-            cp -f "/nix/store/fngl1kfr9dyfsv7c33bjd0h6lhz5hlpm-gnu-config-2023-01-21/$script" "$f";
+            cp -f "/nix/store/k1f8jdwjl34jf5dhgmbdm2xi904i9xcf-gnu-config-2024-01-01/$script" "$f";
         done;
     done
 }
@@ -1838,7 +2130,8 @@ updateSourceDateEpoch ()
 {
  
     local path="$1";
-    local -a res=($(find "$path" -type f -not -newer "$NIX_BUILD_TOP/.." -printf '%T@ %p\0' | sort -n --zero-terminated | tail -n1 --zero-terminated | head -c -1));
+    [[ $path == -* ]] && path="./$path";
+    local -a res=($(find "$path" -type f -not -newer "$NIX_BUILD_TOP/.." -printf '%T@ "%p"\0' | sort -n --zero-terminated | tail -n1 --zero-terminated | head -c -1));
     local time="${res[0]//\.[0-9]*/}";
     local newestFile="${res[1]}";
     if [ "${time:-0}" -gt "$SOURCE_DATE_EPOCH" ]; then

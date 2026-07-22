@@ -4,7 +4,7 @@ library(cowplot)
 library(RcppRoll)
 library(RColorBrewer)
 
-basesize <- 6
+basesize <- 9
 theme_set(theme_cowplot(basesize)+theme(plot.title = element_text(hjust = 0.5, size = 7)))
 
 trap_data <- fread("data/scott-marang-2021_myoV-WT/trap-data.csv")
@@ -50,7 +50,10 @@ ggplot(running_table)+
   geom_point(aes(run_mean, run_var), shape = 16, alpha = 0.35, size = 0.5)+
   xlab("Mean (nm)")+
   ylab("Variance")+
-  ggtitle("Running window transformation")
+  ggtitle("Running window transformation")+
+  theme(
+    plot.title = element_text(hjust = 0.5, size = 7, face = "bold")
+  )
 
 
 ## hidden markov model
@@ -95,7 +98,10 @@ gg_c <-
   xlab("Mean (nm)")+
   ylab("Variance")+
   scale_color_manual(values = brewer.pal(3, "Dark2"))+
-  ggtitle("HM-Model performs state classification")
+  ggtitle("HM-Model performs state classification")+
+  theme(
+    plot.title = element_text(hjust = 0.5, size = 7, face = "bold")
+  )
 
 
 
@@ -128,11 +134,12 @@ gg_start <-
   geom_line(aes(x = dp, y = nm ))+
   geom_vline(xintercept = cpt_start, color = "green")+
     xlab("Datapoints")+
+  ylab("Position (nm)")+
   ## ggtitle("Start of event window")+
     theme_linedraw(basesize)+
-    theme(
-      plot.title = element_text(hjust = 0.5, size = 9)
-     )
+  theme(
+    plot.title = element_text(hjust = 0.5, size = 7, face = "bold")
+  )
 
 
 gg_stop <-
@@ -140,11 +147,12 @@ gg_stop <-
   geom_line(aes(x = dp, y = nm ))+
   geom_vline(xintercept = cpt_stop, color = "red")+
     xlab("Datapoints")+
+  ylab("Position (nm)")+
   ## ggtitle("End of event window")+
     scale_y_continuous(position = "right")+
     theme_linedraw(basesize)+
   theme(
-      plot.title = element_text(hjust = 0.5, size = 9)
+    plot.title = element_text(hjust = 0.5, size = 7, face = "bold")
   )
 
 title_d <- ggdraw() +
@@ -191,7 +199,7 @@ all_data <- raw_data[, .(time_dp, nm, population)] |> rbind(events)
 
 analyzed_trace <-
 ggplot(all_data, aes(time_dp/hz, nm, color = population))+
-  geom_line(size = 0.4)+
+  geom_line(linewidth = 0.4)+
   scale_color_manual(values = c("black", rep(brewer.pal(3, "Dark2")[2], nrow(measured_events))))+
   draw_line(x = c(-0.1, -0.1),
             y = c(-20, 20),
@@ -210,128 +218,14 @@ ggplot(all_data, aes(time_dp/hz, nm, color = population))+
   )
 
 
-#sim hitch color #0063BF
-#sim no hitch color# #BF071D
-
-sim_colorz <- c("#0063BF", "#BF071D")
-
-sim_hitch_trace <- readRDS("data/simulated-data/5nm-step_2nm-hitch_70-hz-adp_5-hz-atp_simulations_2023-08-10_obs-01_52.2075-53.2227.rds")+
-  draw_line(x = c(-0.02, -0.02),
-            y = c(-20, 20),
-            color = "black" )+
-  draw_line(x = c(0, 0.5),
-            y = rep(-30, 2),
-            color = "black" )+
-  annotate("text", x = -0.02, y = 0, label = "40 nm", vjust = -0.5, angle = 90, size = 3)+
-  annotate("text", x = 0.25, y = -30, vjust = 1.25, label = "0.5 s", size = 3)+
-  coord_cartesian(ylim = c(-40, NA), xlim = c(-0.1, NA))+
-  ggtitle("Sim data with substeps")+
-  theme_void(base_size = basesize)+
-  theme(
-    plot.title = element_text(hjust = 0.5, size = 7, face = "bold"),
-    legend.position = "none"
-  )
-
-
-## sim_hitch_trace
-
-
-sim_no_hitch_trace <- readRDS("data/simulated-data/7nm-step-no-hitch_200ms-on_simulations_2023-08-10_obs-02_64.0583-64.8437.rds")+
-  draw_line(x = c(-0.02, -0.02),
-            y = c(-20, 20),
-            color = "black" )+
-  draw_line(x = c(0, 0.5),
-            y = rep(-35, 2),
-            color = "black" )+
-  annotate("text", x = -0.02, y = 0, label = "40 nm", vjust = -0.5, angle = 90, size = 3)+
-  annotate("text", x = 0.25, y = -35, vjust = 1.25, label = "0.5 s", size = 3)+
-  coord_cartesian(ylim = c(-45, NA), xlim = c(-0.1, NA))+
-  ggtitle("Sim data with no substeps")+
-  theme_void(base_size = basesize)+
-  theme(
-    plot.title = element_text(hjust = 0.5, size = 7, face = "bold"),
-    legend.position = "none"
-  )
-
-## sim_no_hitch_trace
-
-gg_sim_trace <- plot_grid(sim_hitch_trace, sim_no_hitch_trace, labels = c("f", "g"), label_size = 10, nrow = 1)
-
-sim_ee <- readRDS("data/simulated-data/2023-08-10_13-20-19.731603_ensemble-average-plot.rds")+
-  xlab("Relative Time (s)")+
-  ylab("Position (nm)")+
-  ggtitle("Post-synchronization ensemble averages")+
-  theme_cowplot(basesize)+
-  theme(plot.title = element_text(hjust = 0.5, size = 7, face = "bold"),
-        strip.background = element_rect(fill = "white"),
-        strip.text = element_text(size = 7, face = "bold", color  = "white"),
-        legend.position = "none"
-    )
-## sim_ee
-
-sim_traces_and_ee <- plot_grid(gg_sim_trace, sim_ee, nrow = 2, labels = c(NA, "h"), label_size = 10, rel_heights = c(1, 2))
-
-
-top <- plot_grid(gg_a,
+fig <- plot_grid(gg_a,
           row2,
           analyzed_trace,
           nrow = 3, rel_heights = c(0.6, 0.85, 0.6), labels = c("a", NA, "e"), label_size = 10)
 
 
 
-sim_all_meaured_events <- fread("/home/brent/git/lasertrapr-paper/data/simulated-data/2023-08-10_project_lasertrapr-paper-fig2-simulations_all-measured-events.csv")
 
-
-seven_norm <- data.frame(x = rnorm(1000, 7, sd = sd(sim_all_meaured_events$displacement_nm)))
-
-gg_total_step <-
-  ggplot(sim_all_meaured_events)+
-  stat_ecdf(aes(x = displacement_nm, color = conditions), show.legend = FALSE, pad = FALSE)+
-  stat_ecdf(data = seven_norm, aes(x = x), color = "black", linetype = "dashed")+
-  xlab("Displacement (nm)")+
-  ylab("Cumulative Probability")+
-  ggtitle("Total Displacement")+
-  scale_color_manual(values = sim_colorz)
-
-gg_ton <-
-  ggplot(sim_all_meaured_events)+
-  stat_ecdf(aes(x = time_on_ms, color = conditions), show.legend = FALSE, pad = FALSE)+
-  xlab("Time (ms)")+
-  ylab("Cumulative Probability")+
-  ggtitle("Attachment Duration")+
-  scale_color_manual(values = sim_colorz)
-
-
-substeps <- fread("data/simulated-data/2023-08-10_figure-2_ensemble-average-substeps.csv")
-
-gg_substep1 <-
-ggplot(substeps)+
-  stat_ecdf(aes(x = substep_1_nm, color = conditions), show.legend = FALSE, pad = FALSE)+
-  xlab("Displacement (nm)")+
-  ylab("Cumulative Probability")+
-  ggtitle("Substep 1")+
-  scale_color_manual(values = sim_colorz)
-
-gg_substep2 <-
-ggplot(substeps)+
-  stat_ecdf(aes(x = substep_2_nm, color = conditions), show.legend = FALSE, pad = FALSE)+
-  xlab("Displacement (nm)")+
-  ylab("Cumulative Probability")+
-  ggtitle("Substep 2")+
-  scale_color_manual(values = sim_colorz)
-
-grid_top <- plot_grid(gg_total_step, gg_ton, nrow = 1, labels = c("i", "j"), label_size = 10)
-grid_bottom <- plot_grid(gg_substep1, gg_substep2, nrow = 1, labels = c("k", "l"), label_size = 10)
-
-
-bottom_right <- plot_grid(grid_top, grid_bottom, nrow = 2)
-
-bottom <- plot_grid(sim_traces_and_ee, bottom_right, nrow = 1)
-
-## bottom
-
-
-
-png(filename = "img/figure-2.png", width = 180, height = 180, units = "mm", res = 200)
-plot_grid(top, bottom, nrow = 2, rel_heights = c(1, 0.8))
+png(filename = "img/figure-2-new.png", width = 180, height = 120, units = "mm", res = 200)
+fig
 dev.off()

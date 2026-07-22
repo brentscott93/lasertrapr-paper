@@ -1,0 +1,5 @@
+[0] Config.pm:324> INFO - This is Biber 2.21 (beta)
+[0] Config.pm:327> INFO - Logfile is 'main.tex.blg'
+[49] biber:342> INFO - === Wed Jul 22, 2026, 11:59:51
+[126] Utils.pm:479> ERROR - Cannot find 'main.tex.bcf'!
+[126] Biber.pm:137> INFO - ERRORS: 1

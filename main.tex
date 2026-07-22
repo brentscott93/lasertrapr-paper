@@ -1,0 +1,253 @@
+%\documentclass[lineno,twocolumn,biblatex]{biophys-new}
+\documentclass[lineno,biblatex]{biophys-new}
+\usepackage[utf8]{inputenc}
+\usepackage[backend=biber]{biblatex}
+\usepackage{graphicx}
+\usepackage[colorlinks,allcolors=cyan!70!black]{hyperref}
+\usepackage[section]{placeins}
+%\usepackage{biblatex}
+
+% Uncomment if using biblatex
+\addbibresource{lasertrapr.bib}
+
+
+\title{lasertrapr: analysis software for single- and multi-molecule optical trapping techniques}
+\runningtitle{lasertrapr: software for optical trapping} %% For page header
+
+\author[1*]{Brent D. Scott}
+\author[2]{Christopher P. Marang}
+\author[3]{Edward P. Debold}
+\runningauthor{Scott, Marang, \& Debold} %% For page header
+
+\affil[1]{Myolab | Muscle Physiology \& Molecular Biophysics, Department of Health Sciences, William \& Mary, Williamsburg, VA}
+\affil[2]{Department of Chemical Engineering, Stanford University, Stanford, CA}
+\affil[3]{Muscle Biophysics Lab, Department of Kinesiology, University of Massachusetts Amherst, Amherst, MA}
+
+\corrauthor[*]{bscott@wm.edu}
+
+% \papertype{Letters}
+%\papertype{Article}
+\papertype{Computational Tools}
+
+
+\begin{document}
+
+\begin{frontmatter}
+
+\begin{abstract}
+Optical trapping assays are foundational to muscle biophysics. There are numerous optical trapping techniques capable of probing single- and multi-molecule interactions that provide mechanistic information underlying muscle function with nanometer spatial, microsecond time, and piconewton force resolution. Additionally, force feedback and positional clamping systems permit the study of load-dependent processes of protein-protein interactions that occur within the muscle sarcomere. Unlike the rich diversity of experimental optical trapping protocols available to the field, there is a lack of dedicated software available to the biophysical community that enables reproducible and automated workflows to analyze the generated data. Therefore we have developed \textit{lasertrapr}, an open-source software application offering a set of computational tools which provides automated and reproducible analyses for a variety of optical trapping techniques presented with a non-technical graphical user interface. We provide an overview of the main analyzers currently available and demonstrate their accuracy by validating the application with experimental and simulated datasets.
+\end{abstract}
+
+\begin{sigstatement}
+Muscle biophysicists have pioneered and innovated numerous optical trapping techniques for understanding the muscle sarcomere from a molecular perspective. However, the availability of open-source software programs that facilitate rapid and reproducible analysis are currently lacking. The future of muscle biophysics should include open science, data sharing, and reproducibility. Here we present \textit{lasertrapr}, a software application providing a series of computational tools for automating reproducible analysis of single- and multi-molecule optical trapping data.
+\end{sigstatement}
+\end{frontmatter}
+
+\section*{Introduction}
+
+Originally developed by Arthur Ashkin while working at Bell Laboratories \cite{ashkin_observation_1986}, optical trapping has been revolutionary for the field of muscle and molecular biophysics as the technique was adopted to study protein interactions and conformational changes at the single- and multi-molecule levels. These studies provide molecular insight into the nanoscale motions that underlie a vast and diverse set of intracellular processes and physiological functions. Within the muscle biophysics field, proteins of the sarcomere (e.g. myosin) are commonly studied in the optical trap using the “three-bead” geometry, where two separate micron sized particles are independently trapped in two distinct traps by use of a timed shared laser or by multiple beams \cite{finer_single_1994, pyrpassopoulos_modulation_2020, kinoshita_step_2018, greenberg_measuring_2017}. An actin filament is adhered to the trapped particles, physically manipulated by steering of the laser beams or movement of the microscope stage, and introduced to the protein of interest sitting on top of a larger pedestal bead on the surface of the microscope slide. When the proteins are brought close, they stochastically interact. 
+
+Typically, data is generated from an optical trap by monitoring the position of one or both of the trapped particles with quadrant photodiode detectors (QPDs) or position-sensing detectors (PSDs), which generates time series datasets of the bead’s position over time (converted from volts into nanometers) \cite{neuman_optical_2004, bustamante_optical_2021}. This signal is largely dominated by thermal fluctuations caused by Brownian motion with the variance of the signal being inversely proportional to the trap stiffness ($\alpha_{trap}$) described by the Equipartition theorem:
+    
+\begin{equation}
+ \alpha_{trap} = \frac{ k_B T_k } { \sigma^2 } 
+\end{equation}
+
+where $k_b$ is the Boltzmann constant and $T_k$ the temperature in Kelvin \cite{svoboda_biological_1994}. Since many optical trapping assays are performed with a low trap stiffness (0.02-0.1 pN/nm) in these types of “three-bead” assays, the datasets have large variations in the baseline signal making the analysis of the data inherently challenging. With high sampling frequencies (typically 5-100 kHz), optical traps produce large datasets containing hundreds to thousands of binding interactions, even from a single molecule, making manual event identification time consuming, unreliable, and not reproducible. 
+
+To overcome these issues, we have created and present \textit{lasertrapr}, an open-source software application that automates optical trapping analysis for data generated from a variety of experiments including standard and feedback experiments primarily based off the “three-bead” configuration for studying myosin and other proteins of the sarcomere (Fig. 1). Analytical features within lasertrapr include several options for single molecule analyses for users with one and two QPD systems, a threshold analysis used for “mini-ensemble” myosin experiments, and an analysis for isometric force clamp experiments. The program also provides a myosin-based single molecule data simulator which we use to validate the accuracy of the program. Lastly, the application contains numerous useful features for promoting reproducibility and maintaining data integrity by including (i) automated file management, (ii) tools for performing off-line system calibration, (iii) generation of summary datasets, (iv) post-synchronization ensemble averaging for single- and multi-molecule experiments, (v) fitting routines for select data types, and (vi) figure generation.
+
+
+
+
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=0.6\linewidth]{img/figure-1-new.png}
+\caption{\textbf{Conceptual overview summarizing the \textit{lasertrapr} project.} An optical trapping instrument can be used to collect a variety of experimental datasets. Many common assays are based off the "three-bead" configuration depicted in the representative experimental setup. \textit{lasertrapr} provides access to an assortment of reproducible automated analysis workflows for these experiments in a single software application. }
+
+\end{figure}
+
+
+\section*{Materials and Methods}
+
+
+\subsection*{Application programming and source code}
+
+The \textit{lasertrapr} application is a free and open-source program distributed as an R-package, built under R version 4.3.1 \cite{r_core_team_r_2022}, with an easy-to-use graphical user interface (GUI) using the \textit{shiny} framework \cite{chang_shiny_2021}, and can be installed from GitHub. The package repository and code are available on Github (https://github.com/brentscott93/lasertrapr). The software has documentation which serves as an installation manual and user guide that is available on the software website (https://myolab.org/software/lasertrapr/). A developer environment, provided in the form of a \textit{Nix Flake} is available for users of NixOS \cite{dolstra_nixos_2010}, or by users of the Nix package manager on MacOS or WSL (Windows Subsystem for Linux) by running \texttt{`nix develop github:brentscott93/lasertrapr`} which will spawn an ephemeral shell providing the developer tools used to create and build the software.
+
+\subsection*{Data availability and reproducibility}
+
+All experimental and simulated datasets are available in a Zenodo repository (10.5281/zenodo.10121507). All data figures were created in R. The figure code is in the project repository and each figure can be reproduced as displayed by executing the figures respective script (.R file). Similarly to the application source code, this paper's figure source code and developer environment is available as a \textit{Nix Flake}. Running \texttt{`nix develop github:brentscott93/lasertrapr-paper`} will spawn an ephemeral shell to build the developer tools used to analyze the data and generate the figures for this paper.
+
+\subsection*{Optical trapping data collection}
+
+Experimental single molecule datasets were previously published using myosin-Va (S1) \cite{scott_myosins_2021}. The optical trapping for the mini-ensemble experiments was performed as previously described \cite{marang_mutation_2023}. Skeletal muscle myosin II and actin were purified from chicken pectoralis muscle as previously described \cite{margossian_7_1982, pardee_purification_1982}. Myosin and F-actin were snap frozen with 5\% sucrose by weight and stored at -80 C. F-actin was subsequently thawed, stabilized with TRITC-phalloidin, and biotinylated. TRITC-biotin-actin was adhered to 1 micron streptavidin coated micro spheres (Bangs Laboratories). Myosin was non-specifically attached to 3 micron pedestal beads (Sigma Aldrich) adhered to the flow-cell surface with 1\% nitrocellulose at the specified concentrations. Final buffer contained 100 µM ATP for the mini-ensemble experiments with the ionic strength set to 95 mM at pH 7.4.
+
+
+\section*{Results and Discussion}
+
+\subsection*{Hidden-Markov model and changepoint approach identifies single molecule binding events}
+
+The \textit{lasertrapr} software has several analyzers that are all based on a similar methodological approach of using a combined Hidden-Markov Model and Changepoint analysis to identify regions of interest for further analysis. These include a 1-channel single molecule analyzer for data generated from a 1-QPD optical trapping system, a 2-channel single molecule analyzer for data generated from a 2-QPD system, and an isometric force clamp analyzer. In Fig. 2, we demonstrate the 1-channel single molecule analyzer available in \textit{lasertrapr} \cite{scott_myosins_2021, gunther_fret_2020} using an example data trace from Scott et al. 2021 to illustrate the step-by-step procedure of the combined model approach. We then used \textit{lasertrapr’s} built-in myosin-based single molecule data simulator \cite{scott_myosins_2021} to validate the accuracy of the analyzer in the next section (Fig. 3).
+
+We start by describing step-by-step procedure underlying the Hidden-Markov Model/Changepoint analysis available within \textit{lasertrapr} which is graphically summarized in Fig. 2. Before analysis, users upload raw data into the program in a specific organization (e.g. directory/project/condition/date), ensuring a consistent organization which increases reproducibility and shareability. Following the upload of raw displacement records (Fig. 2a), for this 1-channel single molecule analysis, \textit{lasertrapr} first filters the original trapping signal by performing a running variance transformation of the original data and a running mean. When using the analyzer in the application, the user has the options to adjust parameters of the analysis including window width, the method for window advancement, signal dimensions to use as input into the HM-Model, and changepoint methods (a list of all options is available in the user guide: https://myolab.org/software/lasertrapr/). Here, we demonstrate a 30-millisecond window with half overlapping windows to produce both a running mean and variance of the original signal (Fig. 2b). The HM-Model \cite{visser_depmixs4_2010} assumes two underlying hidden states and classifies each running window as either belonging to the baseline (state 1) or event population (state 2) (Fig. 2c).
+
+The half-overlapping sliding window transformation decreases the temporal resolution and introduces an analytical dead time equal to half of the window width (15 ms in the Fig. 2 example). To compensate for the diminished resolution and to improve accuracy of the event measurements, the program then applies a changepoint algorithm \cite{killick_changepointr_2014} into the start and end window transitions periods to more precisely identify the beginning and end of each binding event (Fig. 2d). The program then outputs a plot of the raw data overlayed with the identified binding events (Fig. 2e), which is an interactive plot (i.e. scrollable) within the program. Importantly to the end user, the plot displayed in Fig. 2e was generated with a few mouse clicks within the software and easily included into this manuscript. The relative displacements and attachment durations are then measured for each binding interaction. For myosins, the presence of mechanical sub-steps can be examined through post-synchronization of the binding events by ensemble averaging analysis, also provided within the software (discussed in next section). 
+
+As stated previously, \textit{lasertrapr} also takes a similar approach for other analyzer options for different techniques and optical trapping systems by providing analyzers for single molecule data generated by optical trapping systems that have two position detectors (2-channel data). Instead of using the signal variance of a single bead’s position, this 2-channel analysis uses the covariance between the two beads position for event detection using the HM-Model along with the mean position signal followed by the changepoint analysis applied into each signal. The covariance method is advantageous, if applicable, because this method increases the signal-to-noise ratio as compared to the variance which has been previously well described in the SPASM manuscript \cite{blackwell_computational_2021}. 
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=0.85\linewidth]{img/figure-2-new.png}
+\caption{\textbf{Description of single molecule analysis.} (a) Example 5-second data trace from a "three-bead" single molecule assay which shows myosin Va (S1) interacting with an actin filament (data has been previously published in Scott et al. 2021). (b) The complete dataset from panel "a" visualized as a mean-variance plot after a running window transformation was performed with 150 datapoint width windows that overlap by 1/2 the width (5 kHz sampling frequency). (c) A 2-state Hidden-Markov Model classifies the running windows into two distinct populations which represent myosin either being unattached (state 1, green) or attached to actin (state 2, orange). (d) A changepoint algorithm is applied separately into small data subsets of the original trace (from panel "a") corresponding to the state transition window boundaries. This identifies the start and end of each binding event. (e) The results of the analysis are overlaid onto the original data trace which displays periods of actomyosin interaction colored in orange. Plots as shown in panel “e” can be exported from within the program.}
+
+\end{figure}
+
+\FloatBarrier
+
+\subsection*{Validating the single molecule and ensemble averaging programs using simulated datasets}
+
+To demonstrate the abilities of the analysis to identify binding interactions and ensemble average, we used \textit{laserptrapr’s} built-in data simulator to generate datasets with and without underlying sub-steps, which replicates myosin’s two mechanical working strokes. Both datasets were generated with an overall total displacement of 7 nm. One dataset consists of a single 7 nm displacement whereas the other contains a 5 nm initial displacement followed by a 2 nm sub-step (Fig. 3a-b). A total of five data traces were simulated that each contained 100 binding events for each of two groups (with or without substeps) totaling 500 events for each, respectively. The software identified 491/500 of the events for the "with sub-steps" group equating to a 98.2\% identification of the events. For the "without sub-steps" group, 480/500 events were identified equating to a 96\% detection rate. No false events were identified.  Fig. 3c displays the resulting ensemble averages of the two simulated datasets and the fitting of single exponential functions (e.g. y = d1 + d2 * (1 – e-k1*x)  for the time-forward ensemble). The results demonstrate the accuracy of the analyzer in properly identifying and aligning event transitions as the underlying substeps are revealed. We detect the 5 nm initial step and the 2 nm sub-steps with estimations of 5.3 and 1.9 nm from the amplitudes of the exponential fitting to the ensemble averages (i.e. d1 and d2). \textit{lasertrapr’s} ensemble averaging procedure reports accurate estimation of the rates associated with these sub-steps (i.e. k1) as well. The analysis estimated the rate associated with the forward ensemble average, , to be 72 s\textsuperscript{-1} where the simulated input value was set at 70 s\textsuperscript{-1}. Additionally, the rate associated with the backwards (or time-reversed) ensemble, termed , was simulated at 5 s\textsuperscript{-1} and the analysis estimated this rate to be 6 s\textsuperscript{-1} 
+
+Moreover, since \textit{lasertrapr} is provided as an R-package plus a GUI, users can interact with the application through the point-and-click interface, as well by loading the lasertrapr package into their R-scripts to access convenience functions for reading, fitting, and plotting their lasertrapr data from within their R code. We have used these convenient functions to plot and fit the simulated datasets as displayed in Fig. 3 with minimal code. As shown, the analysis generated accurate measurements of the total displacements (Fig. 3d), and the attachment durations and fitted detachment rates (Fig. 3e). Additionally, distributions of the mechanical sub-steps are provided (Fig. 3f-g) which can be used for statistical comparison by using the methods originally proposed by Blackwell et al. 2019, which is an alternate method to estimate these values whereas the traditional methods is to extract the exponential fit parameters from the ensemble averages.
+
+To quantify lasertrapr’s ability to accurately identify the correct data point signifying the transition into or out of a binding event, we analyzed the alignment accuracy (Extended Data Figure 1). \textit{lasertrapr’s} simulated datasets contain key-value pairs which indicate the bead position (value) and the attachment state (key) from which the values were generated for. This provides known event transitions that we compared against the analysis estimations of event transition points in a simulated data trace containing 200 events. The detachment rate for this simulation was set slower to increase event identification to 100\%. We compared the true event transition, as set by the simulator, to the analysis estimations of the transition point for both the start and end of each event (i.e. real transition – analysis transition). For example, if the real transition occurred at datapoint \#100 and the analysis identified the transition to be at datapoints \#98, then 100 – 98 = +2. Therefore, positive values correspond to early transitions.
+	
+The results show that, for the start of the events, the analysis tends to identify the transition into an event late, by an average of -0.12 datapoints (median value 0). For the transitions out of the events, the analysis showed similar performance ending the events early by an average of +0.2 datapoints (median value -1). Considering the sampling frequency of the simulation was set to 5 kHz, the application being off at selecting the exact datapoint at which the attachment state switched from state 1 to state 2 by only ~1 datapoint highlights the ability of the analyzer to accurately pick the true start / end of the events within a few hundred microseconds in simulated datasets.
+
+In an additional analysis, we also show the effect of signal-to-noise ratio on the performance of the 1-channel single molecule analyzer (Extended Data Figure 2). We show that by supplying both the mean and variance signal dimensions to the analyzer, even with a 1:1 variance signal-to-noise-ratio, the application still yields 92\% of events being identified. Moreover, a slight increase to a modest 2:1 variance ratio yields 100\% event identification in the simulated data. This is beneficial for new users of optical trapping systems, working with proteins with low stiffness, and for working at high laser powers/trap stiffness values which are all factors that contribute to low variance signal to noise ratio.
+
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=0.85\linewidth]{img/figure-3-new.png}
+\caption{\textbf{Validation of the single molecule analysis with simulated datasets.} (a,b) lasertrapr simulated datasets with (a) and without (b) sub-steps. Panel “a” and “b” were exported from the program using the “snapshot” tool. Identified binding events are colored in blue or red, respectively. (c) Post-synchronization ensemble averaging reveals the presence of the sub-steps. Black lines are exponential fits to the forwards and backwards ensembles averages. Panel “c” was generated and exported from the program. The application provides data summary plots of the individual event measurements showing the distributions of total displacements (d), magnitudes of substeps (e, f), and attachment durations (g) for each event. Panels “d-f” were generated by reading \textit{lasertrapr’s} generated data into R and fitting with normal distributions using custom R function provided by the \textit{lasertrapr} R package, and then plot using the popular “ggplot2” R package.}
+
+\end{figure}
+
+\FloatBarrier
+
+\subsection*{Automated mini-ensemble force measurements}
+
+Increasing the concentration of protein above single molecule surface densities increases the probability of finding teams, or mini-ensembles, of motors in the optical trap. While single molecule experiments provide unitary measurements associated with protein interactions, mini-ensemble experiments probe the complex interactions of many proteins working cooperatively to generate and sustain force. In these experiments, various aspects of mechanochemical coupling can be quantified \cite{marang_characterizing_2025, longyear_molecular_2017}. In Fig. 4a-b, we collected an example dataset to demonstrate a series of mini-ensemble experiments using fast skeletal muscle myosin II at two different surface densities (25 and 75 µg/mL) to showcase the analysis capabilities of \textit{lasertrapr}. The mini-ensemble analysis in \textit{lasertrapr} uses a displacement thresholding approach to determine the force generating capacity of the myosin ensembles which is similar to analytical approaches that have been used in other optical trapping experiments \cite{woodward_positional_2020, liu_modeling_2024}.  
+	
+In this analysis, the raw data is first low-pass filtered using a running mean with a single datapoint window advancement. Event detection is performed by a threshold crossing algorithm where the filtered signal must reach a minimum displacement for at least a minimum set time duration (Fig. 4c). The displacement threshold and minimum time parameters are set by the user in the application, and here were set at 8 nm and 10 ms, which approximately correspond to single molecule characteristics of this myosin type. Once the start and end of each event is determined, peak displacements are found by finding the maximum of a 5 ms running mean transformation of the original signal within the event. Force conversions are made by multiplying the displacement by the trap stiffness. We used \textit{lasertrapr’s} built-in offline calibration analyzers to determine the volt-to-nm conversion (Supplemental Figure 3) and trap stiffness (pN/nm, Supplemental Figure 4) via Equipartition (Eq. 1). 
+	
+We used the mini-ensemble program to analyze the data we collected at two surface densities (25 vs 75 µg /mL; Fig. 4). The application outputs combined summary reports in long data format, which is compatible with many software, including R, so no additional data manipulation is needed to run statistical tests. For our data, the results of the analysis indicate an appreciable increase in the force produced by the ensembles that contain a higher surface density of myosin motors at 25 vs 75 µg/mL (Fig. 4D, P = 3.15e-17, Wilcox). Furthermore,  we saw that the increase in force was accompanied by an increase in the total attachment duration (Fig. 4e) that the team of myosin spends bound to actin (P = 2.34e-284, Wilcox). 
+
+Additionally, a mini-ensemble event can be subdivided into two parts: (1) from the start of the event to the peak force, and (2) from the peak force to the end of the event. These various time indexes within each binding event (i.e. start, peak displacement, detachment) allow for detailed quantitative investigations into parameters such as force rates, translocation velocity, and detachment rates. Since the 75 µg/mL ensembles achieve higher peak forces, the analysis shows that a longer time duration is required for this group to reach their peak force (Fig. 4f, P = 1.53e-268, Wilcox). This value can be made relative to account for differences in peak force, by dividing the peak displacement by the elapsed time to peak (distance/time), which equates to a velocity measurement. Interestingly, the 75 µg/mL group has slower velocities to peak displacement as compared to the 25 µg/mL group (Fig. 4g, p = 1.59e-257, Wilcox), which could be due to the inherent load-dependence of myosin kinetics that, in part, define a muscle’s force-velocity relationship. Lastly, the time from the peak force to the termination of the event can be measured. The data presented here demonstrate that higher surface densities of myosin permit longer sustained forces (Fig. 4h, p = 3.45e-40, Wilcox).
+
+We also simulated a simple “mini-ensemble-like” dataset to qualitatively approximate the appearance of a large displacement generated by multiple motors binding to and displacing an actin filament to provide a quantitative validation of the analyzer. Note, this is not a mechanistic simulation of actomyosin behavior, but rather a simple validation test to verify the ability of the analyzer to measure peak displacements and attachment durations from baseline deviations. The simulation is a piecewise linear model with guassian white noise added. In this simple simulation, the 100 simulated “binding events” are all identical and have a 40 nm peak displacement and are 200 ms in duration. We simulated 100 total events and the analysis detected all 100 events and measured a peak displacement of 40 nm and 200 ms attachment duration, which match the inputted simulation values (Supplemental Figure 5).
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=0.85\linewidth]{img/figure-4-new.png}
+\caption{\textbf{Demonstration of the mini-ensemble analyzer.} (a,b) Experimental data traces with 25 or 75 µg/mL surface density of myosin collected as example data. The color shaded regions are the analysis identified events. (c) Zoom in of the boxed event in "b" visualizing the analysis. The dashed line represents the 8 nm displacement threshold. The green and red arrows indicate the start/end of the event. The yellow arrow represents the peak displacement/force. (d-h) Cumulative distributions with box plot insets of the peak forces (d), attachment durations (e), time elapsed from the start of the event to the peak force (f), normalization of "f" by dividing the time to peak by the peak displacement (g), and the time from the peak displacement/force until the end of the event (h).}
+%\label{fig:view}
+
+\end{figure}
+
+
+
+
+\FloatBarrier
+
+\subsection*{ Isometric force clamp data analysis and fitting routine }
+
+The isometric force clamp (IFC) is typically a single-molecule trapping assay built off the "three-bead" configuration with an added feedback system. Briefly, one of the trapping bead’s position is monitored, (termed the "transducer bead") and its position is held fixed by applying corrective movements through the other bead (termed the "motor bead") by steering of the laser. Detailed theory and implementation of the IFC has been described previously \cite{takagi_force_2006}.
+	
+The IFC can be used to probe load-dependent processes. Numerous myosin isoforms have had their load dependent detachment rates characterized with an IFC including myosin 1b \cite{laakso_myosin_2008}, myosin 1c \cite{greenberg_myosin_2012}, skeletal muscle myosin \cite{takagi_force_2006}, β-cardiac myosin \cite{greenberg_inherent_2014, schulte_single-molecule_2023}, and even β-cardiac myosin under the influence of the myosin targeting drugs omecamtiv mecarbil and danicamtiv \cite{woody_positive_2018, scott_danicamtiv_2025}. In the case of myosin IIs, the load dependent detachment rate is characterized by the Bell-Evans model (Eqn. 2) \cite{bell_models_1978}:
+
+\begin{equation} 
+k_{det} = k_{0}*e^{\frac{-Fd}{k_BT}} 
+\end{equation} 
+
+Empirical datasets are generated by accumulating hundreds or thousands of binding events from one or more molecule where, in general, the attachment duration becomes increasingly longer when a resistive load is applied, as defined by Eqn 2. \textit{lasertrapr} has an IFC analyzer which uses a similar approach to the automated event detection in use for the single molecule analysis. By applying a Hidden-Markov model to a running mean transformation of the motor bead’s position, the program automatically detects transient periods in the signal where the feedback was engaged and then uses a changepoint algorithm for edge detection back in the original signal.
+	
+Fig. 5 demonstrates the isometric force clamp analyzer along with \textit{lasertrapr’s} built-in capabilities to fit the Bell-Evans model (Eqn. 2) to analyzed datasets (i.e. Force vs. Time), here validated against a simulated dataset. We started by defining a Bell-Evans model with known parameter values of $$k_0$$ = 30 s-1 and $$d$$ = 1.1 nm, which generates the model curve in Fig. 5a. From this model, we uniformly sampled force values within a 0-8 pN range and simulated a corresponding attachment duration. For the isometric force clamp, data generated within a given force range on the x-axis is distributed exponentially across the y-dimension. Thus, for an attachment event that experiences a given load, the fitted model’s corresponding y-value defines that specific force bin’s exponential rate defining the attachment duration distribution. After selecting the force for a given event, we drew a corresponding attachment duration by random sampling from a single exponential distribution whose rate was defined by the fitted y-value of the Bell-Evans model (Fig. 5b). The resulting force-lifetime pairs were then used to simulate an isometric force clamp dataset (Fig. 5c). The simulated dataset was then uploaded into \textit{lasertrapr} and analyzed with the IFC analyzer for event identification (Supplemental Figure 6). The analyzer detected 486/500 events. After analysis of the simulated data trace, we then used the app to perform the Bell-Evans fit using maximum likelihood estimation as in the procedure as described by MEMLET 29 resulting in Fig. 5d. The application estimated values of  and  were 34 s\textsuperscript{-1} and 1.11 nm, which are both similar to the simulation input values of 30 s\textsuperscript{-1} and 1.10 nm. 
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=0.425\linewidth]{img/figure-5.png}
+\caption{\textbf{Simulations and analysis of isometric force clamp data. } (a) Prediction line for a Bell-Evans model with the defined parameters, $k_0~=~30~s^{-1}$ and d = 1.1 nm. (b) Representation of simulated events randomly drawn from the Bell-Evans model after uniformly sampling for a force value. (c) Simulated isometric force clamp data trace. Top trace is the motor bead position and the bottom trace is the transducer bead position. (d) The analyzed output from \textit{lasertrapr} of the MLE fitting routine to the analyzed simulated data trace estimates the original inputted rates accurately. Red data points are analysis measurements whereas the black points are the simulated values from panel “b”.}
+%\label{fig:view}
+
+\end{figure}
+
+\FloatBarrier
+
+\subsection*{Summary}
+
+Muscle biophysics is inherently interdisciplinary, and our trainees come from a variety of scientific backgrounds (e.g. kinesiology, biology, chemistry, physics, etc). There are steep barriers that trainees face in their journey into the muscle biophysics and optical trapping communities,including the tedious process of data collection and data analysis. Providing reproducible and transparent data analysis software for our community can increase the retention of new scientists that otherwise might feel discouraged needing to learn to write their own code to analyze their data. Here, we introduce a new software application for analyzing a variety of data types generated by an optical trapping instrument - \textit{lasertrapr}.  These tools offer flexibility to any user to explore inquiries at the single molecule to protein complex scales. The application’s analyzers were validated against simulated datasets which provide a ground truth to compare the analysis results against. In the validation of the application, we demonstrated the ability to accurately identify binding interactions from single molecule, mini-ensemble, and isometric force clamp datasets, which the application performed with high accuracy and reproducibility. Moreover, the application has rapidly accelerated our ability to analyze, manage, and share our optical trapping datasets amongst our collaborations. Since the software also controls file management, all input/output files can be easily compressed (e.g. .zip), shared, and moved into another user’s computer file system for continued analysis. The software is open-source, available as an R-package, and has a user manual provided online (https://myolab.org/software/lasertrapr/). We hope that by offering this program as an open-source project other members of the biophysical community will find them useful in their own work and contribute new analyzers in the future.
+ 
+
+
+\section*{Author Contributions}
+
+BDS conceptualized and programmed the application, simulated and analyzed data, generated figures, and wrote the manuscript. CPM collected optical trapping data, contributed to the conceptualization and testing of the application, and reviewed the figures and manuscript. EPD provided oversight and guidance on the project and implementation of the application, reviewed figures, and helped write the manuscript. 
+
+\section*{Acknowledgments}
+
+BDS would like to thank Dr. Mike Woodward for designing the application logo, and Dr. Michael Greenberg for many prolonged inspiring discussions about optical trapping and myosin, and for many, many lectures in mathematics.
+% Uncomment if using bibtex (default)
+%\bibliography{sample}
+
+% Uncomment if using biblatex
+\printbibliography
+
+\section*{Supplementary Material}
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=\linewidth]{img/supp-fig-1.png}
+\caption{\textbf{Quantification of the alignment accuracy of the single molecule analyzer.} The true event transitions are known in the simulated datasets. We subtracted the true transition datapoint index from the analysis’s selected transition datapoint index to quantify the analyzer’s accuracy. (a) The cumulative distribution of the accuracy in selecting the start of each event with the x-axis being displayed in ms. (b) Same as "a", but for the end of the events. }
+%\label{fig:view}
+
+\end{figure}
+
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=\linewidth]{img/extended-data-figure-2.png}
+\caption{\textbf{Analysis accuracy for the single molecule analyzer as a function of increasing signal:noise.} The signal:noise ratio in the optical trap is dependent on the pretension of the dumbbell assembly and the intrinsic stiffness of the molecule being sampled. Exceptional signal:noise (e.g. 10:1) is extremely challenging to achieve experimentally. With \textit{lasertrapr}, a modest 2:1 signal:noise ratio is sufficient to achieve a high event identification rate, permitted the events are longer in duration. Here, we simulated datasets with increasing signal:noise ratio to show the percent event identification. The underlying simulations properties were all kept constant, except for the signal:noise. There was a displacement, shift from baseline, present in the simulations which is how the 1:1 signal:noise events were able to be detected. The scale bars on the data traces represent 1 second and 20 nm intervals. }
+%\label{fig:view}
+
+\end{figure}
+
+
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=\linewidth]{img/supp-fig-3.png}
+\caption{\textbf{Step calibration analysis.} An optical trap can record a trapped microspheres position over time using a quadrant photo diode. This raw recorded signal is a voltage signal which must be calibrated to a known distance value. Typically by using a micrometer and applying a movement of the miscroscope stage or laser position by a known distance, the relative change in voltage can be recorded providing a conversion factor to convert voltage to nanometers. Above is a simulated data trace of a so-called “Step calibration”. Here, we simulated a 50 nanometer movement of a trapped bead and divided the resulting nanometer signal by 30 which yielded the data trace as displayed. Note, the y-axis is now a “voltage” signal with a range of -1 to 2 volts. The step calibration analyzer applies a changepoint algorithm to identify the transition between the two segments and calculates their relative position. The user supplies as input in the app the known distance in nanometers, here 50 nanometers, to calculate the volt-to-nanometer calibration factor. The app calculates 30 nanometers which is equivalent to the simulated value.}
+%\label{fig:view}
+
+\end{figure}
+
+
+
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=\linewidth]{img/supp-fig-4.png}
+\caption{\textbf{Calibration of trap stiffness via Equipartition methods.} A simulated dataset of gaussian noise was generated with a mean position of 0 nm and a standard deviation of 10 nm. Since variance is standard deviation squared, this simulated trap stiffness should equate to (4.1/100), which is 0.041 pN/nm. The above screenshot from the application shows that the application does accurately return the theoretical trap stiffness value of 0.041 pN/nm.   }
+%\label{fig:view}
+
+\end{figure}
+
+
+
+
+
+
+\begin{figure}[hbt!]
+\centering
+\includegraphics[width=\linewidth]{img/supp-fig-5.png}
+\caption{\textbf{Analysis of a simple “mini-ensemble-like” simulation.} A screenshot from the \textit{lasertrapr} application showing the results from the “Mini-ensemble analyzer”. The data is a simple piecewise linear trendline with gaussian noise. There are two pieces to the simulation, a baseline portion with no slope and the “events” that have a slope/linear trend. The “events” have a peak displacement of 40 nanometers with a total binding duration of 200 milliseconds. Every event was simulated to be identical. The analysis reported the peak displacement to be 40 nanometers and the measured time duration was 201 milliseconds showing accurate measurements.}
+%\label{fig:view}
+
+\end{figure}
+
+
+\end{document}

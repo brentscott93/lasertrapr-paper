@@ -2,172 +2,362 @@ library(data.table)
 library(ggplot2)
 library(cowplot)
 library(ggtext)
+library(RColorBrewer)
 
-set.seed(1993)
-
-basesize <- 6
+basesize <- 9
 theme_set(theme_cowplot(basesize)+theme(plot.title = element_text(hjust = 0.5, size = 7)))
 
-num_events <- 500
-k0 <- 30 #rate
-d <-  1.1
-trap_stiffness <- 0.025
-volts_to_nm <- 66
-attach_rate <- 3
-hz <- 20000
-
-bell_eq <- function(F, k0, d){
-  k0*exp((-F*d)/4.1)
-}
-
-all_f <- vector()
-all_ton <- vector()
-all_nm <- vector()
-sim_data_list <- vector("list")
-for(i in seq_len(num_events)){
-  F <- round(runif(n = 1, min = 0, max = 8), 2) #pN for event
-  exp_rate <- bell_eq(F, 30, 1)
-  event_ton <- rexp( n = 1, rate = exp_rate)
-  event_dp <- round(event_ton*hz, 0)
-  event_nm <- F/trap_stiffness
-  event_signal_motor <- rnorm(event_dp, 100+event_nm, sd = 1)
-  event_signal_transducer <- rnorm(event_dp, 0, sd = 3)
-#
-  baseline_time <- rexp(n = 1, rate = attach_rate)+0.1
-  baseline_dp <- round(baseline_time*hz)
-  baseline_signal_motor <- rnorm(baseline_dp, 100, 10)
-  baseline_signal_transducer <- rnorm(baseline_dp, 0, 8)
-#
-  motor <- c(baseline_signal_motor, event_signal_motor)
-  transducer <- c(baseline_signal_transducer, event_signal_transducer)
-  #
-  sim_data_list[[i]] <- data.table(motor = motor,
-                                  transducer = transducer)
-  all_f[[i]] <- F
-  all_ton[[i]] <- event_ton
-  all_nm[[i]] <- event_nm
-}
+colorz <- c("#894ceb", "#2d941e")
 
 
-sim_data_list[[(i+1)]] <- data.table(
-  motor = rnorm(10000, 100, 10),
-  transducer = rnorm(10000, 0, 8)
+trace75 <- fread("data/mini-ensemble/75_ug-mL_obs-01_trap-data.csv")
+trace75$time_dp <- 1:nrow(trace75)
+trace75 <- trace75[(23.57*5000):(24.31*5000)]
+
+
+
+trace75_events <- fread("data/mini-ensemble/75_ug-mL_obs-01_mini-measured-events.csv")
+trace75_events <- trace75_events[event_start >= trace75$time_dp[1] & event_stop <= tail(trace75$time_dp, 1)]
+
+(
+gganalysis <-
+ggplot()+
+  geom_point(data = trace75,
+             aes(x = time_dp,
+                 y = processed_bead),
+             alpha = 0.5,
+             shape = 16,
+             color = "grey60")+
+  geom_line(data = trace75,
+            aes(x = time_dp,
+                y = run_mean_overlay),
+                color = "black",
+            linewidth = 1)+
+  geom_line(aes(x = trace75$time_dp, y = 8),
+            linetype = "dashed",
+            color = "black",
+            linewidth = 1)+
+  annotate("point",
+           x = trace75_events$event_start[1],
+           y = 8,
+           shape = 24,
+           fill = "green3",
+           size = 3)+
+  annotate("point",
+           x = trace75_events$event_stop[1],
+           y = 8,
+           shape = 25,
+           fill = "red3",
+           size = 3)+
+  annotate("point",
+           x = trace75_events$peak_nm_index[1],
+           y = trace75_events$displacement_nm,
+           shape = 25,
+           fill = "gold",
+           size = 2.5)+
+  xlab("Time (Datapoints)")+
+  ylab("Displacement (nm)")+
+  scale_y_continuous(breaks = seq(0, 250, by = 50))+
+  theme_linedraw(basesize)+
+  theme(
+    panel.border = element_rect(color = "black", linetype = "dashed", fill = NA, size = 0.75)
+  )
 )
 
-sim_data <- rbindlist(sim_data_list)
-
-
-sim_f_ton <- data.table(F = all_f, ton = all_ton)
-
-## ggplot()+
-##   geom_line(aes(x = seq_len(nrow(sim_data)), y = sim_data$motor))+
-##   geom_line(aes(x = seq_len(nrow(sim_data)), y = sim_data$transducer))
-
-## plot(all_f, all_ton, log = "y")
-##
-#uncomment to write simualation file
-#
-## write(paste0("k1: ", trap_stiffness), file = file.path("data", "simulated-data", "ifc-sim.txt"), append = TRUE)
-## write(paste0("k2: ", trap_stiffness), file = file.path("data", "simulated-data", "ifc-sim.txt"), append = TRUE)
-## #
-## write(paste0("v2nm1: ", volts_to_nm), file = file.path("data", "simulated-data", "ifc-sim.txt"), append = TRUE)
-## write(paste0("v2nm2: ", volts_to_nm), file = file.path("data", "simulated-data", "ifc-sim.txt"), append = TRUE)
-## #
-## write(paste0("hz: ", hz), file = file.path("data", "simulated-data", "ifc-sim.txt"), append = TRUE)
-## write(paste0("FB-motor-bead: ", 1), file = file.path("data", "simulated-data", "ifc-sim.txt"), append = TRUE)
-## fwrite(sim_data[, .(motor = motor/volts_to_nm,
-##                      transducer = transducer/volts_to_nm)],
-##        file = file.path("data", "simulated-data", "ifc-sim.txt"),
-##        append = TRUE,
-##        sep = "\t",
-##        col.names = TRUE)
 
 
 
-bell_model_base <- sapply(seq(0, 8, by = 0.01), bell_eq, k0 = 30, d = 1.1)
-bell_model_base_df <- data.table(x = seq(0, 8, by = 0.01),
-                                 y = 1/bell_model_base)
 
-gg_a <-
-ggplot()+
-  geom_line(data = bell_model_base_df, aes(x, y))+
-  xlab("Force (pN)")+
-  ylab("Attachment Duration (s)")+
-  coord_cartesian(ylim = c(0, 1.5))+
-  ggtitle("Define a Bell-Evans Model")
-
-gg_a2 <- gg_a+
-  geom_richtext(aes(x = 0,
-                    y = 1.5,
-                hjust = 0,
-                vjust = 1,
-                label = "y = k<sub>0</sub> + exp(Fd/kT) <br> k<sub>0</sub> = 30 s<sup>-1</sup> <br> d = 1.1 nm"),
-                color = "black",
-                label.color = "white",
-                size = 2)
+ylim1 <- c(-100, 300)
+mini_trace_75 <- readRDS("data/mini-ensemble/75_ug-ml_2023-08-16_obs-01_23.5767-28.6171.rds")+
+  coord_cartesian(ylim = ylim1)+
+  ggtitle("75 &micro;g/mL")+
+  annotate("rect", xmin = 0, xmax = 3900, ymin = -50, ymax = 300, color = "black", fill = NA, linetype = "dashed")+
+  theme(
+    plot.title = element_markdown(hjust = 0.5, size = 7, face = "bold")
+  )
+mini_trace_75
+## mini_trace_75 <- readRDS("data/mini-ensemble/75_ug-ml_2023-08-16_obs-11_10.9012-13.3541.rds")
 
 
+mini_trace_25<- readRDS("data/mini-ensemble/25_ug-ml_2022-02-22_obs-06_1.0516-3.31.rds")+
+  coord_cartesian(ylim = ylim1)+
+  ggtitle("25 &micro;g/mL")+
+  theme(
+    plot.title = element_markdown(hjust = 0.5, size = 7, face = "bold")
+  )
+## mini_trace_25<- readRDS("data/mini-ensemble/25_ug-ml_2022-02-22_obs-14_27.3778-29.5887.rds")
+## mini_trace_25
 
-gg_b <-
-  gg_a +
-  geom_point(aes(x = all_f, y = all_ton), alpha = 0.8, shape = 16)+
-  ggtitle("Sample distribution to generate binding events")+
-  coord_cartesian(ylim = c(0, 1.5))
+raw_traces <- plot_grid(mini_trace_25, mini_trace_75, nrow = 1, labels = letters, label_size = basesize)
 
+## ggforce_box <- readRDS("data/mini-ensemble/2023-11-01_mini-force-box-plot.rds")
 
-gg_c <-
-ggplot(sim_data[1:60000], aes(x = 1:60000/hz))+
-  geom_line(aes(y = motor))+
-  geom_line(aes(y = transducer))+
-  ggtitle("Simulate isometric force clamp data")+
-  xlab("Time (s)")+
-  ylab("Position (nm)")
+mini_events <- fread("data/mini-ensemble/2023-11-01_project_lasertrapr-paper_mini-ensemble_all-measured-events.csv")
 
-
-ifc_sim_plot <- readRDS("data/simulated-data/project_lasertrapr-paper_ifc_simulations/summary/figures/2025-12-16_ifc-bell-plots.rds")
-ifc_fit_lines <- fread("data/simulated-data/project_lasertrapr-paper_ifc_simulations/summary/2025-12-16_ifc-predict-line.csv")
+mini_events$conditions <- sub(pattern = "_ug-ml", replacement = "  <br>&micro;g/mL", mini_events$conditions)
 
 
-gg_d <- ifc_sim_plot+
-  geom_line(data = ifc_fit_lines, aes(x = F, y = t), color = "#FF303e")+
-  scale_y_continuous()+
-  ggtitle("Data analyzed, fit, and plot exported from app")+
-  coord_cartesian(ylim = c(0, 1.5))+
-  theme_cowplot(basesize)+
-  theme(plot.title = element_text(hjust = 0.5, size = 7),
-        legend.position = "none",
-        strip.background = element_rect(fill = "white"),
-        strip.text = element_text(color = "white"))
 
-gg_d$layers[[2]]$aes_params$size <- 2
+(
+  ggforce_box <-
+  ggplot(mini_events)+
+  geom_boxplot(aes(x = conditions,
+                   y = force,
+                   fill = conditions),
+               outlier.size = 0.5
+               ## width = 0.5
+               )+
+    xlab("")+
+    ylab("Force (pN)")+
+    scale_y_log10()+
+    scale_fill_manual(values = colorz)+
+    theme(
+    legend.position = "none",
+    axis.text.x = element_markdown(size = 6.5)
+    )
+)
 
-gg_d_final <-
-gg_d +
-  geom_point(aes(x = all_f, y = all_ton), color = "black", size = 0.5, alpha = 0.5, shape = 16)+
-  geom_line(data = ifc_fit_lines, aes(x = F, y = t),
-            color = "#FF303e",
-            linewidth = 1)+
-  geom_ribbon(data = ifc_ribbon,
-              aes(x = F, ymin = tmin, ymax = tmax), alpha = 0.2, fill = "#FF303e")+
-  geom_line(data = bell_model_base_df, aes(x, y), linewidth = 0.5)
 
-plot_grid(gg_a2, gg_b, gg_c, gg_d_final, labels = letters, ncol = 1)
+(
+  ggforce_ecdf <-
+  ggplot(mini_events)+
+  stat_ecdf(aes(   x = force,
+                   color = conditions),
+            linewidth = 1, pad = F)+
+    xlab("Force (pN)")+
+    ylab("Probability")+
+    ggtitle("Peak Forces")+
+    ## scale_y_log10()+
+    coord_cartesian(xlim = c(0, NA))+
+    scale_color_manual(values = colorz)+
+    theme(
+    legend.position = "none"
+    )
+)
 
-png("img/figure-4-new.png", width = 3.5, height = 6.5, units = "in", res = 300)
-plot_grid(gg_a2, gg_b, gg_c, gg_d_final, labels = letters, ncol = 1, label_size = 10)
+ggforce <-
+  ggdraw(ggforce_ecdf)+
+  draw_plot(ggforce_box, x = 0.4, y = 0.12, width = 0.5, height = 0.7)
+
+(
+  ggtime_box <-
+  ggplot(mini_events)+
+  geom_boxplot(aes(x = conditions,
+                   y = time_on_ms,
+                   fill = conditions),
+               outlier.size = 0.5
+               ## width = 0.5
+               )+
+    xlab("")+
+    ylab("Time (ms)")+
+    scale_y_log10()+
+    scale_fill_manual(values = colorz)+
+    theme(
+    legend.position = "none",
+    axis.text.x = element_markdown(size = 6.5)
+    )
+)
+
+
+(
+  ggtime_ecdf <-
+  ggplot(mini_events)+
+  stat_ecdf(aes(   x = time_on_ms,
+                   color = conditions),
+            linewidth = 1, pad = F)+
+    xlab("Time (ms)")+
+    ylab("Probability")+
+    ggtitle("Total Attachment Durations")+
+    ## scale_y_log10()+
+    coord_cartesian(xlim = c(0, 1000))+
+    scale_color_manual(values = colorz)+
+    theme(
+    legend.position = "none"
+    )
+)
+
+
+(ggtime <-
+  ggdraw(ggtime_ecdf)+
+  draw_plot(ggtime_box, x = 0.4, y = 0.12, width = 0.5, height = 0.7)
+  )
+
+
+
+## (
+##   ggforcetime <-
+##   ggplot(mini_events)+
+##   geom_point(aes(x = force, y = time_on_ms, color = conditions), alpha = 0.5, size = 1, shape = 16)+
+##     ylab("Time (ms)")+
+##     xlab("Force (pN)")+
+##     facet_wrap(~conditions)+
+##     scale_color_manual(values = colorz)+
+##     theme(
+##     legend.position = "none",
+##     strip.background = element_rect(fill = "white"),
+##     strip.text = element_text(face = "bold")
+##     )
+## )
+
+
+bottom <- plot_grid(gganalysis,
+                    ggforce,
+                    ggtime,
+                    ## ggforcetime,
+                    nrow = 1,
+                    rel_widths = c(1, 1, 1),
+                    labels = c("c", "d", "e"),
+                    label_size = basesize)
+plot_grid(raw_traces, bottom, nrow = 2)
+
+
+
+mini_events[, time_to_peak := (peak_nm_index-event_start)/5]
+mini_events[, velocity := displacement_nm/time_to_peak]
+
+
+(
+ggt2p_ecdf <-
+  ggplot(mini_events)+
+  stat_ecdf(aes(time_to_peak, color = conditions), pad = F, size = 1)+
+  coord_cartesian(xlim = c(0, 1000))+
+  scale_color_manual(values = colorz)+
+    xlab("Time (ms)")+
+    ylab("Probability")+
+  ggtitle("Time to Peak Force")+
+    scale_color_manual(values = colorz)+
+    theme(
+    legend.position = "none"
+    )
+  )
+
+
+(
+  ggt2p_box <-
+  ggplot(mini_events)+
+  geom_boxplot(aes(x = conditions,
+                   y = velocity,
+                   fill = conditions),
+               outlier.size = 0.5
+               ## width = 0.5
+               )+
+    xlab("")+
+    ylab("Time (ms)")+
+    scale_y_log10()+
+    scale_fill_manual(values = colorz)+
+    theme(
+    legend.position = "none",
+    axis.text.x = element_markdown(size = 6.5)
+    )
+)
+
+
+(ggt2p <-
+  ggdraw(ggt2p_ecdf)+
+  draw_plot(ggt2p_box, x = 0.4, y = 0.12, width = 0.5, height = 0.7)
+  )
+
+
+
+
+
+
+
+(
+ggvelocity_ecdf <-
+  ggplot(mini_events)+
+  stat_ecdf(aes(velocity, color = conditions), pad = F, size = 1)+
+  coord_cartesian(xlim = c(0, 25))+
+  scale_color_manual(values = colorz)+
+    xlab("Velocity (nm/ms)")+
+    ylab("Probability")+
+  ggtitle("Velocity to Peak Force")+
+    scale_color_manual(values = colorz)+
+    theme(
+    legend.position = "none"
+    )
+  )
+
+
+(
+  ggvelocity_box <-
+  ggplot(mini_events)+
+  geom_boxplot(aes(x = conditions,
+                   y = velocity,
+                   fill = conditions),
+               outlier.size = 0.5
+               ## width = 0.5
+               )+
+    xlab("")+
+    ylab("Velocity (nm/ms)")+
+    scale_y_log10()+
+    scale_fill_manual(values = colorz)+
+    theme(
+    legend.position = "none",
+    axis.text.x = element_markdown(size = 6.5)
+    )
+)
+
+
+(ggvelocity <-
+  ggdraw(ggvelocity_ecdf)+
+  draw_plot(ggvelocity_box, x = 0.4, y = 0.12, width = 0.5, height = 0.7)
+  )
+
+
+
+
+mini_events[, time_at_peak := (event_stop-peak_nm_index)/5]
+
+(
+ggtimeatpeak_ecdf <-
+  ggplot(mini_events)+
+  stat_ecdf(aes(time_at_peak, color = conditions), pad = F, size = 1)+
+  coord_cartesian(xlim = c(0, 500))+
+  scale_color_manual(values = colorz)+
+    xlab("Time (ms)")+
+    ylab("Probability")+
+  ggtitle("Time from Peak Force to Detachment")+
+    scale_color_manual(values = colorz)+
+    theme(
+    legend.position = "none"
+    )
+  )
+
+
+(
+  ggtimeatpeak_box <-
+  ggplot(mini_events)+
+  geom_boxplot(aes(x = conditions,
+                   y = time_at_peak,
+                   fill = conditions),
+               outlier.size = 0.5
+               ## width = 0.5
+               )+
+    xlab("")+
+    ylab("Time (ms)")+
+    scale_y_log10()+
+    scale_fill_manual(values = colorz)+
+    theme(
+    legend.position = "none",
+    axis.text.x = element_markdown(size = 6.5)
+    )
+)
+
+
+(ggtimeatpeak <-
+  ggdraw(ggtimeatpeak_ecdf)+
+  draw_plot(ggtimeatpeak_box, x = 0.4, y = 0.12, width = 0.5, height = 0.7)
+  )
+
+bottom2 <- plot_grid(ggt2p, ggvelocity, ggtimeatpeak, nrow = 1, labels = c("f", "g", "h"), label_size = basesize)
+
+plot_grid(raw_traces, bottom, bottom2, nrow = 3)
+
+
+
+
+png(filename = "img/figure-4-new.png", width = 180, height = 150, units = "mm", res = 200)
+plot_grid(raw_traces, bottom, bottom2, nrow = 3)
 dev.off()
-
-
-
-ifc_measured_events <- fread("data/simulated-data/project_lasertrapr-paper_ifc_simulations/summary/2025-12-16_project_lasertrapr-paper_ifc_simulations_all-measured-events.csv")
-ifc_ribbon <- fread("data/simulated-data/project_lasertrapr-paper_ifc_simulations/summary/2025-12-16_ifc-ci-ribbon.csv")
-
-ggplot()+
-  geom_point(data = ifc_measured_events, aes(x = force_pn, time_on_s), color = "#FF303e", size = 3)+
-  geom_point(aes(x = all_f, y = all_ton), color = "black", size = 1.5)+
-  geom_line(data = ifc_fit_lines, aes(x = F, y = t),
-            color = "#FF303e",
-            linewidth = 1.5)+
-  geom_ribbon(data = ifc_ribbon,
-              aes(x = F, ymin = tmin, ymax = tmax), alpha = 0.2, fill = "#FF303e")+
-  geom_line(data = bell_model_base_df, aes(x, y), size = 1)

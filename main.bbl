@@ -1,0 +1,2026 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{ashkin_observation_1986}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=bfe1950f56183c7443a0ff66a3482a6c}{%
+           family={Ashkin},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=450338d237722e20f8fee0b29988a060}{%
+           family={Dziedzic},
+           familyi={D\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=463ba2de6dd637b823cf4336c7e632f6}{%
+           family={Bjorkholm},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=ce2983c85cb80aecf0fb36f5130eada2}{%
+           family={Chu},
+           familyi={C\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{469871380d10d8310c1de45a345e1a38}
+      \strng{fullhash}{67a57652941fc071bf1a085062c05ad2}
+      \strng{fullhashraw}{67a57652941fc071bf1a085062c05ad2}
+      \strng{bibnamehash}{469871380d10d8310c1de45a345e1a38}
+      \strng{authorbibnamehash}{469871380d10d8310c1de45a345e1a38}
+      \strng{authornamehash}{469871380d10d8310c1de45a345e1a38}
+      \strng{authorfullhash}{67a57652941fc071bf1a085062c05ad2}
+      \strng{authorfullhashraw}{67a57652941fc071bf1a085062c05ad2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Optical trapping of dielectric particles by a single-beam gradient force trap was demonstrated for the first reported time. This confirms the concept of negative light pressure due to the gradient force. Trapping was observed over the entire range of particle size from 10 μm to {\textasciitilde}25 nm in water. Use of the new trap extends the size range of macroscopic particles accessible to optical trapping and manipulation well into the Rayleigh size regime. Application of this trapping principle to atom trapping is considered.}
+      \field{day}{1}
+      \field{issn}{1539-4794}
+      \field{journaltitle}{Optics Letters}
+      \field{month}{5}
+      \field{note}{Publisher: Optica Publishing Group}
+      \field{number}{5}
+      \field{shortjournal}{Opt. Lett., {OL}}
+      \field{title}{Observation of a single-beam gradient force optical trap for dielectric particles}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{11}
+      \field{year}{1986}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{288\bibrangedash 290}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.1364/OL.11.000288
+      \endverb
+      \verb{urlraw}
+      \verb https://opg.optica.org/ol/abstract.cfm?uri=ol-11-5-288
+      \endverb
+      \verb{url}
+      \verb https://opg.optica.org/ol/abstract.cfm?uri=ol-11-5-288
+      \endverb
+      \keyw{Beam splitters,Laser beams,Mie scattering,Optical manipulation,Optical trapping,Optical tweezers}
+    \endentry
+    \entry{finer_single_1994}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=6e233195f4ee251665bef9bcae721bc0}{%
+           family={Finer},
+           familyi={F\bibinitperiod},
+           given={Jeffrey\bibnamedelima T.},
+           giveni={J\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=c9e58d6882e786c69f5a755e4b8e8af3}{%
+           family={Simmons},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=052b069df374b2378b3f3af8e64487b3}{%
+           family={Spudich},
+           familyi={S\bibinitperiod},
+           given={James\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{0fe48521218daf3ede33a195b8a6cfb3}
+      \strng{fullhash}{0fe48521218daf3ede33a195b8a6cfb3}
+      \strng{fullhashraw}{0fe48521218daf3ede33a195b8a6cfb3}
+      \strng{bibnamehash}{0fe48521218daf3ede33a195b8a6cfb3}
+      \strng{authorbibnamehash}{0fe48521218daf3ede33a195b8a6cfb3}
+      \strng{authornamehash}{0fe48521218daf3ede33a195b8a6cfb3}
+      \strng{authorfullhash}{0fe48521218daf3ede33a195b8a6cfb3}
+      \strng{authorfullhashraw}{0fe48521218daf3ede33a195b8a6cfb3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0028-0836, 1476-4687}
+      \field{journaltitle}{Nature}
+      \field{langid}{english}
+      \field{month}{3}
+      \field{number}{6467}
+      \field{shortjournal}{Nature}
+      \field{shorttitle}{Single myosin molecule mechanics}
+      \field{title}{Single myosin molecule mechanics: piconewton forces and nanometre steps}
+      \field{urlday}{1}
+      \field{urlmonth}{7}
+      \field{urlyear}{2021}
+      \field{volume}{368}
+      \field{year}{1994}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{113\bibrangedash 119}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1038/368113a0
+      \endverb
+      \verb{file}
+      \verb Finer et al. - 1994 - Single myosin molecule mechanics piconewton force.pdf:/home/brent/Zotero/storage/7D2HMA53/Finer et al. - 1994 - Single myosin molecule mechanics piconewton force.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://www.nature.com/articles/368113a0
+      \endverb
+      \verb{url}
+      \verb http://www.nature.com/articles/368113a0
+      \endverb
+    \endentry
+    \entry{pyrpassopoulos_modulation_2020}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2af2d7c2acb9391f5c60d5a0e21042f6}{%
+           family={Pyrpassopoulos},
+           familyi={P\bibinitperiod},
+           given={Serapion},
+           giveni={S\bibinitperiod}}}%
+        {{hash=649adc60b84cacfb864c8e92685321ea}{%
+           family={Shuman},
+           familyi={S\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod}}}%
+        {{hash=0d111e2171ec24762f774863f06ae590}{%
+           family={Ostap},
+           familyi={O\bibinitperiod},
+           given={E.\bibnamedelimi Michael},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{9bbf125258ac83590b5a665ef0e5c030}
+      \strng{fullhash}{9bbf125258ac83590b5a665ef0e5c030}
+      \strng{fullhashraw}{9bbf125258ac83590b5a665ef0e5c030}
+      \strng{bibnamehash}{9bbf125258ac83590b5a665ef0e5c030}
+      \strng{authorbibnamehash}{9bbf125258ac83590b5a665ef0e5c030}
+      \strng{authornamehash}{9bbf125258ac83590b5a665ef0e5c030}
+      \strng{authorfullhash}{9bbf125258ac83590b5a665ef0e5c030}
+      \strng{authorfullhashraw}{9bbf125258ac83590b5a665ef0e5c030}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Kinesin motors and their associated microtubule tracks are essential for long-distance transport of cellular cargos. Intracellular activity and proper recruitment of kinesins is regulated by biochemical signaling, cargo adaptors, microtubule-associated proteins, and mechanical forces. In this study, we found that the effect of opposing forces on the kinesin-microtubule attachment duration depends strongly on experimental assay geometry. Using optical tweezers and the conventional single-bead assay, we show that detachment of kinesin from the microtubule is likely accelerated by forces vertical to the long axis of the microtubule due to contact of the single bead with the underlying microtubule. We used the three-bead assay to minimize the vertical force component and found that when the opposing forces are mainly parallel to the microtubule, the median value of attachment durations between kinesin and microtubules can be up to 10-fold longer than observed using the single-bead assay. Using the three-bead assay, we also found that not all microtubule protofilaments are equivalent interacting substrates for kinesin and that the median value of attachment durations of kinesin varies by more than 10-fold, depending on the relative angular position of the forces along the circumference of the microtubule. Thus, depending on the geometry of forces across the microtubule, kinesin can switch from a fast detaching motor (median attachment duration {<}0.2 s) to a persistent motor that sustains attachment (median attachment duration {>}3 s) at high forces (5 {pN}). Our data show that the load-bearing capacity of the kinesin motor is highly variable and can be dramatically affected by off-axis forces and forces across the microtubule lattice, which has implications for a range of cellular activities, including cell division and organelle transport.}
+      \field{day}{7}
+      \field{issn}{1542-0086}
+      \field{journaltitle}{Biophysical Journal}
+      \field{month}{1}
+      \field{number}{1}
+      \field{shortjournal}{Biophys J}
+      \field{title}{Modulation of Kinesin's Load-Bearing Capacity by Force Geometry and the Microtubule Track}
+      \field{volume}{118}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{pages}{243\bibrangedash 253}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.bpj.2019.10.045
+      \endverb
+      \verb{file}
+      \verb Full Text:/home/brent/Zotero/storage/DZFZPV9H/Pyrpassopoulos et al. - 2020 - Modulation of Kinesin's Load-Bearing Capacity by F.pdf:application/pdf
+      \endverb
+      \keyw{Microtubules,Weight-Bearing,Kinesins,Optical Tweezers,Biomechanical Phenomena}
+    \endentry
+    \entry{kinoshita_step_2018}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=16ecedda58902faf352c5f52dec73a62}{%
+           family={Kinoshita},
+           familyi={K\bibinitperiod},
+           given={Yoshimi},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=9110b048ac5fd896559fd49def95b3e5}{%
+           family={Kambara},
+           familyi={K\bibinitperiod},
+           given={Taketoshi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=a1439c8b456299b8dc4d179ba3a4a1bb}{%
+           family={Nishikawa},
+           familyi={N\bibinitperiod},
+           given={Kaori},
+           giveni={K\bibinitperiod}}}%
+        {{hash=fb5a45cf0f39dbdd30b8678729f1aff9}{%
+           family={Kaya},
+           familyi={K\bibinitperiod},
+           given={Motoshi},
+           giveni={M\bibinitperiod}}}%
+        {{hash=4fdb121ac77d593a1fcecc3c1f5ff451}{%
+           family={Higuchi},
+           familyi={H\bibinitperiod},
+           given={Hideo},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{5f430b9c76b9c32064de90b360f933b0}
+      \strng{fullhash}{51d5a1989047e1b6a500884909f33c30}
+      \strng{fullhashraw}{51d5a1989047e1b6a500884909f33c30}
+      \strng{bibnamehash}{5f430b9c76b9c32064de90b360f933b0}
+      \strng{authorbibnamehash}{5f430b9c76b9c32064de90b360f933b0}
+      \strng{authornamehash}{5f430b9c76b9c32064de90b360f933b0}
+      \strng{authorfullhash}{51d5a1989047e1b6a500884909f33c30}
+      \strng{authorfullhashraw}{51d5a1989047e1b6a500884909f33c30}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A power stroke of dynein is thought to be responsible for the stepping of dimeric dynein. However, the actual size of the displacement driven by a power stroke has not been directly measured. Here, the displacements of single-headed cytoplasmic dynein were measured by optical tweezers. The mean displacement of dynein interacting with microtubule was {\textasciitilde}8 nm at 100 µM {ATP}, and decreased sigmoidally with a decrease in the {ATP} concentration. The {ATP} dependence of the mean displacement was explained by a model that some dynein molecules bind to microtubule in pre-stroke conformation and generate 8-nm displacement, while others bind in the post-stroke one and detach without producing a power stroke. Biochemical assays showed that the binding affinity of the post-stroke dynein to a microtubule was {\textasciitilde}5 times higher than that of pre-stroke dynein, and the dissociation rate was {\textasciitilde}4 times lower. Taking account of these rates, we conclude that the displacement driven by a power stroke is 8.3 nm. A working model of dimeric dynein driven by the 8-nm power stroke was proposed.}
+      \field{day}{5}
+      \field{issn}{2045-2322}
+      \field{journaltitle}{Scientific Reports}
+      \field{langid}{english}
+      \field{month}{11}
+      \field{note}{Number: 1 Publisher: Nature Publishing Group}
+      \field{number}{1}
+      \field{shortjournal}{Sci Rep}
+      \field{title}{Step Sizes and Rate Constants of Single-headed Cytoplasmic Dynein Measured with Optical Tweezers}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{8}
+      \field{year}{2018}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{16333}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41598-018-34549-7
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/X2CC6I34/Kinoshita et al. - 2018 - Step Sizes and Rate Constants of Single-headed Cyt.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/s41598-018-34549-7
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/s41598-018-34549-7
+      \endverb
+      \keyw{Single-molecule biophysics,Motor protein function}
+    \endentry
+    \entry{greenberg_measuring_2017}{incollection}{}{}
+      \name{author}{3}{}{%
+        {{hash=d3c832300805a9118723bce5ffeb68f4}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=649adc60b84cacfb864c8e92685321ea}{%
+           family={Shuman},
+           familyi={S\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod}}}%
+        {{hash=0d111e2171ec24762f774863f06ae590}{%
+           family={Ostap},
+           familyi={O\bibinitperiod},
+           given={E.\bibnamedelimi Michael},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=ab036d3040b167785e8ae08a0082469e}{%
+           family={Gennerich},
+           familyi={G\bibinitperiod},
+           given={Arne},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York, {NY}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{fullhash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{fullhashraw}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{bibnamehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authorbibnamehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authornamehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authorfullhash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authorfullhashraw}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{editorbibnamehash}{ab036d3040b167785e8ae08a0082469e}
+      \strng{editornamehash}{ab036d3040b167785e8ae08a0082469e}
+      \strng{editorfullhash}{ab036d3040b167785e8ae08a0082469e}
+      \strng{editorfullhashraw}{ab036d3040b167785e8ae08a0082469e}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The myosin superfamily of molecular motors utilizes energy from {ATP} hydrolysis to generate force and motility along actin filaments in a diverse array of cellular processes. These motors are structurally, kinetically, and mechanically tuned to their specific molecular roles in the cell. Optical trapping techniques have played a central role in elucidating the mechanisms by which myosins generate force and in exposing the remarkable diversity of myosin functions. Here, we present thorough methods for measuring and analyzing interactions between actin and non-processive myosins using optical trapping techniques.}
+      \field{booktitle}{Optical Tweezers: Methods and Protocols}
+      \field{isbn}{978-1-4939-6421-5}
+      \field{langid}{english}
+      \field{title}{Measuring the Kinetic and Mechanical Properties of Non-processive Myosins Using Optical Tweezers}
+      \field{urlday}{26}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{483\bibrangedash 509}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1007/978-1-4939-6421-5_19
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/978-1-4939-6421-5_19
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/978-1-4939-6421-5_19
+      \endverb
+      \keyw{Kinetics,Actomyosin,Single molecule,Mechanochemistry}
+    \endentry
+    \entry{neuman_optical_2004}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=ab5570e1f30246f0fd03f74fa41fa5c1}{%
+           family={Neuman},
+           familyi={N\bibinitperiod},
+           given={Keir\bibnamedelima C.},
+           giveni={K\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=a964cb4a7f6f6d3a5eafb23f68571741}{%
+           family={Block},
+           familyi={B\bibinitperiod},
+           given={Steven\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{93171abf26e03eccbe2e5b1ea73be99c}
+      \strng{fullhash}{93171abf26e03eccbe2e5b1ea73be99c}
+      \strng{fullhashraw}{93171abf26e03eccbe2e5b1ea73be99c}
+      \strng{bibnamehash}{93171abf26e03eccbe2e5b1ea73be99c}
+      \strng{authorbibnamehash}{93171abf26e03eccbe2e5b1ea73be99c}
+      \strng{authornamehash}{93171abf26e03eccbe2e5b1ea73be99c}
+      \strng{authorfullhash}{93171abf26e03eccbe2e5b1ea73be99c}
+      \strng{authorfullhashraw}{93171abf26e03eccbe2e5b1ea73be99c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Since their invention just over 20 years ago, optical traps have emerged as a powerful tool with broad-reaching applications in biology and physics. Capabilities have evolved from simple manipulation to the application of calibrated forces on—and the measurement of nanometer-level displacements of—optically trapped objects. We review progress in the development of optical trapping apparatus, including instrument design considerations, position detection schemes and calibration techniques, with an emphasis on recent advances. We conclude with a brief summary of innovative optical trapping configurations and applications.}
+      \field{day}{1}
+      \field{issn}{0034-6748}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{month}{9}
+      \field{number}{9}
+      \field{shortjournal}{Rev. Sci. Instrum.}
+      \field{title}{Optical trapping}
+      \field{urlday}{26}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{volume}{75}
+      \field{year}{2004}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{2787\bibrangedash 2809}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1063/1.1785844
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/3H7SDI4I/Neuman and Block - 2004 - Optical trapping.pdf:application/pdf;Snapshot:/home/brent/Zotero/storage/TREG8387/1.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1063/1.1785844
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1063/1.1785844
+      \endverb
+    \endentry
+    \entry{bustamante_optical_2021}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=af2b353f2849e13cf537a0cca4879b96}{%
+           family={Bustamante},
+           familyi={B\bibinitperiod},
+           given={Carlos\bibnamedelima J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=e64e0670b3d737f96db5d350fed448b5}{%
+           family={Chemla},
+           familyi={C\bibinitperiod},
+           given={Yann\bibnamedelima R.},
+           giveni={Y\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=e4eed64eb57d0c2e24f8ace50d7b7e4b}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Shixin},
+           giveni={S\bibinitperiod}}}%
+        {{hash=0593c5348e1ff89cb978dd5cac2418aa}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Michelle\bibnamedelima D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nature Publishing Group}%
+      }
+      \strng{namehash}{b9e69312331d3d4169f394cbcc06cc5a}
+      \strng{fullhash}{200c9857943454a51308a56d65b2336c}
+      \strng{fullhashraw}{200c9857943454a51308a56d65b2336c}
+      \strng{bibnamehash}{b9e69312331d3d4169f394cbcc06cc5a}
+      \strng{authorbibnamehash}{b9e69312331d3d4169f394cbcc06cc5a}
+      \strng{authornamehash}{b9e69312331d3d4169f394cbcc06cc5a}
+      \strng{authorfullhash}{200c9857943454a51308a56d65b2336c}
+      \strng{authorfullhashraw}{200c9857943454a51308a56d65b2336c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Optical tweezers have become the method of choice in single-molecule manipulation studies. In this Primer, we first review the physical principles of optical tweezers and the characteristics that make them a powerful tool to investigate single molecules. We then introduce the modifications of the method to extend the measurement of forces and displacements to torques and angles, and to develop optical tweezers with single-molecule fluorescence detection capabilities. We discuss force and torque calibration of these instruments, their various modes of operation and most common experimental geometries. We describe the type of data obtained in each experimental design and their analyses. This description is followed by a survey of applications of these methods to the studies of protein–nucleic acid interactions, protein/{RNA} folding and molecular motors. We also discuss data reproducibility, the factors that lead to the data variability among different laboratories and the need to develop field standards. We cover the current limitations of the methods and possible ways to optimize instrument operation, data extraction and analysis, before suggesting likely areas of future growth.}
+      \field{day}{25}
+      \field{issn}{2662-8449}
+      \field{journaltitle}{Nature Reviews Methods Primers}
+      \field{langid}{english}
+      \field{month}{3}
+      \field{number}{1}
+      \field{shortjournal}{Nat Rev Methods Primers}
+      \field{title}{Optical tweezers in single-molecule biophysics}
+      \field{urlday}{26}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{volume}{1}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{25}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s43586-021-00021-6
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/s43586-021-00021-6
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/s43586-021-00021-6
+      \endverb
+      \keyw{Single-molecule biophysics,Microscopy,Optical manipulation and tweezers}
+    \endentry
+    \entry{svoboda_biological_1994}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=fc646620e98ab6438ada92069a87faae}{%
+           family={Svoboda},
+           familyi={S\bibinitperiod},
+           given={K},
+           giveni={K\bibinitperiod}}}%
+        {{hash=44b5dc26476632814ac8a1418aba2ac8}{%
+           family={Block},
+           familyi={B\bibinitperiod},
+           given={S\bibnamedelima M},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \strng{fullhash}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \strng{fullhashraw}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \strng{bibnamehash}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \strng{authorbibnamehash}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \strng{authornamehash}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \strng{authorfullhash}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \strng{authorfullhashraw}{f1ac05df5b22d60ae8aec93ab60b2fd4}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Biophysics and Biomolecular Structure}
+      \field{note}{\_eprint: https://doi.org/10.1146/annurev.bb.23.060194.001335}
+      \field{number}{1}
+      \field{title}{Biological Applications of Optical Forces}
+      \field{urlday}{11}
+      \field{urlmonth}{2}
+      \field{urlyear}{2021}
+      \field{volume}{23}
+      \field{year}{1994}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{247\bibrangedash 285}
+      \range{pages}{39}
+      \verb{doi}
+      \verb 10.1146/annurev.bb.23.060194.001335
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/9E5T7LCQ/Svoboda and Block - 1994 - Biological Applications of Optical Forces.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1146/annurev.bb.23.060194.001335
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1146/annurev.bb.23.060194.001335
+      \endverb
+    \endentry
+    \entry{r_core_team_r_2022}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=dcdebb6b35bff7c0568bf8c50ef8626d}{%
+           family={{R Core Team}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Vienna, Austria}%
+      }
+      \strng{namehash}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \strng{fullhash}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \strng{fullhashraw}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \strng{bibnamehash}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \strng{authorbibnamehash}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \strng{authornamehash}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \strng{authorfullhash}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \strng{authorfullhashraw}{dcdebb6b35bff7c0568bf8c50ef8626d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{tex.organization: R Foundation for Statistical Computing}
+      \field{title}{R: A language and environment for statistical computing}
+      \field{type}{manual}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.R-project.org/
+      \endverb
+      \verb{url}
+      \verb https://www.R-project.org/
+      \endverb
+    \endentry
+    \entry{chang_shiny_2021}{report}{}{}
+      \name{author}{10}{}{%
+        {{hash=3ad4f9244dbfff3b38eeeec6d91fbd7d}{%
+           family={Chang},
+           familyi={C\bibinitperiod},
+           given={Winston},
+           giveni={W\bibinitperiod}}}%
+        {{hash=c94e860a0102157c3ad5932d1028762d}{%
+           family={Cheng},
+           familyi={C\bibinitperiod},
+           given={Joe},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c1f21e57d853466471e4fe8476b2e1f1}{%
+           family={Allaire},
+           familyi={A\bibinitperiod},
+           given={{JJ}},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c63711bd8fa68302eb02c665cf15d9ef}{%
+           family={Sievert},
+           familyi={S\bibinitperiod},
+           given={Carson},
+           giveni={C\bibinitperiod}}}%
+        {{hash=af1b370f466fc885a0ee42a7ac26f068}{%
+           family={Schloerke},
+           familyi={S\bibinitperiod},
+           given={Barret},
+           giveni={B\bibinitperiod}}}%
+        {{hash=25ce25b9d444076e0963bcf9fa3a6f92}{%
+           family={Xie},
+           familyi={X\bibinitperiod},
+           given={Yihui},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=be724c24a24555a4e7052dfe72f85e79}{%
+           family={Allen},
+           familyi={A\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+        {{hash=8ec1111ac0c875e804db9ca5a116c726}{%
+           family={{McPherson}},
+           familyi={M\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=313f7bbff8ef91faa4282fc50f414b45}{%
+           family={Dipert},
+           familyi={D\bibinitperiod},
+           given={Alan},
+           giveni={A\bibinitperiod}}}%
+        {{hash=655f754eef2ca97f45fe94cc0cdd31d6}{%
+           family={Borges},
+           familyi={B\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{4e6a81e5ff55ba85bd08bc7d45345e3b}
+      \strng{fullhash}{63b3bab4209163647c49b61a0afa440d}
+      \strng{fullhashraw}{63b3bab4209163647c49b61a0afa440d}
+      \strng{bibnamehash}{4e6a81e5ff55ba85bd08bc7d45345e3b}
+      \strng{authorbibnamehash}{4e6a81e5ff55ba85bd08bc7d45345e3b}
+      \strng{authornamehash}{4e6a81e5ff55ba85bd08bc7d45345e3b}
+      \strng{authorfullhash}{63b3bab4209163647c49b61a0afa440d}
+      \strng{authorfullhashraw}{63b3bab4209163647c49b61a0afa440d}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{shiny: Web application framework for R}
+      \field{type}{manual}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://CRAN.R-project.org/package=shiny
+      \endverb
+      \verb{url}
+      \verb https://CRAN.R-project.org/package=shiny
+      \endverb
+    \endentry
+    \entry{dolstra_nixos_2010}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=a3e96caa8e2128d249c9bae69079bc78}{%
+           family={Dolstra},
+           familyi={D\bibinitperiod},
+           given={Eelco},
+           giveni={E\bibinitperiod}}}%
+        {{hash=dea227d45d0919684686f3671a2987f6}{%
+           family={Löh},
+           familyi={L\bibinitperiod},
+           given={Andres},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5e2a21747bc803c5896564ae29d52541}{%
+           family={Pierron},
+           familyi={P\bibinitperiod},
+           given={Nicolas},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{e94601a3d5f3025f11604a2085a0bcb1}
+      \strng{fullhash}{e94601a3d5f3025f11604a2085a0bcb1}
+      \strng{fullhashraw}{e94601a3d5f3025f11604a2085a0bcb1}
+      \strng{bibnamehash}{e94601a3d5f3025f11604a2085a0bcb1}
+      \strng{authorbibnamehash}{e94601a3d5f3025f11604a2085a0bcb1}
+      \strng{authornamehash}{e94601a3d5f3025f11604a2085a0bcb1}
+      \strng{authorfullhash}{e94601a3d5f3025f11604a2085a0bcb1}
+      \strng{authorfullhashraw}{e94601a3d5f3025f11604a2085a0bcb1}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Existing package and system configuration management tools suffer from an imperative model, where system administration actions such as package upgrades or changes to system configuration files are stateful: they destructively update the state of the system. This leads to many problems, such as the inability to roll back changes easily, to deploy multiple versions of a package side-by-side, to reproduce a configuration deterministically on another machine, or to reliably upgrade a system. In this paper we show that we can overcome these problems by moving to a purely functional system configuration model. This means that all static parts of a system (such as software packages, configuration files and system startup scripts) are built by pure functions and are immutable, stored in a way analogous to a heap in a purely functional language. We have implemented this model in {NixOS}, a non-trivial Linux distribution that uses the Nix package manager to build the entire system configuration from a modular, purely functional specification.}
+      \field{issn}{1469-7653, 0956-7968}
+      \field{journaltitle}{Journal of Functional Programming}
+      \field{langid}{english}
+      \field{month}{11}
+      \field{note}{Publisher: Cambridge University Press}
+      \field{number}{5}
+      \field{shorttitle}{{NixOS}}
+      \field{title}{{NixOS}: A purely functional Linux distribution}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{20}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{577\bibrangedash 615}
+      \range{pages}{39}
+      \verb{doi}
+      \verb 10.1017/S0956796810000195
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/VXAXXAQQ/Dolstra et al. - 2010 - NixOS A purely functional Linux distribution.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cambridge.org/core/journals/journal-of-functional-programming/article/nixos-a-purely-functional-linux-distribution/C1ACBA2A51D2E5466820F5B5086EA2CE
+      \endverb
+      \verb{url}
+      \verb https://www.cambridge.org/core/journals/journal-of-functional-programming/article/nixos-a-purely-functional-linux-distribution/C1ACBA2A51D2E5466820F5B5086EA2CE
+      \endverb
+    \endentry
+    \entry{scott_myosins_2021}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=d621ada38f954c54ebdd2b68b0f27c02}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=d2dfaae5d8594f8c3580fb5b32c52281}{%
+           family={Marang},
+           familyi={M\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+        {{hash=79a3d5e8961a73c8888a6398d01f762b}{%
+           family={Woodward},
+           familyi={W\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2899fb531c8886d9c0538de95c5dbbda}{%
+           family={Debold},
+           familyi={D\bibinitperiod},
+           given={Edward\bibnamedelima P.},
+           giveni={E\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{fullhash}{b0b97b6ea246242c9af72aed85022b2f}
+      \strng{fullhashraw}{b0b97b6ea246242c9af72aed85022b2f}
+      \strng{bibnamehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{authorbibnamehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{authornamehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{authorfullhash}{b0b97b6ea246242c9af72aed85022b2f}
+      \strng{authorfullhashraw}{b0b97b6ea246242c9af72aed85022b2f}
+      \field{extraname}{1}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Myosins are a family of motor proteins responsible for various forms of cellular motility, including muscle contraction and vesicular transport. The most fundamental aspect of myosin is its ability to transduce the chemical energy from the hydrolysis of {ATP} into mechanical work, in the form of force and/or motion. A key unanswered question of the transduction process is the timing of the force-generating powerstroke relative to the release of phosphate (Pi) from the active site. We examined the ability of single-headed myosin Va to generate a powerstroke in a single molecule laser trap assay while maintaining Pi in its active site, by either elevating Pi in solution or by introducing a mutation in myosin's active site (S217A) to slow Pi-release from the active site. Upon binding to the actin filament, {WT} myosin generated a powerstoke rapidly (≥500 s−1) and without a detectable delay, both in the absence and presence of 30 {mM} Pi. The elevated levels of Pi did, however, affect event lifetime, eliminating the longest 25\% of binding events, confirming that Pi rebound to myosin's active site and accelerated detachment. The S217A construct also generated a powerstroke similar in size and rate upon binding to actin despite the slower Pi release rate. These findings provide direct evidence that myosin Va generates a powerstroke with Pi still in its active site. Therefore, the findings are most consistent with a model in which the powerstroke occurs prior to the release of Pi from the active site.}
+      \field{issn}{1949-3592}
+      \field{journaltitle}{Cytoskeleton}
+      \field{langid}{english}
+      \field{note}{\_eprint: https://onlinelibrary.wiley.com/doi/pdf/10.1002/cm.21682}
+      \field{number}{5}
+      \field{title}{Myosin's powerstroke occurs prior to the release of phosphate from the active site}
+      \field{urlday}{14}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{78}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{185\bibrangedash 198}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1002/cm.21682
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/GNY2YLHG/Scott et al. - 2021 - Myosin's powerstroke occurs prior to the release o.pdf:application/pdf;Snapshot:/home/brent/Zotero/storage/5EY39GTG/cm.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/cm.21682
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/cm.21682
+      \endverb
+      \keyw{myosin,force-generation,phosphate-release,powerstroke}
+    \endentry
+    \entry{marang_mutation_2023}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=d2dfaae5d8594f8c3580fb5b32c52281}{%
+           family={Marang},
+           familyi={M\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+        {{hash=d621ada38f954c54ebdd2b68b0f27c02}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=e40680402629f548829428e8bccfd1a6}{%
+           family={Chambers},
+           familyi={C\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+        {{hash=9d19a1736d5b24d438fe96c5abeeff2c}{%
+           family={Gunther},
+           familyi={G\bibinitperiod},
+           given={Laura\bibnamedelima K.},
+           giveni={L\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=d9ecf48739b4bf1dcf15044f997b2143}{%
+           family={Yengo},
+           familyi={Y\bibinitperiod},
+           given={Christopher\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=2899fb531c8886d9c0538de95c5dbbda}{%
+           family={Debold},
+           familyi={D\bibinitperiod},
+           given={Edward\bibnamedelima P.},
+           giveni={E\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{4c511f35744a35e99760e941a20505c9}
+      \strng{fullhash}{aacd33a613b4496f14e1547506bd965c}
+      \strng{fullhashraw}{aacd33a613b4496f14e1547506bd965c}
+      \strng{bibnamehash}{4c511f35744a35e99760e941a20505c9}
+      \strng{authorbibnamehash}{4c511f35744a35e99760e941a20505c9}
+      \strng{authornamehash}{4c511f35744a35e99760e941a20505c9}
+      \strng{authorfullhash}{aacd33a613b4496f14e1547506bd965c}
+      \strng{authorfullhashraw}{aacd33a613b4496f14e1547506bd965c}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Myosin Va is the molecular motor that drives intracellular vesicular transport, powered by the transduction of chemical energy from {ATP} into mechanical work. The coupling of the powerstroke and phosphate (Pi) release is key to understanding the transduction process, and crucial details of this process remain unclear. Therefore, we determined the effect of elevated Pi on the force-generating capacity of a mini-ensemble of myosin Va S1 ({WT}) in a laser trap assay. By increasing the stiffness of the laser trap we determined the effect of increasing resistive loads on the rate of Pi-induced detachment from actin, and quantified this effect using the Bell approximation. We observed that {WT} myosin generated higher forces and larger displacements at the higher laser trap stiffnesses in the presence of 30 {mM} Pi, but binding event lifetimes decreased dramatically, which is most consistent with the powerstroke preceding the release of Pi from the active site. Repeating these experiments using a construct with a mutation in switch I of the active site (S217A) caused a seven-fold increase in the load-dependence of the Pi-induced detachment rate, suggesting that the S217A region of switch I may help mediate the load-dependence of Pi-rebinding.}
+      \field{day}{30}
+      \field{issn}{2041-1723}
+      \field{journaltitle}{Nature Communications}
+      \field{langid}{english}
+      \field{month}{5}
+      \field{note}{Number: 1 Publisher: Nature Publishing Group}
+      \field{number}{1}
+      \field{shortjournal}{Nat Commun}
+      \field{title}{A mutation in switch I alters the load-dependent kinetics of myosin Va}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{14}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{3137}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41467-023-38535-0
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/SCIIMZNG/Marang et al. - 2023 - A mutation in switch I alters the load-dependent k.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/s41467-023-38535-0
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/s41467-023-38535-0
+      \endverb
+      \keyw{Motor protein function,Nanostructures}
+    \endentry
+    \entry{margossian_7_1982}{incollection}{}{}
+      \name{author}{2}{}{%
+        {{hash=823069b95a5ddb49a6488b7ab1df0487}{%
+           family={Margossian},
+           familyi={M\bibinitperiod},
+           given={Sarkis\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=e581670a30aac9554fc89956eaa990ba}{%
+           family={Lowey},
+           familyi={L\bibinitperiod},
+           given={Susan},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Academic Press}%
+      }
+      \strng{namehash}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \strng{fullhash}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \strng{fullhashraw}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \strng{bibnamehash}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \strng{authorbibnamehash}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \strng{authornamehash}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \strng{authorfullhash}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \strng{authorfullhashraw}{dea0c9af06a2e465da3b18fed6fc1b0a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This chapter presents a procedure for the preparation of myosin and its sub-fragments from rabbit skeletal muscle. The discussion is limited to rabbit skeletal muscle myosin because this particular myosin is the most widely used protein in studies of muscle contraction. At a salt concentration approximating physiological conditions, myosin aggregates to form bipolar thick filaments with a central bare zone; S1 heads protrude from the filament on either side of the bare zone. The insolubility of myosin at μ {<} 0.3 derives from the rod region, which is insoluble in low salt. The catalytic and actin-binding properties of myosin reside in the water-soluble S1 heads. Both the rod and S1 can be obtained in relatively homogeneous form by proteolytic digestion of myosin. In addition to the above, a number of other subfragments of myosin can be obtained: digestion with trypsin results in light meromyosin, which like the rod retains the solubility properties of myosin, and in heavy meromyosin ({HMM}), which consists of the two S1 heads attached to the flexible subfragment-2 region. Single-headed {HMM} and single-headed myosin have also been prepared by limited digestion of myosin with papain.}
+      \field{booktitle}{Methods in Enzymology}
+      \field{day}{1}
+      \field{langid}{english}
+      \field{month}{1}
+      \field{series}{Structural and Contractile Proteins Part B: The Contractile Apparatus and the Cytoskeleton}
+      \field{title}{[7] Preparation of myosin and its subfragments from rabbit skeletal muscle}
+      \field{urlday}{13}
+      \field{urlmonth}{7}
+      \field{urlyear}{2021}
+      \field{volume}{85}
+      \field{year}{1982}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{55\bibrangedash 71}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/0076-6879(82)85009-X
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Snapshot:/home/brent/Zotero/storage/Z9C86WNH/007668798285009X.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/007668798285009X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/007668798285009X
+      \endverb
+    \endentry
+    \entry{pardee_purification_1982}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=6f7ec75139912f8961736c7f4fd773fe}{%
+           family={Pardee},
+           familyi={P\bibinitperiod},
+           given={J.\bibnamedelimi D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=26d068c3c2376b9f954c5f8be9cea70d}{%
+           family={Spudich},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \strng{fullhash}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \strng{fullhashraw}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \strng{bibnamehash}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \strng{authorbibnamehash}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \strng{authornamehash}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \strng{authorfullhash}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \strng{authorfullhashraw}{41466fb940c5d03ef1cc66a0b82fd29e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0076-6879}
+      \field{journaltitle}{Methods in Enzymology}
+      \field{shortjournal}{Methods Enzymol}
+      \field{title}{Purification of muscle actin}
+      \field{volume}{85 Pt B}
+      \field{year}{1982}
+      \field{dateera}{ce}
+      \field{pages}{164\bibrangedash 181}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/0076-6879(82)85020-9
+      \endverb
+      \keyw{Actins,Animals,Kinetics,Muscles,Rabbits,Macromolecular Substances,Acetone,Indicators and Reagents,Methods,Molecular Weight}
+    \endentry
+    \entry{gunther_fret_2020}{article}{}{}
+      \name{author}{9}{}{%
+        {{hash=9d19a1736d5b24d438fe96c5abeeff2c}{%
+           family={Gunther},
+           familyi={G\bibinitperiod},
+           given={Laura\bibnamedelima K.},
+           giveni={L\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=270aa9009a0c4ac88d7e8dac0bfbfcb0}{%
+           family={Rohde},
+           familyi={R\bibinitperiod},
+           given={John\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=296f5a26e6a8acb78ace54104f0ecafc}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Wanjian},
+           giveni={W\bibinitperiod}}}%
+        {{hash=7ee307b1898f2b5c67902b7e740d0e25}{%
+           family={Cirilo},
+           familyi={C\bibinitperiod},
+           given={Joseph\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=5eaa219d0aa302b4e4b2359e6c55186c}{%
+           family={Marang},
+           familyi={M\bibinitperiod},
+           given={Christopher\bibnamedelima P.},
+           giveni={C\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=3d831775b532cf3e530b693d72abbc54}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent\bibnamedelima D.},
+           giveni={B\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=da76a46450e63ac805afe018c5291be3}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={David\bibnamedelima D.},
+           giveni={D\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=2899fb531c8886d9c0538de95c5dbbda}{%
+           family={Debold},
+           familyi={D\bibinitperiod},
+           given={Edward\bibnamedelima P.},
+           giveni={E\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=d9ecf48739b4bf1dcf15044f997b2143}{%
+           family={Yengo},
+           familyi={Y\bibinitperiod},
+           given={Christopher\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{13018d701ad3912ad4d4570e16f3c15b}
+      \strng{fullhash}{ceff1acd234b1212e67a2198b19515e5}
+      \strng{fullhashraw}{ceff1acd234b1212e67a2198b19515e5}
+      \strng{bibnamehash}{13018d701ad3912ad4d4570e16f3c15b}
+      \strng{authorbibnamehash}{13018d701ad3912ad4d4570e16f3c15b}
+      \strng{authornamehash}{13018d701ad3912ad4d4570e16f3c15b}
+      \strng{authorfullhash}{ceff1acd234b1212e67a2198b19515e5}
+      \strng{authorfullhashraw}{ceff1acd234b1212e67a2198b19515e5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{{<}p{>}Myosins generate force and motion by precisely coordinating their mechanical and chemical cycles, but the nature and timing of this coordination remains controversial. We utilized a {FRET} approach to examine the kinetics of structural changes in the force-generating lever arm in myosin V. We directly compared the {FRET} results with single-molecule mechanical events examined by optical trapping. We introduced a mutation (S217A) in the conserved switch I region of the active site to examine how myosin couples structural changes in the actin- and nucleotide-binding regions with force generation. Specifically, S217A enhanced the maximum rate of lever arm priming (recovery stroke) while slowing {ATP} hydrolysis, demonstrating that it uncouples these two steps. We determined that the mutation dramatically slows both actin-induced rotation of the lever arm (power stroke) and phosphate release (≥10-fold), whereas our simulations suggest that the maximum rate of both steps is unchanged by the mutation. Time-resolved {FRET} revealed that the structure of the pre– and post–power stroke conformations and mole fractions of these conformations were not altered by the mutation. Optical trapping results demonstrated that S217A does not dramatically alter unitary displacements or slow the working stroke rate constant, consistent with the mutation disrupting an actin-induced conformational change prior to the power stroke. We propose that communication between the actin- and nucleotide-binding regions of myosin assures a proper actin-binding interface and active site have formed before producing a power stroke. Variability in this coupling is likely crucial for mediating motor-based functions such as muscle contraction and intracellular transport.{<}/p{>}}
+      \field{day}{18}
+      \field{issn}{0021-9258, 1083-351X}
+      \field{journaltitle}{Journal of Biological Chemistry}
+      \field{month}{12}
+      \field{note}{Publisher: Elsevier}
+      \field{number}{51}
+      \field{shortjournal}{Journal of Biological Chemistry}
+      \field{title}{{FRET} and optical trapping reveal mechanisms of actin activation of the power stroke and phosphate release in myosin V}
+      \field{urlday}{14}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{295}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{17383\bibrangedash 17397}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1074/jbc.RA120.015632
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/ZPCATAXG/Gunther et al. - 2020 - FRET and optical trapping reveal mechanisms of act.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.jbc.org/article/S0021-9258(17)50627-4/abstract
+      \endverb
+      \verb{url}
+      \verb https://www.jbc.org/article/S0021-9258(17)50627-4/abstract
+      \endverb
+    \endentry
+    \entry{visser_depmixs4_2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=477a2d4cbae37af4c4abefe378c804b6}{%
+           family={Visser},
+           familyi={V\bibinitperiod},
+           given={Ingmar},
+           giveni={I\bibinitperiod}}}%
+        {{hash=aa2bcefbbebd7fcf69edad382bc0f765}{%
+           family={Speekenbrink},
+           familyi={S\bibinitperiod},
+           given={Maarten},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{546160588894ff6477f1edb912c709b3}
+      \strng{fullhash}{546160588894ff6477f1edb912c709b3}
+      \strng{fullhashraw}{546160588894ff6477f1edb912c709b3}
+      \strng{bibnamehash}{546160588894ff6477f1edb912c709b3}
+      \strng{authorbibnamehash}{546160588894ff6477f1edb912c709b3}
+      \strng{authornamehash}{546160588894ff6477f1edb912c709b3}
+      \strng{authorfullhash}{546160588894ff6477f1edb912c709b3}
+      \strng{authorfullhashraw}{546160588894ff6477f1edb912c709b3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{{depmixS}4 implements a general framework for defining and estimating dependent mixture models in the R programming language. This includes standard Markov models, latent/hidden Markov models, and latent class and finite mixture distribution models. The models can be fitted on mixed multivariate data with distributions from the glm family, the (logistic) multinomial, or the multivariate normal distribution. Other distributions can be added easily, and an example is provided with the exgaus distribution. Parameters are estimated by the expectation-maximization ({EM}) algorithm or, when (linear) constraints are imposed on the parameters, by direct numerical optimization with the Rsolnp or Rdonlp2 routines.}
+      \field{day}{5}
+      \field{issn}{1548-7660}
+      \field{journaltitle}{Journal of Statistical Software}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{shorttitle}{{depmixS}4}
+      \field{title}{{depmixS}4: An R Package for Hidden Markov Models}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{36}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1\bibrangedash 21}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.18637/jss.v036.i07
+      \endverb
+      \verb{file}
+      \verb Submitted Version:/home/brent/Zotero/storage/ZFKWWQ8R/Visser and Speekenbrink - 2010 - depmixS4 An R Package for Hidden Markov Models.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.18637/jss.v036.i07
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.18637/jss.v036.i07
+      \endverb
+    \endentry
+    \entry{killick_changepointr_2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=fb5a615920221c38584fe3a3a935e49e}{%
+           family={Killick},
+           familyi={K\bibinitperiod},
+           given={Rebecca},
+           giveni={R\bibinitperiod}}}%
+        {{hash=158b7bf85b498b3e0a5c4e38f92d181b}{%
+           family={Eckley},
+           familyi={E\bibinitperiod},
+           given={Idris},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{b98b1c4f90e631044b544bffa452cc94}
+      \strng{fullhash}{b98b1c4f90e631044b544bffa452cc94}
+      \strng{fullhashraw}{b98b1c4f90e631044b544bffa452cc94}
+      \strng{bibnamehash}{b98b1c4f90e631044b544bffa452cc94}
+      \strng{authorbibnamehash}{b98b1c4f90e631044b544bffa452cc94}
+      \strng{authornamehash}{b98b1c4f90e631044b544bffa452cc94}
+      \strng{authorfullhash}{b98b1c4f90e631044b544bffa452cc94}
+      \strng{authorfullhashraw}{b98b1c4f90e631044b544bffa452cc94}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{One of the key challenges in changepoint analysis is the ability to detect multiple changes within a given time series or sequence. The changepoint package has been developed to provide users with a choice of multiple changepoint search methods to use in conjunction with a given changepoint method and in particular provides an implementation of the recently proposed {PELT} algorithm. This article describes the search methods which are implemented in the package as well as some of the available test statistics whilst highlighting their application with simulated and practical examples. Particular emphasis is placed on the {PELT} algorithm and how results diﬀer from the binary segmentation approach.}
+      \field{issn}{1548-7660}
+      \field{journaltitle}{Journal of Statistical Software}
+      \field{langid}{english}
+      \field{note}{Num Pages: 19 Number: 3}
+      \field{number}{3}
+      \field{shorttitle}{changepoint}
+      \field{title}{changepoint:an R package for changepoint analysis}
+      \field{urlday}{16}
+      \field{urlmonth}{4}
+      \field{urlyear}{2021}
+      \field{volume}{58}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1\bibrangedash 19}
+      \range{pages}{19}
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/5UCQ9TT8/Killick and Eckley - 2014 - changepointan R package for changepoint analysis.pdf:application/pdf;Snapshot:/home/brent/Zotero/storage/PZJ4UF53/51975.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://eprints.lancs.ac.uk/id/eprint/51975/
+      \endverb
+      \verb{url}
+      \verb https://eprints.lancs.ac.uk/id/eprint/51975/
+      \endverb
+    \endentry
+    \entry{blackwell_computational_2021}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=4959a3ed2a70bc1cb5c287f02a38f1c9}{%
+           family={Blackwell},
+           familyi={B\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=cbc12c6ca410ed34fd7736d203f356ad}{%
+           family={Stump},
+           familyi={S\bibinitperiod},
+           given={W.\bibnamedelimi Tom},
+           giveni={W\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=6ba64496a9f1b395f212db121ce7b6b8}{%
+           family={Clippinger},
+           familyi={C\bibinitperiod},
+           given={Sarah\bibnamedelima R.},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=d3c832300805a9118723bce5ffeb68f4}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{a230ac9bd8b1dab479240cbab93808ae}
+      \strng{fullhash}{a3331f7e1eb9e1ad2ba05ca9ce7669f7}
+      \strng{fullhashraw}{a3331f7e1eb9e1ad2ba05ca9ce7669f7}
+      \strng{bibnamehash}{a230ac9bd8b1dab479240cbab93808ae}
+      \strng{authorbibnamehash}{a230ac9bd8b1dab479240cbab93808ae}
+      \strng{authornamehash}{a230ac9bd8b1dab479240cbab93808ae}
+      \strng{authorfullhash}{a3331f7e1eb9e1ad2ba05ca9ce7669f7}
+      \strng{authorfullhashraw}{a3331f7e1eb9e1ad2ba05ca9ce7669f7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Molecular motors couple chemical transitions to conformational changes that perform mechanical work in a wide variety of biological processes. Disruption of this coupling can lead to diseases, and therefore there is a need to accurately measure mechanochemical coupling in motors in both health and disease. Optical tweezers with nanometer spatial and millisecond temporal resolution have provided valuable insights into these processes. However, fluctuations due to Brownian motion can make it difficult to precisely resolve these conformational changes. One powerful analysis technique that has improved our ability to accurately measure mechanochemical coupling in motor proteins is ensemble averaging of individual trajectories. Here, we present a user-friendly computational tool, Software for Precise Analysis of Single Molecules ({SPASM}), for generating ensemble averages of single-molecule data. This tool utilizes several conceptual advances, including optimized procedures for identifying single-molecule interactions and the implementation of a change-point algorithm, to more precisely resolve molecular transitions. Using both simulated and experimental data, we demonstrate that these advances allow for accurate determination of the mechanics and kinetics of the myosin working stroke with a smaller set of data. Importantly, we provide our open-source {MATLAB}-based program with a graphical user interface that enables others to readily apply these advances to the analysis of their own data.}
+      \field{day}{5}
+      \field{issn}{1542-0086}
+      \field{journaltitle}{Biophysical Journal}
+      \field{month}{1}
+      \field{number}{1}
+      \field{shortjournal}{Biophys J}
+      \field{title}{Computational Tool for Ensemble Averaging of Single-Molecule Data}
+      \field{volume}{120}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \field{pages}{10\bibrangedash 20}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.bpj.2020.10.047
+      \endverb
+      \verb{file}
+      \verb Full Text:/home/brent/Zotero/storage/9JCAC7SY/Blackwell et al. - 2021 - Computational Tool for Ensemble Averaging of Singl.pdf:application/pdf
+      \endverb
+      \keyw{Kinetics,Myosins,Kinesins,Nanotechnology,Optical Tweezers}
+    \endentry
+    \entry{marang_characterizing_2025}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=5eaa219d0aa302b4e4b2359e6c55186c}{%
+           family={Marang},
+           familyi={M\bibinitperiod},
+           given={Christopher\bibnamedelima P.},
+           giveni={C\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=5df476de2517da04320dd6899e208afd}{%
+           family={Petersen},
+           familyi={P\bibinitperiod},
+           given={Daniel\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=3d831775b532cf3e530b693d72abbc54}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent\bibnamedelima D.},
+           giveni={B\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=c70b7ef3cf9b6b1fe9c83104b8be12c3}{%
+           family={Walcott},
+           familyi={W\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2899fb531c8886d9c0538de95c5dbbda}{%
+           family={Debold},
+           familyi={D\bibinitperiod},
+           given={Edward\bibnamedelima P.},
+           giveni={E\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Proceedings of the National Academy of Sciences}%
+      }
+      \strng{namehash}{8dc4b8427b9374afb88c06f24f5da2fa}
+      \strng{fullhash}{5124d77f746641e972aebb3145ac8f1e}
+      \strng{fullhashraw}{5124d77f746641e972aebb3145ac8f1e}
+      \strng{bibnamehash}{8dc4b8427b9374afb88c06f24f5da2fa}
+      \strng{authorbibnamehash}{8dc4b8427b9374afb88c06f24f5da2fa}
+      \strng{authornamehash}{8dc4b8427b9374afb88c06f24f5da2fa}
+      \strng{authorfullhash}{5124d77f746641e972aebb3145ac8f1e}
+      \strng{authorfullhashraw}{5124d77f746641e972aebb3145ac8f1e}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Intensely contracting fast skeletal muscle rapidly loses the ability to generate force, due in part to the accumulation of phosphate (Pi) inhibiting myosin’s force-generating capacity, in a process that is strain dependent. Crucial aspects of the mechanism underlying this inhibition remain unclear. Therefore, we directly determined the effects of increasing [Pi] on rabbit psoas muscle myosin’s ability to generate force against progressively higher resistive loads in a laser trap assay, with the requisite spatial and temporal resolution to discern the mechanism of inhibition. Myosin’s force-generating capacity decreased with increasing [Pi], an effect that became more pronounced at higher resistive loads. The decrease in force resulted from myosin’s accelerated detachment from actin, which also increased at higher resistive forces. These data are well fit by a cross-bridge model in which Pi rebinds to actomyosin in a postpowerstroke, {ADP}-bound state before accelerating myosin’s detachment from actin. Thus, these findings provide important molecular insight into the mechanism underlying the Pi-induced loss of force during muscle fatigue from intense contractile activity.}
+      \field{day}{20}
+      \field{journaltitle}{Proceedings of the National Academy of Sciences}
+      \field{month}{5}
+      \field{number}{20}
+      \field{title}{Characterizing the concentration and load dependence of phosphate binding to rabbit fast skeletal actomyosin}
+      \field{urlday}{28}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{volume}{122}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{e2504758122}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1073/pnas.2504758122
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/BEKBWZU4/Marang et al. - 2025 - Characterizing the concentration and load dependence of phosphate binding to rabbit fast skeletal ac.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.pnas.org/doi/full/10.1073/pnas.2504758122
+      \endverb
+      \verb{url}
+      \verb https://www.pnas.org/doi/full/10.1073/pnas.2504758122
+      \endverb
+    \endentry
+    \entry{longyear_molecular_2017}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=724ef9f5427ffe5ce8328977cbd617c2}{%
+           family={Longyear},
+           familyi={L\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=c70b7ef3cf9b6b1fe9c83104b8be12c3}{%
+           family={Walcott},
+           familyi={W\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2899fb531c8886d9c0538de95c5dbbda}{%
+           family={Debold},
+           familyi={D\bibinitperiod},
+           given={Edward\bibnamedelima P.},
+           giveni={E\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nature Publishing Group}%
+      }
+      \strng{namehash}{5cb62d0c345c467a614bfb32041435b1}
+      \strng{fullhash}{5cb62d0c345c467a614bfb32041435b1}
+      \strng{fullhashraw}{5cb62d0c345c467a614bfb32041435b1}
+      \strng{bibnamehash}{5cb62d0c345c467a614bfb32041435b1}
+      \strng{authorbibnamehash}{5cb62d0c345c467a614bfb32041435b1}
+      \strng{authornamehash}{5cb62d0c345c467a614bfb32041435b1}
+      \strng{authorfullhash}{5cb62d0c345c467a614bfb32041435b1}
+      \strng{authorfullhashraw}{5cb62d0c345c467a614bfb32041435b1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{For muscles to effectively power locomotion, trillions of myosin molecules must rapidly attach and detach from the actin thin filament. This is accomplished by precise regulation of the availability of the myosin binding sites on actin (i.e. activation). Both calcium (Ca++) and myosin binding contribute to activation, but both mechanisms are simultaneously active during contraction, making their relative contributions difficult to determine. Further complicating the process, myosin binding accelerates the attachment rate of neighboring myosin molecules, adding a cooperative element to the activation process. To de-convolve these two effects, we directly determined the effect of Ca++ on the rate of attachment of a single myosin molecule to a single regulated actin thin filament, and separately determined the distance over which myosin binding increases the attachment rate of neighboring molecules. Ca++ alone increases myosin’s attachment rate {\textasciitilde}50-fold, while myosin binding accelerates attachment of neighboring molecules 400 nm along the actin thin filament.}
+      \field{day}{12}
+      \field{issn}{2045-2322}
+      \field{journaltitle}{Scientific Reports}
+      \field{langid}{english}
+      \field{month}{5}
+      \field{number}{1}
+      \field{shortjournal}{Sci Rep}
+      \field{shorttitle}{The molecular basis of thin filament activation}
+      \field{title}{The molecular basis of thin filament activation: from single molecule to muscle}
+      \field{urlday}{28}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{volume}{7}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1822}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41598-017-01604-8
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/DG5SG955/Longyear et al. - 2017 - The molecular basis of thin filament activation from single molecule to muscle.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/s41598-017-01604-8
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/s41598-017-01604-8
+      \endverb
+      \keyw{Single-molecule biophysics,Nanoscale biophysics}
+    \endentry
+    \entry{woodward_positional_2020}{article}{}{}
+      \name{author}{9}{}{%
+        {{hash=79a3d5e8961a73c8888a6398d01f762b}{%
+           family={Woodward},
+           familyi={W\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b153c7e2b439647fc7cd48547c82ad69}{%
+           family={Ostrander},
+           familyi={O\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=4a5486ad55ffcaeab27dd0bcd240ab3f}{%
+           family={Jeong},
+           familyi={J\bibinitperiod},
+           given={Seung\bibnamedelima P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=af4b6a6978563318fa8b4275f6ee0c58}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xiarong},
+           giveni={X\bibinitperiod}}}%
+        {{hash=d621ada38f954c54ebdd2b68b0f27c02}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=c077fddcec21d9f79ab1cd0c8e71f42d}{%
+           family={Unger},
+           familyi={U\bibinitperiod},
+           given={Matt},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2215b97062210839affe8436a652adba}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Jianhan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6de3e7b50a342342944b6821cadfdf28}{%
+           family={Venkataraman},
+           familyi={V\bibinitperiod},
+           given={Dhandapani},
+           giveni={D\bibinitperiod}}}%
+        {{hash=2899fb531c8886d9c0538de95c5dbbda}{%
+           family={Debold},
+           familyi={D\bibinitperiod},
+           given={Edward\bibnamedelima P.},
+           giveni={E\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{3836fefcb3fc37ab29bc7be867191689}
+      \strng{fullhash}{e9b03fb1a51c78f980135fb1804c984d}
+      \strng{fullhashraw}{e9b03fb1a51c78f980135fb1804c984d}
+      \strng{bibnamehash}{3836fefcb3fc37ab29bc7be867191689}
+      \strng{authorbibnamehash}{3836fefcb3fc37ab29bc7be867191689}
+      \strng{authornamehash}{3836fefcb3fc37ab29bc7be867191689}
+      \strng{authorfullhash}{e9b03fb1a51c78f980135fb1804c984d}
+      \strng{authorfullhashraw}{e9b03fb1a51c78f980135fb1804c984d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Molecular motors have evolved to transduce chemical energy from {ATP} into mechanical work to drive essential cellular processes, from muscle contraction to vesicular transport. Dysfunction of these motors is a root cause of many pathologies necessitating the need for intrinsic control over molecular motor function. Herein, we demonstrate that positional isomerism can be used as a simple and powerful tool to control the molecular motor of muscle, myosin. Using three isomers of a synthetic non-nucleoside triphosphate, we demonstrate that myosin’s force- and motion-generating capacity can be dramatically altered at both the ensemble and single-molecule levels. By correlating our experimental results with computation, we show that each isomer exerts intrinsic control by affecting distinct steps in myosin’s mechanochemical cycle. Our studies demonstrate that subtle variations in the structure of an abiotic energy source can be used to control the force and motility of myosin without altering myosin’s structure.}
+      \field{issn}{00063495}
+      \field{journaltitle}{Biophysical Journal}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{number}{3}
+      \field{shortjournal}{Biophysical Journal}
+      \field{title}{Positional Isomers of a Non-Nucleoside Substrate Differentially Affect Myosin Function}
+      \field{urlday}{14}
+      \field{urlmonth}{7}
+      \field{urlyear}{2021}
+      \field{volume}{119}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{567\bibrangedash 580}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1016/j.bpj.2020.06.024
+      \endverb
+      \verb{file}
+      \verb Woodward et al. - 2020 - Positional Isomers of a Non-Nucleoside Substrate D.pdf:/home/brent/Zotero/storage/RQZANIGA/Woodward et al. - 2020 - Positional Isomers of a Non-Nucleoside Substrate D.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0006349520305002
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0006349520305002
+      \endverb
+    \endentry
+    \entry{liu_modeling_2024}{article}{}{}
+      \name{author}{9}{}{%
+        {{hash=41cb3fc46d251ce9a1c762863352857b}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Shuyue},
+           giveni={S\bibinitperiod}}}%
+        {{hash=1b53f08934adbde08abf9cb35168c154}{%
+           family={Marang},
+           familyi={M\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+        {{hash=79a3d5e8961a73c8888a6398d01f762b}{%
+           family={Woodward},
+           familyi={W\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod}}}%
+        {{hash=446005a0a7b5d1b1de362f369027938e}{%
+           family={Joumaa},
+           familyi={J\bibinitperiod},
+           given={Venus},
+           giveni={V\bibinitperiod}}}%
+        {{hash=f5ddc852c4efd9d520dbd072241f8c4c}{%
+           family={Leonard},
+           familyi={L\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d621ada38f954c54ebdd2b68b0f27c02}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=8114ce57bc461168a6e4c36501479c32}{%
+           family={Debold},
+           familyi={D\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod}}}%
+        {{hash=9c3d7e6b20124394ebb1215dff070bd0}{%
+           family={Herzog},
+           familyi={H\bibinitperiod},
+           given={Walter},
+           giveni={W\bibinitperiod}}}%
+        {{hash=c70b7ef3cf9b6b1fe9c83104b8be12c3}{%
+           family={Walcott},
+           familyi={W\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{f4f085b25cb44fb102611b88827a18ef}
+      \strng{fullhash}{6460e26aea8e7956e7493993d1e2c5cb}
+      \strng{fullhashraw}{6460e26aea8e7956e7493993d1e2c5cb}
+      \strng{bibnamehash}{f4f085b25cb44fb102611b88827a18ef}
+      \strng{authorbibnamehash}{f4f085b25cb44fb102611b88827a18ef}
+      \strng{authornamehash}{f4f085b25cb44fb102611b88827a18ef}
+      \strng{authorfullhash}{6460e26aea8e7956e7493993d1e2c5cb}
+      \strng{authorfullhashraw}{6460e26aea8e7956e7493993d1e2c5cb}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{5}
+      \field{issn}{0006-3495}
+      \field{journaltitle}{Biophysical Journal}
+      \field{month}{3}
+      \field{note}{Publisher: Elsevier}
+      \field{number}{5}
+      \field{shortjournal}{Biophysical Journal}
+      \field{title}{Modeling thick filament activation suggests a molecular basis for force depression}
+      \field{urlday}{13}
+      \field{urlmonth}{10}
+      \field{urlyear}{2024}
+      \field{volume}{123}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{555\bibrangedash 571}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/j.bpj.2024.01.024
+      \endverb
+      \verb{file}
+      \verb Submitted Version:/home/brent/Zotero/storage/QQ2ENL9C/Liu et al. - 2024 - Modeling thick filament activation suggests a mole.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cell.com/biophysj/abstract/S0006-3495(24)00040-7
+      \endverb
+      \verb{url}
+      \verb https://www.cell.com/biophysj/abstract/S0006-3495(24)00040-7
+      \endverb
+    \endentry
+    \entry{takagi_force_2006}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=bb57ba1ce7173a1aefd74371b646a6e5}{%
+           family={Takagi},
+           familyi={T\bibinitperiod},
+           given={Yasuharu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=a2361ae2ec3730fdb6433e58667c70cf}{%
+           family={Homsher},
+           familyi={H\bibinitperiod},
+           given={Earl\bibnamedelima E.},
+           giveni={E\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=32a215f70d5d04e2b786a1d6a3905e3c}{%
+           family={Goldman},
+           familyi={G\bibinitperiod},
+           given={Yale\bibnamedelima E.},
+           giveni={Y\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=649adc60b84cacfb864c8e92685321ea}{%
+           family={Shuman},
+           familyi={S\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{8b68358600ebc1c3763102ecc67fd1d2}
+      \strng{fullhash}{dc0873e1d90a5393186d60ac405d205c}
+      \strng{fullhashraw}{dc0873e1d90a5393186d60ac405d205c}
+      \strng{bibnamehash}{8b68358600ebc1c3763102ecc67fd1d2}
+      \strng{authorbibnamehash}{8b68358600ebc1c3763102ecc67fd1d2}
+      \strng{authornamehash}{8b68358600ebc1c3763102ecc67fd1d2}
+      \strng{authorfullhash}{dc0873e1d90a5393186d60ac405d205c}
+      \strng{authorfullhashraw}{dc0873e1d90a5393186d60ac405d205c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{15}
+      \field{issn}{0006-3495}
+      \field{journaltitle}{Biophysical Journal}
+      \field{month}{2}
+      \field{note}{Publisher: Elsevier}
+      \field{number}{4}
+      \field{shortjournal}{Biophysical Journal}
+      \field{title}{Force Generation in Single Conventional Actomyosin Complexes under High Dynamic Load}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{90}
+      \field{year}{2006}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1295\bibrangedash 1307}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1529/biophysj.105.068429
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/9MTZF375/Takagi et al. - 2006 - Force Generation in Single Conventional Actomyosin.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cell.com/biophysj/abstract/S0006-3495(06)72321-9
+      \endverb
+      \verb{url}
+      \verb https://www.cell.com/biophysj/abstract/S0006-3495(06)72321-9
+      \endverb
+    \endentry
+    \entry{laakso_myosin_2008}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=fba9160f72824a86243799a96f3ca53c}{%
+           family={Laakso},
+           familyi={L\bibinitperiod},
+           given={Joseph\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=9091abfeab73db7e39a0987ba11c0092}{%
+           family={Lewis},
+           familyi={L\bibinitperiod},
+           given={John\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=649adc60b84cacfb864c8e92685321ea}{%
+           family={Shuman},
+           familyi={S\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod}}}%
+        {{hash=0d111e2171ec24762f774863f06ae590}{%
+           family={Ostap},
+           familyi={O\bibinitperiod},
+           given={E.\bibnamedelimi Michael},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{0f7433b06a88a07d133ec8a1204b02c8}
+      \strng{fullhash}{acdaa08e3c181719b5c4bac26ab8430b}
+      \strng{fullhashraw}{acdaa08e3c181719b5c4bac26ab8430b}
+      \strng{bibnamehash}{0f7433b06a88a07d133ec8a1204b02c8}
+      \strng{authorbibnamehash}{0f7433b06a88a07d133ec8a1204b02c8}
+      \strng{authornamehash}{0f7433b06a88a07d133ec8a1204b02c8}
+      \strng{authorfullhash}{acdaa08e3c181719b5c4bac26ab8430b}
+      \strng{authorfullhashraw}{acdaa08e3c181719b5c4bac26ab8430b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The ability to sense molecular tension is crucial for a wide array of cellular processes, including the detection of auditory stimuli, control of cell shape, and internalization and transport of membranes. We show that myosin I, a motor protein that has been implicated in powering key steps in these processes, dramatically alters its motile properties in response to tension. We measured the displacement generated by single myosin I molecules, and we determined the actin-attachment kinetics with varying tensions using an optical trap. The rate of myosin I detachment from actin decreases {>}75-fold under tension of 2 piconewtons or less, resulting in myosin I transitioning from a low ({<}0.2) to a high ({>}0.9) duty-ratio motor. This impressive tension sensitivity supports a role for myosin I as a molecular force sensor.}
+      \field{day}{4}
+      \field{journaltitle}{Science}
+      \field{month}{7}
+      \field{note}{Publisher: American Association for the Advancement of Science}
+      \field{number}{5885}
+      \field{title}{Myosin I Can Act As a Molecular Force Sensor}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{321}
+      \field{year}{2008}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{133\bibrangedash 136}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1126/science.1159419
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/RXUQTAEK/Laakso et al. - 2008 - Myosin I Can Act As a Molecular Force Sensor.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.science.org/doi/full/10.1126/science.1159419
+      \endverb
+      \verb{url}
+      \verb https://www.science.org/doi/full/10.1126/science.1159419
+      \endverb
+    \endentry
+    \entry{greenberg_myosin_2012}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=d3c832300805a9118723bce5ffeb68f4}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=25d9b2f7f6397de417b255cf7fd8b7d8}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Tianming},
+           giveni={T\bibinitperiod}}}%
+        {{hash=32a215f70d5d04e2b786a1d6a3905e3c}{%
+           family={Goldman},
+           familyi={G\bibinitperiod},
+           given={Yale\bibnamedelima E.},
+           giveni={Y\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=649adc60b84cacfb864c8e92685321ea}{%
+           family={Shuman},
+           familyi={S\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod}}}%
+        {{hash=0d111e2171ec24762f774863f06ae590}{%
+           family={Ostap},
+           familyi={O\bibinitperiod},
+           given={E.\bibnamedelimi Michael},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{fbe2bade1303c9b138f0172b76f7c87d}
+      \strng{fullhash}{fd1ac5f624d4ad7cce939ee19aee9f3c}
+      \strng{fullhashraw}{fd1ac5f624d4ad7cce939ee19aee9f3c}
+      \strng{bibnamehash}{fbe2bade1303c9b138f0172b76f7c87d}
+      \strng{authorbibnamehash}{fbe2bade1303c9b138f0172b76f7c87d}
+      \strng{authornamehash}{fbe2bade1303c9b138f0172b76f7c87d}
+      \strng{authorfullhash}{fd1ac5f624d4ad7cce939ee19aee9f3c}
+      \strng{authorfullhashraw}{fd1ac5f624d4ad7cce939ee19aee9f3c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Myosin {IC} (myo1c), a widely expressed motor protein that links the actin cytoskeleton to cell membranes, has been associated with numerous cellular processes, including insulin-stimulated transport of {GLUT}4, mechanosensation in sensory hair cells, endocytosis, transcription of {DNA} in the nucleus, exocytosis, and membrane trafficking. The molecular role of myo1c in these processes has not been defined, so to better understand myo1c function, we utilized ensemble kinetic and single-molecule techniques to probe myo1c’s biochemical and mechanical properties. Utilizing a myo1c construct containing the motor and regulatory domains, we found the force dependence of the actin-attachment lifetime to have two distinct regimes: a force-independent regime at forces {<} 1 {pN}, and a highly force-dependent regime at higher loads. In this force-dependent regime, forces that resist the working stroke increase the actin-attachment lifetime. Unexpectedly, the primary force-sensitive transition is the isomerization that follows {ATP} binding, not {ADP} release as in other slow myosins. This force-sensing behavior is unique amongst characterized myosins and clearly demonstrates mechanochemical diversity within the myosin family. Based on these results, we propose that myo1c functions as a slow transporter rather than a tension-sensitive anchor.}
+      \field{day}{11}
+      \field{journaltitle}{Proceedings of the National Academy of Sciences}
+      \field{month}{9}
+      \field{note}{Publisher: Proceedings of the National Academy of Sciences}
+      \field{number}{37}
+      \field{title}{Myosin {IC} generates power over a range of loads via a new tension-sensing mechanism}
+      \field{urlday}{16}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{109}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{E2433\bibrangedash E2440}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1073/pnas.1207811109
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/ZYKY8WQD/Greenberg et al. - 2012 - Myosin IC generates power over a range of loads vi.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.pnas.org/doi/abs/10.1073/pnas.1207811109
+      \endverb
+      \verb{url}
+      \verb https://www.pnas.org/doi/abs/10.1073/pnas.1207811109
+      \endverb
+    \endentry
+    \entry{greenberg_inherent_2014}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=d3c832300805a9118723bce5ffeb68f4}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=649adc60b84cacfb864c8e92685321ea}{%
+           family={Shuman},
+           familyi={S\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod}}}%
+        {{hash=0d111e2171ec24762f774863f06ae590}{%
+           family={Ostap},
+           familyi={O\bibinitperiod},
+           given={E.\bibnamedelimi Michael},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{fullhash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{fullhashraw}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{bibnamehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authorbibnamehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authornamehash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authorfullhash}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \strng{authorfullhashraw}{ac7e7d2b3a8b296efb07bd4cce66ad9d}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The heart adjusts its power output to meet specific physiological needs through the coordination of several mechanisms, including force-induced changes in contractility of the molecular motor, the β-cardiac myosin (β{CM}). Despite its importance in driving and regulating cardiac power output, the effect of force on the contractility of a single β{CM} has not been measured. Using single molecule optical-trapping techniques, we found that β{CM} has a two-step working stroke. Forces that resist the power stroke slow the myosin-driven contraction by slowing the rate of {ADP} release, which is the kinetic step that limits fiber shortening. The kinetic properties of β{CM} are affected by load, suggesting that the properties of myosin contribute to the force-velocity relationship in intact muscle and play an important role in the regulation of cardiac power output.}
+      \field{day}{16}
+      \field{issn}{0006-3495}
+      \field{journaltitle}{Biophysical Journal}
+      \field{month}{12}
+      \field{number}{12}
+      \field{shortjournal}{Biophysical Journal}
+      \field{title}{Inherent Force-Dependent Properties of β-Cardiac Myosin Contribute to the Force-Velocity Relationship of Cardiac Muscle}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{107}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{L41\bibrangedash L44}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1016/j.bpj.2014.11.005
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Full Text PDF:/home/brent/Zotero/storage/7TP2LW6E/Greenberg et al. - 2014 - Inherent Force-Dependent Properties of β-Cardiac M.pdf:application/pdf;ScienceDirect Snapshot:/home/brent/Zotero/storage/9YFJXFDI/S0006349514011874.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0006349514011874
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0006349514011874
+      \endverb
+    \endentry
+    \entry{schulte_single-molecule_2023}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=edbb5a9daa44baf3b473ef40cd3f56df}{%
+           family={Schulte},
+           familyi={S\bibinitperiod},
+           given={Sarah\bibnamedelimb R.\bibnamedelimi Clippinger},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=d621ada38f954c54ebdd2b68b0f27c02}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=57a729aee3a7f9821ea321689f7f0b8b}{%
+           family={Barrick},
+           familyi={B\bibinitperiod},
+           given={Samantha\bibnamedelima K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=cbc12c6ca410ed34fd7736d203f356ad}{%
+           family={Stump},
+           familyi={S\bibinitperiod},
+           given={W.\bibnamedelimi Tom},
+           giveni={W\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=4959a3ed2a70bc1cb5c287f02a38f1c9}{%
+           family={Blackwell},
+           familyi={B\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d3c832300805a9118723bce5ffeb68f4}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{2712683a768c846d9c66fb7010ce470b}
+      \strng{fullhash}{96610cb924d5a3d7c01a4442a7669460}
+      \strng{fullhashraw}{96610cb924d5a3d7c01a4442a7669460}
+      \strng{bibnamehash}{2712683a768c846d9c66fb7010ce470b}
+      \strng{authorbibnamehash}{2712683a768c846d9c66fb7010ce470b}
+      \strng{authornamehash}{2712683a768c846d9c66fb7010ce470b}
+      \strng{authorfullhash}{96610cb924d5a3d7c01a4442a7669460}
+      \strng{authorfullhashraw}{96610cb924d5a3d7c01a4442a7669460}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{20}
+      \field{issn}{0006-3495}
+      \field{journaltitle}{Biophysical Journal}
+      \field{month}{6}
+      \field{note}{Publisher: Elsevier}
+      \field{number}{12}
+      \field{shortjournal}{Biophysical Journal}
+      \field{title}{Single-molecule mechanics and kinetics of cardiac myosin interacting with regulated thin filaments}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{122}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{2544\bibrangedash 2555}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.bpj.2023.05.008
+      \endverb
+      \verb{file}
+      \verb Submitted Version:/home/brent/Zotero/storage/ZJ8KANUJ/Schulte et al. - 2023 - Single-molecule mechanics and kinetics of cardiac .pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cell.com/biophysj/abstract/S0006-3495(23)00306-5
+      \endverb
+      \verb{url}
+      \verb https://www.cell.com/biophysj/abstract/S0006-3495(23)00306-5
+      \endverb
+    \endentry
+    \entry{woody_positive_2018}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=f28835d6e9f66c68f957c4bac2839d27}{%
+           family={Woody},
+           familyi={W\bibinitperiod},
+           given={Michael\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=d3c832300805a9118723bce5ffeb68f4}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=152e4397d6fa8233d213b262b9e06c63}{%
+           family={Barua},
+           familyi={B\bibinitperiod},
+           given={Bipasha},
+           giveni={B\bibinitperiod}}}%
+        {{hash=12b92933e31b18581541db63232e8282}{%
+           family={Winkelmann},
+           familyi={W\bibinitperiod},
+           given={Donald\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=32a215f70d5d04e2b786a1d6a3905e3c}{%
+           family={Goldman},
+           familyi={G\bibinitperiod},
+           given={Yale\bibnamedelima E.},
+           giveni={Y\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=0d111e2171ec24762f774863f06ae590}{%
+           family={Ostap},
+           familyi={O\bibinitperiod},
+           given={E.\bibnamedelimi Michael},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{a8e5fede8fd1305c63b721a0785df799}
+      \strng{fullhash}{3b49fe96c86a4edb08da57d8163cb499}
+      \strng{fullhashraw}{3b49fe96c86a4edb08da57d8163cb499}
+      \strng{bibnamehash}{a8e5fede8fd1305c63b721a0785df799}
+      \strng{authorbibnamehash}{a8e5fede8fd1305c63b721a0785df799}
+      \strng{authornamehash}{a8e5fede8fd1305c63b721a0785df799}
+      \strng{authorfullhash}{3b49fe96c86a4edb08da57d8163cb499}
+      \strng{authorfullhashraw}{3b49fe96c86a4edb08da57d8163cb499}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Omecamtiv mecarbil ({OM}) is a positive cardiac inotrope in phase-3 clinical trials for treatment of heart failure. Although initially described as a direct myosin activator, subsequent studies are at odds with this description and do not explain {OM}-mediated increases in cardiac performance. Here we show, via single-molecule, biophysical experiments on cardiac myosin, that {OM} suppresses myosin’s working stroke and prolongs actomyosin attachment 5-fold, which explains inhibitory actions of the drug observed in vitro. {OM} also causes the actin-detachment rate to become independent of both applied load and {ATP} concentration. Surprisingly, increased myocardial force output in the presence of {OM} can be explained by cooperative thin-filament activation by {OM}-inhibited myosin molecules. Selective suppression of myosin is an unanticipated route to muscle activation that may guide future development of therapeutic drugs.}
+      \field{day}{21}
+      \field{issn}{2041-1723}
+      \field{journaltitle}{Nature Communications}
+      \field{langid}{english}
+      \field{month}{9}
+      \field{note}{Publisher: Nature Publishing Group}
+      \field{number}{1}
+      \field{shortjournal}{Nat Commun}
+      \field{title}{Positive cardiac inotrope omecamtiv mecarbil activates muscle despite suppressing the myosin working stroke}
+      \field{urlday}{2}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{9}
+      \field{year}{2018}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{3838}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41467-018-06193-2
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/brent/Zotero/storage/NF4TZX4S/Woody et al. - 2018 - Positive cardiac inotrope omecamtiv mecarbil activates muscle despite suppressing the myosin working.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/s41467-018-06193-2
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/s41467-018-06193-2
+      \endverb
+      \keyw{Heart failure,Single-molecule biophysics}
+    \endentry
+    \entry{scott_danicamtiv_2025}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=d621ada38f954c54ebdd2b68b0f27c02}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=11741be1c3cb3733886250f2dea4e349}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Lina},
+           giveni={L\bibinitperiod}}}%
+        {{hash=088c5f6a388c8aece6ca991b19ddf344}{%
+           family={Squarci},
+           familyi={S\bibinitperiod},
+           given={Caterina},
+           giveni={C\bibinitperiod}}}%
+        {{hash=113171e220102225a068aa3338517ae4}{%
+           family={Campbell},
+           familyi={C\bibinitperiod},
+           given={Kenneth\bibnamedelima S.},
+           giveni={K\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=d3c832300805a9118723bce5ffeb68f4}{%
+           family={Greenberg},
+           familyi={G\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{fullhash}{f02046c514e2592fe9700555f70d82bd}
+      \strng{fullhashraw}{f02046c514e2592fe9700555f70d82bd}
+      \strng{bibnamehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{authorbibnamehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{authornamehash}{4b96486208ad13d6b7857c5094294f12}
+      \strng{authorfullhash}{f02046c514e2592fe9700555f70d82bd}
+      \strng{authorfullhashraw}{f02046c514e2592fe9700555f70d82bd}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Heart failure is a leading cause of death worldwide, and even with current treatments, the 5-y transplant-free survival rate is only {\textasciitilde}50 to 70\%. As such, there is a need to develop new treatments for patients that improve survival and quality of life. Recently, there have been efforts to develop small molecules for heart failure that directly target components of the sarcomere, including cardiac myosin. Danicamtiv is one of these molecules; however, its direct effects on myosin’s single molecule mechanics and kinetics are not well understood. Using optical trapping techniques, stopped flow transient kinetics, and in vitro reconstitution assays, we found that danicamtiv reduces the size of cardiac myosin’s working stroke without affecting actomyosin detachment kinetics at the level of individual crossbridges. We demonstrate that danicamtiv accelerates actomyosin association kinetics, leading to increased recruitment of myosin crossbridges and subsequent thin filament activation at physiologically relevant calcium concentrations. We demonstrate important mechanistic differences with another cardiac myosin binding myotrope, omecamtiv mecarbil. Finally, we computationally model how the observed changes in mechanics and kinetics at the level of single crossbridges can contribute to increased cardiac contraction. Taken together, our results have important implications for the design of sarcomeric-targeting compounds for heart failure.}
+      \field{day}{26}
+      \field{journaltitle}{Proceedings of the National Academy of Sciences}
+      \field{month}{8}
+      \field{note}{Publisher: Proceedings of the National Academy of Sciences}
+      \field{number}{34}
+      \field{title}{Danicamtiv reduces myosin’s working stroke but activates the thin filament by accelerating actomyosin attachment}
+      \field{urlday}{2}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{122}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{e2515786122}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1073/pnas.2515786122
+      \endverb
+      \verb{urlraw}
+      \verb https://www.pnas.org/doi/abs/10.1073/pnas.2515786122
+      \endverb
+      \verb{url}
+      \verb https://www.pnas.org/doi/abs/10.1073/pnas.2515786122
+      \endverb
+    \endentry
+    \entry{bell_models_1978}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=d50137cca63ea19dccb8a85c52c9c9af}{%
+           family={Bell},
+           familyi={B\bibinitperiod},
+           given={George\bibnamedelima I.},
+           giveni={G\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+      }
+      \strng{namehash}{d50137cca63ea19dccb8a85c52c9c9af}
+      \strng{fullhash}{d50137cca63ea19dccb8a85c52c9c9af}
+      \strng{fullhashraw}{d50137cca63ea19dccb8a85c52c9c9af}
+      \strng{bibnamehash}{d50137cca63ea19dccb8a85c52c9c9af}
+      \strng{authorbibnamehash}{d50137cca63ea19dccb8a85c52c9c9af}
+      \strng{authornamehash}{d50137cca63ea19dccb8a85c52c9c9af}
+      \strng{authorfullhash}{d50137cca63ea19dccb8a85c52c9c9af}
+      \strng{authorfullhashraw}{d50137cca63ea19dccb8a85c52c9c9af}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A theoretical framework is proposed for the analysis of adhesion between cells or of cells to surfaces when the adhesion is mediated by reversible bonds between specific molecules such as antigen and antibody, lectin and carbohydrate, or enzyme and substrate. From a knowledge of the reaction rates for reactants in solution and of their diffusion constants both in solution and on membranes, it is possible to estimate reaction rates for membrane-bound reactants. Two models are developed for predicting the rate of bond formation between cells and are compared with experiments. The force required to separate two cells is shown to be greater than the expected electrical forces between cells, and of the same order of magnitude as the forces required to pull gangliosides and perhaps some integral membrane proteins out of the cell membrane.}
+      \field{day}{12}
+      \field{journaltitle}{Science}
+      \field{month}{5}
+      \field{note}{Publisher: American Association for the Advancement of Science}
+      \field{number}{4342}
+      \field{title}{Models for the Specific Adhesion of Cells to Cells}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2023}
+      \field{volume}{200}
+      \field{year}{1978}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{618\bibrangedash 627}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1126/science.347575
+      \endverb
+      \verb{urlraw}
+      \verb https://www.science.org/doi/10.1126/science.347575
+      \endverb
+      \verb{url}
+      \verb https://www.science.org/doi/10.1126/science.347575
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
